@@ -1,0 +1,28 @@
+{
+  "name": "geoterroir",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "build:bank": "node scripts/build-drink-bank.js",
+    "test:bank": "node --test scripts/build-drink-bank.test.mjs scripts/build-drink-bank.network.test.mjs scripts/game-logic.test.mjs scripts/track.test.mjs",
+    "validate:data": "node scripts/validate-data.mjs"
+  },
+  "dependencies": {
+    "maplibre-gl": "^6.22.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "topojson-client": "^3.1.0",
+    "vite": "^8.4.2",
+    "world-atlas": "^2.0.2"
+  }
+}

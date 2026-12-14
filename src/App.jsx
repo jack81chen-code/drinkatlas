@@ -1,0 +1,191 @@
+import { useEffect, useState } from 'react'
+import AgeGate from './components/AgeGate.jsx'
+import GameScreen from './components/GameScreen.jsx'
+import Results from './components/Results.jsx'
+import StartScreen from './components/StartScreen.jsx'
+import StatsModal from './components/StatsModal.jsx'
+import {
+  DRINK_BY_ID,
+  ROUNDS,
+  buildDailyFlight,
+  buildPracticeFlight,
+  dayNumber,
+  localDateStr,
+} from './lib/flight.js'
+import { casualScore, cluePenalty, haversineKm, scoreFromKm } from './lib/geo.js'
+import { KEYS, load, save } from './lib/storage.js'
+import { loadStats, recordFlight } from './lib/stats.js'
+import { track } from './lib/track.js'
+
+function newSession(mode, difficulty) {
+  const date = localDateStr()
+  return {
+    mode,
+    difficulty, // fixed for the whole flight
+    date,
+    dayNo: dayNumber(date),
+    ids: mode === 'daily' ? buildDailyFlight(date) : buildPracticeFlight(),
+    guesses: [],
+    phase: 'guess', // 'guess' | 'reveal'
+    finished: false,
+    recorded: false,
+  }
+}
+
+/** Today's saved Daily flight (started or finished), or null. Its difficulty is whatever it was started with. */
+function savedDaily() {
+  const saved = load(KEYS.session)
+  const today = localDateStr()
+  const valid =
+    saved &&
+    saved.date === today &&
+    saved.mode === 'daily' &&
+    Array.isArray(saved.ids) &&
+    saved.ids.length === ROUNDS &&
+    saved.ids.every((id) => DRINK_BY_ID[id])
+  if (!valid) return null
+  return { ...saved, difficulty: saved.difficulty === 'casual' ? 'casual' : 'explorer' } // saves from before this field are Explorer
+}
+
+export default function App() {
+  const [ageOk, setAgeOk] = useState(() => load(KEYS.age) === true)
+  const [session, setSession] = useState(null) // null = main page
+  const [palate, setPalate] = useState(() => load(KEYS.palate, {}))
+  const [stats, setStats] = useState(loadStats)
+  const [showStats, setShowStats] = useState(false)
+  const [todayCount, setTodayCount] = useState(null) // finished players for this Daily, from /api/track; null = not available
+  // 'casual' (pick 1 of 4 pins, continent hint) is the default on first visit; 'explorer' is free-tap with no hint.
+  const [difficulty, setDifficultyState] = useState(() => (load(KEYS.difficulty) === 'explorer' ? 'explorer' : 'casual'))
+  function setDifficulty(d) {
+    setDifficultyState(d)
+    save(KEYS.difficulty, d)
+  }
+
+  useEffect(() => {
+    if (session?.mode === 'daily') save(KEYS.session, session)
+  }, [session])
+
+  // Anonymous counting, never blocking the game. One game_start per page load once the age gate is passed.
+  useEffect(() => {
+    if (ageOk) track('game_start', { date: localDateStr() })
+  }, [ageOk])
+  // When a Daily flight is finished (also when its results are opened again): the server counts each player once per day,
+  // so repeating the call only fetches the current number.
+  const finishedDaily = session?.finished && session.mode === 'daily'
+  const dailyDate = session?.date
+  const dailyTotal = finishedDaily ? session.guesses.reduce((s, g) => s + g.pts, 0) : 0
+  useEffect(() => {
+    if (!finishedDaily) return
+    let live = true
+    track('daily_complete', { date: dailyDate, score: dailyTotal }).then((n) => live && setTodayCount(n))
+    return () => {
+      live = false
+    }
+  }, [finishedDaily, dailyDate, dailyTotal])
+
+  function confirmAge() {
+    save(KEYS.age, true)
+    setAgeOk(true)
+  }
+
+  function lock(pin, drink, cluesOpened) {
+    const km = haversineKm(pin, drink.origin)
+    const penalty = cluePenalty(cluesOpened)
+    const casual = session.difficulty === 'casual'
+    const correct = km < 1 // Casual pins are exact copies of an origin; decoys are at least 700 km away
+    const base = casual ? casualScore(correct) : scoreFromKm(km)
+    const pts = Math.max(0, base - penalty)
+    setSession((s) => ({
+      ...s,
+      guesses: [...s.guesses, { lat: pin.lat, lng: pin.lng, km, pts, penalty, clues: cluesOpened, difficulty: session.difficulty, ...(casual ? { correct } : {}) }],
+      phase: 'reveal',
+    }))
+  }
+
+  function next() {
+    if (session.guesses.length < ROUNDS) {
+      setSession({ ...session, phase: 'guess' })
+      return
+    }
+    // Round 5 finished: record the palate once for the daily flight.
+    if (session.mode === 'daily' && !session.recorded) {
+      const p = { ...palate }
+      session.guesses.forEach((g, i) => {
+        const fam = DRINK_BY_ID[session.ids[i]].family
+        const cur = p[fam] || { sum: 0, n: 0 }
+        p[fam] = { sum: cur.sum + g.pts, n: cur.n + 1 }
+      })
+      setPalate(p)
+      save(KEYS.palate, p)
+      // Stats and streak: once per finished Daily flight (the `recorded` flag stops a refresh from counting it twice).
+      const total = session.guesses.reduce((s, g) => s + g.pts, 0)
+      const next = recordFlight(stats, session.date, total, session.difficulty)
+      setStats(next)
+      save(KEYS.stats, next)
+    }
+    setSession({ ...session, finished: true, recorded: true })
+  }
+
+  // Main page actions. Daily progress is saved on every change, so Menu then Continue resumes it.
+  function playDaily() {
+    setSession(savedDaily() ?? newSession('daily', difficulty))
+  }
+  function playPractice(d = difficulty) {
+    setSession(newSession('practice', d))
+  }
+
+  function restoreBackup(s, p) {
+    setStats(s)
+    save(KEYS.stats, s)
+    setPalate(p)
+    save(KEYS.palate, p)
+  }
+  const statsModal = showStats ? <StatsModal stats={stats} palate={palate} onRestore={restoreBackup} onClose={() => setShowStats(false)} /> : null
+
+  if (!ageOk) return <AgeGate onConfirm={confirmAge} />
+  if (!session) {
+    const saved = savedDaily()
+    return (
+      <>
+      <StartScreen
+        onStats={() => setShowStats(true)}
+        difficulty={difficulty}
+        onDifficulty={setDifficulty}
+        daily={{ saved, dayNo: dayNumber(localDateStr()) }}
+        onDaily={playDaily}
+        onPractice={() => playPractice()}
+      />
+      {statsModal}
+      </>
+    )
+  }
+
+  if (session.finished) {
+    return (
+      <>
+      <Results
+        onStats={() => setShowStats(true)}
+        todayCount={todayCount}
+        session={session}
+        palate={palate}
+        onPractice={() => playPractice(session.difficulty)}
+        onHome={() => setSession(null)}
+      />
+      {statsModal}
+      </>
+    )
+  }
+
+  return (
+    <>
+    <GameScreen
+      onStats={() => setShowStats(true)}
+      session={session}
+      onLock={lock}
+      onNext={next}
+      onHome={() => setSession(null)}
+    />
+    {statsModal}
+    </>
+  )
+}

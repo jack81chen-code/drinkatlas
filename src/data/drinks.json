@@ -1,0 +1,3966 @@
+[
+  {
+    "id": "guinness-draught",
+    "name": "Guinness Draught",
+    "family": "beer",
+    "style": "Irish Dry Stout",
+    "abv": 4.2,
+    "glass": "pint",
+    "color": "#1b0f0a",
+    "foam": true,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 6,
+      "body": 6,
+      "oak": 3,
+      "acidity": 3
+    },
+    "clues": [
+      "Pours with a cascading haze and settles under a thick, creamy tan head.",
+      "Roasted unmalted barley delivers coffee and dark chocolate notes with a dry finish.",
+      "Its founder signed a 9,000 year lease on the brewery site in 1759."
+    ],
+    "country": "Ireland",
+    "continent": "Europe",
+    "region": "St James's Gate, Dublin",
+    "origin": {
+      "lat": 53.3418,
+      "lng": -6.2867,
+      "precision": "exact"
+    },
+    "story": "Arthur Guinness took over a brewery at St James's Gate in 1759 on a 9,000 year lease. The dry stout grew out of the London porter style and became Ireland's best-known beer export.",
+    "image": "/drinks/guinness-draught.webp",
+    "wikipedia": {
+      "title": "Guinness",
+      "url": "https://en.wikipedia.org/wiki/Guinness"
+    },
+    "imageCredit": {
+      "author": "Gerd Eichmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ballyshannon-30-Market_Str-Guinness_2a-2017-gje.jpg",
+      "file": "File:Ballyshannon-30-Market Str-Guinness 2a-2017-gje.jpg",
+      "attribution": "\"Ballyshannon-30-Market Str-Guinness 2a-2017-gje\", by Gerd Eichmann, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "pilsner-urquell",
+    "name": "Pilsner Urquell",
+    "family": "beer",
+    "style": "Czech Pilsner",
+    "abv": 4.4,
+    "glass": "pilsner",
+    "color": "#e9a82a",
+    "foam": true,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 6,
+      "body": 4,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Brilliant gold, bready malt and a crisp, snappy bitterness.",
+      "Brewed with very soft water and floral, spicy noble hops.",
+      "A Bavarian brewer hired in 1842 created this style, which is now copied worldwide."
+    ],
+    "country": "Czechia",
+    "continent": "Europe",
+    "region": "Plzeň, Bohemia",
+    "origin": {
+      "lat": 49.7475,
+      "lng": 13.3776,
+      "precision": "exact"
+    },
+    "story": "In 1842 Bavarian brewer Josef Groll brewed the first golden lager in Plzeň, combining pale malt, Saaz hops and the city's very soft water. The style spread across the world under the name pilsner.",
+    "image": "/drinks/pilsner-urquell.webp",
+    "wikipedia": {
+      "title": "Pilsner Urquell",
+      "url": "https://en.wikipedia.org/wiki/Pilsner_Urquell"
+    },
+    "imageCredit": {
+      "author": "M4r51n",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_bottle_of_Pilsner_Urquell.jpg",
+      "file": "File:A bottle of Pilsner Urquell.jpg",
+      "attribution": "\"A bottle of Pilsner Urquell\", by M4r51n, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "gueuze-lambic",
+    "name": "Gueuze (Lambic Blend)",
+    "family": "beer",
+    "style": "Spontaneously Fermented Sour Beer",
+    "abv": 5,
+    "glass": "tulip",
+    "color": "#d9a43a",
+    "foam": true,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 1,
+      "body": 3,
+      "oak": 4,
+      "acidity": 9
+    },
+    "clues": [
+      "Champagne-like fizz, funky barnyard aromas and a lemony, tart bite.",
+      "Wort is cooled in open vessels overnight and fermented by wild yeast and bacteria.",
+      "Aged in oak, then blended young with old in the rolling countryside just southwest of a European capital."
+    ],
+    "country": "Belgium",
+    "continent": "Europe",
+    "region": "Pajottenland and Senne Valley, near Brussels",
+    "origin": {
+      "lat": 50.7667,
+      "lng": 4.3,
+      "precision": "area"
+    },
+    "story": "Lambic is brewed in the Senne Valley and surrounding Pajottenland without added yeast. Brewers blend young and old lambics and let them referment in bottle to make gueuze.",
+    "image": "/drinks/gueuze-lambic.webp",
+    "wikipedia": {
+      "title": "Gueuze",
+      "url": "https://en.wikipedia.org/wiki/Gueuze"
+    },
+    "imageCredit": {
+      "author": "Strangerhappenings",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oude_Gueuze_bottle.png",
+      "file": "File:Oude Gueuze bottle.png",
+      "attribution": "\"Oude Gueuze bottle\", by Strangerhappenings, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "champagne",
+    "name": "Champagne",
+    "family": "wine",
+    "style": "Traditional Method Sparkling Wine",
+    "abv": 12,
+    "glass": "flute",
+    "color": "#eedc9a",
+    "foam": false,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 2,
+      "body": 4,
+      "oak": 2,
+      "acidity": 8
+    },
+    "clues": [
+      "Fine bubbles, brioche, green apple and chalky minerality.",
+      "A second fermentation happens inside each bottle.",
+      "Aged in kilometres of chalk cellars at a cool northern limit for grape growing."
+    ],
+    "country": "France",
+    "continent": "Europe",
+    "region": "Épernay, Champagne",
+    "origin": {
+      "lat": 49.0393,
+      "lng": 3.9588,
+      "precision": "area"
+    },
+    "story": "Wines from Chardonnay, Pinot Noir and Pinot Meunier are bottled with sugar and yeast so they ferment a second time, trapping carbon dioxide. Chalk cellars under Épernay and Reims keep the bottles cool.",
+    "image": "/drinks/champagne.webp",
+    "wikipedia": {
+      "title": "Champagne",
+      "url": "https://en.wikipedia.org/wiki/Champagne"
+    },
+    "imageCredit": {
+      "author": "bgvjpe",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Glass_of_champagne.jpg",
+      "file": "File:Glass of champagne.jpg",
+      "attribution": "\"Glass of champagne\", by bgvjpe, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "mosel-riesling",
+    "name": "Mosel Riesling Kabinett",
+    "family": "wine",
+    "style": "Off-dry White Wine",
+    "abv": 9,
+    "glass": "whitewine",
+    "color": "#e6df93",
+    "foam": false,
+    "sensory": {
+      "sweetness": 6,
+      "bitterness": 1,
+      "body": 3,
+      "oak": 0,
+      "acidity": 8
+    },
+    "clues": [
+      "Pale, light and low in alcohol, with lime, peach and wet slate.",
+      "A tightrope of sweetness and racing acidity.",
+      "Vines cling to some of the steepest slate slopes in the world along a winding river."
+    ],
+    "country": "Germany",
+    "continent": "Europe",
+    "region": "Bernkastel-Kues, Mosel",
+    "origin": {
+      "lat": 49.9164,
+      "lng": 7.0653,
+      "precision": "area"
+    },
+    "story": "Riesling on the Mosel's blue and grey slate slopes ripens slowly in a cool climate. Kabinett wines are picked ripe but light, often finishing with a touch of natural sweetness.",
+    "image": "/drinks/mosel-riesling.webp",
+    "wikipedia": {
+      "title": "Mosel (wine region)",
+      "url": "https://en.wikipedia.org/wiki/Mosel_(wine_region)"
+    },
+    "imageCredit": {
+      "author": "Friedrich Petersdorff",
+      "license": "CC BY-SA 2.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:080110_zell_mosel.JPG",
+      "file": "File:080110 zell mosel.JPG",
+      "attribution": "\"080110 zell mosel\", by Friedrich Petersdorff, CC BY-SA 2.0 de (https://creativecommons.org/licenses/by-sa/2.0/de/deed.en), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "mendoza-malbec",
+    "name": "Mendoza Malbec",
+    "family": "wine",
+    "style": "Full-bodied Red Wine",
+    "abv": 14,
+    "glass": "redwine",
+    "color": "#4a1230",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 6,
+      "body": 8,
+      "oak": 5,
+      "acidity": 5
+    },
+    "clues": [
+      "Inky purple, with plum, blackberry and violets.",
+      "Plush tannins and a touch of vanilla from oak.",
+      "Grown high in the foothills of a great mountain range, irrigated by snowmelt."
+    ],
+    "country": "Argentina",
+    "continent": "South America",
+    "region": "Luján de Cuyo, Mendoza",
+    "origin": {
+      "lat": -33.0357,
+      "lng": -68.8733,
+      "precision": "area"
+    },
+    "story": "Malbec came to Argentina from southwest France in the 19th century and found a home at altitude in Mendoza. Sunny days, cool nights and Andean snowmelt give dark, ripe wines.",
+    "image": "/drinks/mendoza-malbec.webp",
+    "wikipedia": {
+      "title": "Malbec",
+      "url": "https://en.wikipedia.org/wiki/Malbec"
+    },
+    "imageCredit": {
+      "author": "Ian L",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Malbec_grapes.jpg",
+      "file": "File:Malbec grapes.jpg",
+      "attribution": "\"Malbec grapes\", by Ian L, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "tawny-port",
+    "name": "Tawny Port",
+    "family": "fortified",
+    "style": "Aged Fortified Wine",
+    "abv": 20,
+    "glass": "copita",
+    "color": "#8a3b18",
+    "foam": false,
+    "sensory": {
+      "sweetness": 8,
+      "bitterness": 3,
+      "body": 7,
+      "oak": 7,
+      "acidity": 4
+    },
+    "clues": [
+      "Amber-brown, with walnut, caramel, dried fig and orange peel.",
+      "Grape spirit is added mid-fermentation to stop it and keep the sweetness.",
+      "Grown on terraced schist hills in a river valley whose boundaries were formally demarcated in 1756."
+    ],
+    "country": "Portugal",
+    "continent": "Europe",
+    "region": "Douro Valley (Pinhão)",
+    "origin": {
+      "lat": 41.19,
+      "lng": -7.544,
+      "precision": "area"
+    },
+    "story": "Port is made in the Douro Valley, where spirit is added to fermenting wine. Tawny styles age for years in wooden barrels, losing colour and gaining nutty complexity.",
+    "image": "/drinks/tawny-port.webp",
+    "wikipedia": {
+      "title": "Port wine",
+      "url": "https://en.wikipedia.org/wiki/Port_wine"
+    },
+    "imageCredit": {
+      "author": "Jon Sullivan",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Port_wine.jpg",
+      "file": "File:Port wine.jpg",
+      "attribution": "\"Port wine\", by Jon Sullivan, Public domain, via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "fino-sherry",
+    "name": "Fino Sherry",
+    "family": "fortified",
+    "style": "Dry Biologically Aged Sherry",
+    "abv": 15,
+    "glass": "copita",
+    "color": "#e6d676",
+    "foam": false,
+    "sensory": {
+      "sweetness": 0,
+      "bitterness": 3,
+      "body": 3,
+      "oak": 3,
+      "acidity": 5
+    },
+    "clues": [
+      "Bone dry and pale, with almond, green olive and bread dough.",
+      "A layer of yeast called flor protects the wine from air as it ages.",
+      "Blended through a solera system of stacked barrels near the Atlantic in a chalky white-soil region."
+    ],
+    "country": "Spain",
+    "continent": "Europe",
+    "region": "Jerez de la Frontera, Andalusia",
+    "origin": {
+      "lat": 36.685,
+      "lng": -6.137,
+      "precision": "area"
+    },
+    "story": "Palomino grapes grown on chalky albariza soil become fino when flor yeast forms on the wine. Fractional blending in a solera keeps a consistent style year after year.",
+    "image": "/drinks/fino-sherry.webp",
+    "wikipedia": {
+      "title": "Sherry",
+      "url": "https://en.wikipedia.org/wiki/Sherry"
+    },
+    "imageCredit": {
+      "author": "Trabajo propio",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:CataJerez.jpg",
+      "file": "File:CataJerez.jpg",
+      "attribution": "\"CataJerez\", by Trabajo propio, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "vermouth-di-torino",
+    "name": "Vermouth di Torino",
+    "family": "fortified",
+    "style": "Aromatised Wine",
+    "abv": 16,
+    "glass": "tumbler",
+    "color": "#7b351a",
+    "foam": false,
+    "sensory": {
+      "sweetness": 7,
+      "bitterness": 6,
+      "body": 5,
+      "oak": 2,
+      "acidity": 3
+    },
+    "clues": [
+      "Spiced, herbal and bittersweet, with vanilla and orange peel.",
+      "Wine is infused with botanicals, including wormwood, then fortified.",
+      "Traditionally credited to a shopkeeper in a northern Italian city in the 18th century."
+    ],
+    "country": "Italy",
+    "continent": "Europe",
+    "region": "Turin, Piedmont",
+    "origin": {
+      "lat": 45.0703,
+      "lng": 7.6869,
+      "precision": "area"
+    },
+    "story": "Turin became the centre of vermouth production in the late 1700s. Aromatised with wormwood (Wermut in German) and other botanicals, it is a key ingredient in classics like the Negroni and Manhattan.",
+    "image": "/drinks/vermouth-di-torino.webp",
+    "wikipedia": {
+      "title": "Vermouth",
+      "url": "https://en.wikipedia.org/wiki/Vermouth"
+    },
+    "imageCredit": {
+      "author": "Kenneth C. Zirkel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Four_bottles_of_vermouth.jpg",
+      "file": "File:Four bottles of vermouth.jpg",
+      "attribution": "\"Four bottles of vermouth\", by Kenneth C. Zirkel, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "asturian-sidra",
+    "name": "Sidra Natural Asturiana",
+    "family": "cider",
+    "style": "Natural Dry Cider",
+    "abv": 6,
+    "glass": "tumbler",
+    "color": "#d8c35a",
+    "foam": false,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 3,
+      "body": 2,
+      "oak": 0,
+      "acidity": 8
+    },
+    "clues": [
+      "Cloudy, still and sharply acidic, with funky green apple.",
+      "It must be poured from a great height to wake it up, and drunk immediately.",
+      "Made in a green coastal region on the north coast of the Iberian Peninsula."
+    ],
+    "country": "Spain",
+    "continent": "Europe",
+    "region": "Villaviciosa, Asturias",
+    "origin": {
+      "lat": 43.4811,
+      "lng": -5.435,
+      "precision": "area"
+    },
+    "story": "Asturias is Spain's cider heartland. Servers practise escanciar, pouring a thin stream from above the head into a wide glass to aerate the still cider.",
+    "wikipedia": {
+      "title": "Asturian cuisine",
+      "url": "https://en.wikipedia.org/wiki/Asturian_cuisine"
+    },
+    "image": null
+  },
+  {
+    "id": "english-perry",
+    "name": "Traditional English Perry",
+    "family": "cider",
+    "style": "Perry from Perry Pears",
+    "abv": 6.5,
+    "glass": "tulip",
+    "color": "#ead78a",
+    "foam": false,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 4,
+      "body": 3,
+      "oak": 0,
+      "acidity": 5
+    },
+    "clues": [
+      "Pale gold, floral, with ripe pear, honey and a gentle tannic grip.",
+      "Made from small, hard pears that are inedible raw, sometimes from trees centuries old.",
+      "Traditionally made across three counties in the west of England, near the Malvern Hills."
+    ],
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "region": "Three Counties (Herefordshire, Gloucestershire, Worcestershire)",
+    "origin": {
+      "lat": 52.0344,
+      "lng": -2.4249,
+      "precision": "area"
+    },
+    "story": "Perry pear orchards cluster around the Malvern Hills and Severn valley. The pears are high in tannin and sorbitol, giving a distinctive, slightly sweet finish unlike eating pears.",
+    "image": null
+  },
+  {
+    "id": "ethiopian-tej",
+    "name": "Tej",
+    "family": "mead",
+    "style": "Honey Wine with Gesho",
+    "abv": 9,
+    "glass": "flask",
+    "color": "#e0a526",
+    "foam": false,
+    "sensory": {
+      "sweetness": 5,
+      "bitterness": 4,
+      "body": 4,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Cloudy golden honey wine with a green, slightly bitter edge.",
+      "Gesho, a shrub related to buckthorn, is used the way hops are in beer.",
+      "Traditionally served in a round-bottomed flask called a berele."
+    ],
+    "country": "Ethiopia",
+    "continent": "Africa",
+    "region": "Addis Ababa and the highlands",
+    "origin": {
+      "lat": 9.032,
+      "lng": 38.7469,
+      "precision": "area"
+    },
+    "story": "Tej is the traditional honey wine of Ethiopia and is served at celebrations. Gesho leaves and sticks are added to balance sweetness with a gentle bitterness.",
+    "image": null
+  },
+  {
+    "id": "polish-poltorak",
+    "name": "Półtorak",
+    "family": "mead",
+    "style": "Traditional Sweet Mead",
+    "abv": 16,
+    "glass": "goblet",
+    "color": "#d79a1c",
+    "foam": false,
+    "sensory": {
+      "sweetness": 8,
+      "bitterness": 1,
+      "body": 8,
+      "oak": 4,
+      "acidity": 3
+    },
+    "clues": [
+      "Dark gold, syrupy and warming, with wildflower honey and baking spice.",
+      "Its name refers to the ratio of honey to water in the must.",
+      "Aged for years in oak in a Central European country with a long beekeeping tradition."
+    ],
+    "country": "Poland",
+    "continent": "Europe",
+    "region": "Lublin region (representative)",
+    "origin": {
+      "lat": 51.2465,
+      "lng": 22.5684,
+      "precision": "disputed"
+    },
+    "story": "Polish mead is classed by honey to water ratio, and półtorak is among the richest. Mead has been part of Polish feasting and gift-giving for centuries. The pin marks a representative production area.",
+    "wikipedia": {
+      "title": "Półtorak",
+      "url": "https://en.wikipedia.org/wiki/P%C3%B3%C5%82torak"
+    },
+    "image": null
+  },
+  {
+    "id": "junmai-ginjo-sake",
+    "name": "Junmai Ginjo Sake",
+    "family": "traditional",
+    "style": "Rice Wine",
+    "abv": 15.5,
+    "glass": "cup",
+    "color": "#eef0e3",
+    "foam": false,
+    "sensory": {
+      "sweetness": 4,
+      "bitterness": 1,
+      "body": 3,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Clear and delicate, with melon, pear and a clean, soft finish.",
+      "Rice is polished to at least 40 percent loss before being brewed with koji mould.",
+      "Famed brewing district with a coastal port city and hard mineral water from a nearby mountain range."
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "region": "Nada, Kobe (Nada-gogō)",
+    "origin": {
+      "lat": 34.73,
+      "lng": 135.33,
+      "precision": "area"
+    },
+    "story": "The Nada district, between Kobe and Nishinomiya, is Japan's largest sake producing area, helped by mineral-rich miyamizu water and nearby rice.",
+    "image": "/drinks/junmai-ginjo-sake.webp",
+    "wikipedia": {
+      "title": "Sake",
+      "url": "https://en.wikipedia.org/wiki/Sake"
+    },
+    "imageCredit": {
+      "author": "Intforce",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Overflowing_sake_glass_in_masu.jpg",
+      "file": "File:Overflowing sake glass in masu.jpg",
+      "attribution": "\"Overflowing sake glass in masu\", by Intforce, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "makgeolli",
+    "name": "Makgeolli",
+    "family": "traditional",
+    "style": "Unfiltered Rice Beverage",
+    "abv": 6,
+    "glass": "bowl",
+    "color": "#f0ecde",
+    "foam": false,
+    "sensory": {
+      "sweetness": 4,
+      "bitterness": 1,
+      "body": 5,
+      "oak": 0,
+      "acidity": 5
+    },
+    "clues": [
+      "Milky white, lightly sparkling, creamy and tangy-sweet.",
+      "Fermented with nuruk, a wheat starter culture, and often shaken before serving.",
+      "Served in a metal or ceramic bowl from a kettle in a peninsula nation."
+    ],
+    "country": "South Korea",
+    "continent": "Asia",
+    "region": "Jeonju (representative)",
+    "origin": {
+      "lat": 35.8242,
+      "lng": 127.148,
+      "precision": "disputed"
+    },
+    "story": "Makgeolli is Korea's traditional rice beverage, with a history of centuries. Jeonju is a well known food and makgeolli city. The pin is representative as the drink is made nationwide.",
+    "image": "/drinks/makgeolli.webp",
+    "wikipedia": {
+      "title": "Makgeolli",
+      "url": "https://en.wikipedia.org/wiki/Makgeolli"
+    },
+    "imageCredit": {
+      "author": "국립국어원",
+      "license": "CC BY-SA 2.0 kr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Makgeolli_2.jpg",
+      "file": "File:Makgeolli 2.jpg",
+      "attribution": "\"Makgeolli 2\", by 국립국어원, CC BY-SA 2.0 kr (https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "pulque",
+    "name": "Pulque",
+    "family": "traditional",
+    "style": "Fermented Agave Sap",
+    "abv": 5,
+    "glass": "tumbler",
+    "color": "#efe8dc",
+    "foam": false,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 1,
+      "body": 5,
+      "oak": 0,
+      "acidity": 6
+    },
+    "clues": [
+      "Milky, slightly viscous, tart and yeasty, best drunk fresh.",
+      "Sap is collected from the heart of a giant succulent and fermented for days.",
+      "Linked to pre-Columbian highland cultures and traditionally sold in dedicated neighbourhood bars."
+    ],
+    "country": "Mexico",
+    "continent": "North America",
+    "region": "Apan, Hidalgo (central highlands)",
+    "origin": {
+      "lat": 19.71,
+      "lng": -98.45,
+      "precision": "area"
+    },
+    "story": "Pulque is made from aguamiel, the sap of mature maguey plants, in the central Mexican highlands. It has deep roots in Mesoamerican ritual and daily life.",
+    "image": "/drinks/pulque.webp",
+    "wikipedia": {
+      "title": "Pulque",
+      "url": "https://en.wikipedia.org/wiki/Pulque"
+    },
+    "imageCredit": {
+      "author": "AlejandroLinaresGarcia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pulquebottle.JPG",
+      "file": "File:Pulquebottle.JPG",
+      "attribution": "\"Pulquebottle\", by AlejandroLinaresGarcia, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "islay-single-malt",
+    "name": "Islay Single Malt Scotch",
+    "family": "spirits",
+    "style": "Peated Whisky",
+    "abv": 46,
+    "glass": "glencairn",
+    "color": "#c78a2c",
+    "foam": false,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 4,
+      "body": 7,
+      "oak": 10,
+      "acidity": 2
+    },
+    "clues": [
+      "Pale gold, with iodine, medicinal notes and thick bonfire smoke.",
+      "Barley is dried over burning peat, then aged in used oak barrels.",
+      "Distilled on a rugged island in the Inner Hebrides, and many of its distilleries sit right on the shoreline."
+    ],
+    "country": "Scotland, United Kingdom",
+    "continent": "Europe",
+    "region": "Isle of Islay, Inner Hebrides",
+    "origin": {
+      "lat": 55.627,
+      "lng": -6.155,
+      "precision": "area"
+    },
+    "story": "Islay whiskies are famous for peat smoke and maritime character. Distilleries line the island's south coast, and the island is only about 25 miles long.",
+    "image": null
+  },
+  {
+    "id": "tequila-blanco",
+    "name": "Tequila Blanco",
+    "family": "spirits",
+    "style": "100% Agave Spirit",
+    "abv": 40,
+    "glass": "cordial",
+    "color": "#e8f0f2",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 3,
+      "body": 4,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Clear and peppery, with cooked agave, citrus peel and herbs.",
+      "Distilled from the roasted heart of a blue succulent.",
+      "Named for a town and surrounding area in a western Mexican state with volcanic red soil."
+    ],
+    "country": "Mexico",
+    "continent": "North America",
+    "region": "Tequila, Jalisco",
+    "origin": {
+      "lat": 20.8819,
+      "lng": -103.8372,
+      "precision": "exact"
+    },
+    "story": "Tequila must be made from blue Weber agave in designated areas, centred on the state of Jalisco. The town of Tequila and its agave landscape are a UNESCO World Heritage site.",
+    "image": "/drinks/tequila-blanco.webp",
+    "wikipedia": {
+      "title": "Tequila",
+      "url": "https://en.wikipedia.org/wiki/Tequila"
+    },
+    "imageCredit": {
+      "author": "T2O media México",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Paisaje_agavero_de_Jose_Cuervo_en_Tequila,_Jalisco.jpg",
+      "file": "File:Paisaje agavero de Jose Cuervo en Tequila, Jalisco.jpg",
+      "attribution": "\"Paisaje agavero de Jose Cuervo en Tequila, Jalisco\", by T2O media México, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "cognac",
+    "name": "Cognac VSOP",
+    "family": "spirits",
+    "style": "Grape Brandy",
+    "abv": 40,
+    "glass": "snifter",
+    "color": "#b86a1d",
+    "foam": false,
+    "sensory": {
+      "sweetness": 4,
+      "bitterness": 3,
+      "body": 6,
+      "oak": 7,
+      "acidity": 3
+    },
+    "clues": [
+      "Amber, with dried apricot, vanilla and floral grape notes.",
+      "Distilled twice in copper pot stills, then aged in French oak.",
+      "Named after a town on a river in the west of its country, near the Atlantic."
+    ],
+    "country": "France",
+    "continent": "Europe",
+    "region": "Cognac, Charente",
+    "origin": {
+      "lat": 45.6948,
+      "lng": -0.329,
+      "precision": "area"
+    },
+    "story": "Cognac is double distilled from white wine, mostly Ugni Blanc, then aged in oak. Houses along the Charente river blend eaux-de-vie of different ages.",
+    "image": "/drinks/cognac.webp",
+    "wikipedia": {
+      "title": "Cognac",
+      "url": "https://en.wikipedia.org/wiki/Cognac"
+    },
+    "imageCredit": {
+      "author": "Didier Descouens",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cognac_glass.jpg",
+      "file": "File:Cognac glass.jpg",
+      "attribution": "\"Cognac glass\", by Didier Descouens, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "green-chartreuse",
+    "name": "Green Chartreuse",
+    "family": "liqueurs",
+    "style": "Herbal Liqueur",
+    "abv": 55,
+    "glass": "cordial",
+    "color": "#7cc13a",
+    "foam": false,
+    "sensory": {
+      "sweetness": 6,
+      "bitterness": 6,
+      "body": 7,
+      "oak": 3,
+      "acidity": 2
+    },
+    "clues": [
+      "Vivid green, intensely herbal, with mint, pine resin and honey.",
+      "Said to blend 130 plants, a recipe known to only a few people.",
+      "Made by monks in an Alpine mountain range, named for their order."
+    ],
+    "country": "France",
+    "continent": "Europe",
+    "region": "Chartreuse Mountains, Isère (monastery area)",
+    "origin": {
+      "lat": 45.363,
+      "lng": 5.788,
+      "precision": "area"
+    },
+    "story": "Carthusian monks have produced Chartreuse in the Chartreuse massif since the 1700s, working from an older elixir manuscript. The green colour is natural and the name gave us the word chartreuse for the shade.",
+    "image": null,
+    "wikipedia": {
+      "title": "Chartreuse (liqueur)",
+      "url": "https://en.wikipedia.org/wiki/Chartreuse_(liqueur)"
+    }
+  },
+  {
+    "id": "limoncello",
+    "name": "Limoncello",
+    "family": "liqueurs",
+    "style": "Lemon Liqueur",
+    "abv": 28,
+    "glass": "cordial",
+    "color": "#f1de43",
+    "foam": false,
+    "sensory": {
+      "sweetness": 9,
+      "bitterness": 1,
+      "body": 5,
+      "oak": 0,
+      "acidity": 4
+    },
+    "clues": [
+      "Bright yellow, thick and sugary, bursting with lemon zest.",
+      "Made by steeping lemon peel in neutral spirit, then adding sugar syrup.",
+      "Served ice cold after dinner on a famous coast in southern Italy."
+    ],
+    "country": "Italy",
+    "continent": "Europe",
+    "region": "Sorrento and Amalfi Coast, Campania",
+    "origin": {
+      "lat": 40.6263,
+      "lng": 14.3758,
+      "precision": "disputed"
+    },
+    "story": "Several towns around the Bay of Naples, including Sorrento, Amalfi and Capri, claim limoncello. Sfusato lemons from the coast are prized for their fragrant peel.",
+    "image": "/drinks/limoncello.webp",
+    "wikipedia": {
+      "title": "Limoncello",
+      "url": "https://en.wikipedia.org/wiki/Limoncello"
+    },
+    "imageCredit": {
+      "author": "Ziko",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Flessen_drank.jpg",
+      "file": "File:Flessen drank.jpg",
+      "attribution": "\"Flessen drank\", by Ziko, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "tokyo-chuhai",
+    "name": "Lemon Chū-hai",
+    "family": "rtd",
+    "style": "Shochu Highball in a Can",
+    "abv": 5,
+    "glass": "highball",
+    "color": "#e6e98a",
+    "foam": false,
+    "sensory": {
+      "sweetness": 4,
+      "bitterness": 2,
+      "body": 1,
+      "oak": 0,
+      "acidity": 6
+    },
+    "clues": [
+      "Light, fizzy, citrusy, and sold in colourful cans from vending machines.",
+      "Distilled spirit, soda and flavouring, a descendant of a working-class highball.",
+      "Its name is short for shochu highball, and it grew popular in the postwar years in a vast capital."
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "region": "Tokyo",
+    "origin": {
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "precision": "area"
+    },
+    "story": "Chū-hai, short for shōchū highball, is said to have started in Tokyo's working-class districts after the Second World War. Canned versions are now among Japan's best-selling drinks.",
+    "image": "/drinks/tokyo-chuhai.webp",
+    "wikipedia": {
+      "title": "Chūhai",
+      "url": "https://en.wikipedia.org/wiki/Ch%C5%ABhai"
+    },
+    "imageCredit": {
+      "author": "Quercus acuta",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C5%ABhai_-_01.jpg",
+      "file": "File:Chūhai - 01.jpg",
+      "attribution": "\"Chūhai - 01\", by Quercus acuta, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "hard-seltzer",
+    "name": "Hard Seltzer",
+    "family": "rtd",
+    "style": "Flavoured Sparkling Malt or Sugar Base",
+    "abv": 5,
+    "glass": "can",
+    "color": "#bfe3ee",
+    "foam": false,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 0,
+      "body": 1,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Clear, bubbly and barely flavoured, with the lightest hint of fruit.",
+      "Low in calories and marketed to a health-conscious summer crowd.",
+      "Its sales boom in the late 2010s was an American phenomenon."
+    ],
+    "country": "United States",
+    "continent": "North America",
+    "region": "Chicago, Illinois (US brand headquarters)",
+    "origin": {
+      "lat": 41.8781,
+      "lng": -87.6298,
+      "precision": "disputed"
+    },
+    "story": "Flavoured alcoholic seltzers existed earlier, but the US category exploded around 2019. The pin marks a representative hub for the boom rather than a single invention site.",
+    "image": null
+  },
+  {
+    "id": "kombucha",
+    "name": "Kombucha",
+    "family": "lowno",
+    "style": "Fermented Sweet Tea",
+    "abv": 0.5,
+    "glass": "jar",
+    "color": "#c58a3b",
+    "foam": false,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 2,
+      "body": 2,
+      "oak": 0,
+      "acidity": 7
+    },
+    "clues": [
+      "Tart, lightly effervescent and vinegary, with a floating pancake of microbes.",
+      "A SCOBY ferments sweetened tea into a probiotic drink.",
+      "Folk tradition places its birth in the north-east of a large Asian country, with a long, uncertain history."
+    ],
+    "country": "China",
+    "continent": "Asia",
+    "region": "Northeast China (Manchuria, representative)",
+    "origin": {
+      "lat": 41.8057,
+      "lng": 123.4315,
+      "precision": "disputed"
+    },
+    "story": "Kombucha's early history is murky, with stories pointing to Manchuria and spread through Russia and Europe in the 20th century. Treat the pin as a best-supported traditional origin, not a certainty.",
+    "image": null
+  },
+  {
+    "id": "alkoholfrei-weissbier",
+    "name": "Alkoholfreies Weissbier",
+    "family": "lowno",
+    "style": "Alcohol-free Wheat Beer",
+    "abv": 0.4,
+    "glass": "weizen",
+    "color": "#e5b24a",
+    "foam": true,
+    "sensory": {
+      "sweetness": 4,
+      "bitterness": 2,
+      "body": 4,
+      "oak": 0,
+      "acidity": 4
+    },
+    "clues": [
+      "Cloudy gold, with banana, clove and a thick, long-lasting head.",
+      "Marketed as an isotonic recovery drink after exercise.",
+      "Served in a tall vase-shaped glass in a land famous for its beer purity law."
+    ],
+    "country": "Germany",
+    "continent": "Europe",
+    "region": "Munich, Bavaria (representative)",
+    "origin": {
+      "lat": 48.1351,
+      "lng": 11.582,
+      "precision": "disputed"
+    },
+    "story": "German brewers have long produced alcohol-free wheat beers, which are popular with athletes. Bavaria is the heartland of Weissbier, so Munich serves as a representative pin.",
+    "wikipedia": {
+      "title": "Distelhäuser Brewery",
+      "url": "https://en.wikipedia.org/wiki/Distelh%C3%A4user_Brewery"
+    },
+    "image": null
+  },
+  {
+    "id": "koelsch",
+    "name": "Kölsch",
+    "family": "beer",
+    "style": "Top-Fermented Pale Beer",
+    "abv": 4.8,
+    "glass": "pilsner",
+    "color": "#f2c14e",
+    "foam": true,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 3,
+      "body": 3,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Pale gold, crisp and delicately fruity, finishing clean and dry.",
+      "Brewed with top-fermenting yeast, then conditioned cold like a lager.",
+      "Served in tall, thin 200 ml cylinders by waiters who keep refilling your glass until you place a coaster on top."
+    ],
+    "country": "Germany",
+    "continent": "Europe",
+    "region": "Cologne, North Rhine-Westphalia",
+    "story": "Kölsch is a pale beer from Cologne, made with ale yeast but matured cold. The name is protected by a local brewers' agreement, and the beer is served in small straight glasses so it stays fresh and cold.",
+    "origin": {
+      "lat": 50.94,
+      "lng": 6.96,
+      "precision": "area"
+    },
+    "wikipedia": {
+      "title": "Kölsch (beer)",
+      "url": "https://en.wikipedia.org/wiki/K%C3%B6lsch_(beer)"
+    },
+    "image": "/drinks/koelsch.webp",
+    "imageCredit": {
+      "author": "User:Trexer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Zunft-K%C3%B6lsch_Glas.JPG",
+      "file": "File:Zunft-Kölsch Glas.JPG",
+      "attribution": "\"Zunft-Kölsch Glas\", by User:Trexer, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "saison-dupont",
+    "name": "Saison",
+    "family": "beer",
+    "style": "Farmhouse Ale",
+    "abv": 6.5,
+    "glass": "tulip",
+    "color": "#e0a526",
+    "foam": true,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 4,
+      "body": 3,
+      "oak": 0,
+      "acidity": 4
+    },
+    "clues": [
+      "Hazy gold, peppery and spicy, bone dry with a lively, champagne-like fizz.",
+      "Originally brewed in the cool months so farm workers had something to drink in summer.",
+      "Developed on farms in the French-speaking south of its home country, close to the border with France."
+    ],
+    "country": "Belgium",
+    "continent": "Europe",
+    "region": "Hainaut, Wallonia",
+    "story": "Saison means \"season\" in French. These farmhouse ales were brewed in winter and spring and stored for the hot months, and modern versions are typically dry, spicy and highly carbonated.",
+    "origin": {
+      "lat": 50.45,
+      "lng": 3.95,
+      "precision": "area"
+    },
+    "image": null
+  },
+  {
+    "id": "chianti-classico",
+    "name": "Chianti Classico",
+    "family": "wine",
+    "style": "Dry Red Wine",
+    "abv": 13.5,
+    "glass": "redwine",
+    "color": "#7a1f2b",
+    "foam": false,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 4,
+      "body": 6,
+      "oak": 4,
+      "acidity": 8
+    },
+    "clues": [
+      "Ruby red, with sour cherry, dried herbs and savoury, dusty tannins.",
+      "Built mainly on one thin-skinned red grape, and sold with a black rooster emblem on the neck.",
+      "Its heartland was marked out by a grand duke's decree in 1716, making it one of the earliest formally defined wine zones."
+    ],
+    "country": "Italy",
+    "continent": "Europe",
+    "region": "Chianti, Tuscany",
+    "story": "Chianti Classico comes from the historic heart of the Chianti hills between Florence and Siena. Sangiovese gives it high acidity and firm tannins, which is why it pairs so well with tomato-based food.",
+    "origin": {
+      "lat": 43.49,
+      "lng": 11.37,
+      "precision": "area"
+    },
+    "image": null
+  },
+  {
+    "id": "tokaji-aszu",
+    "name": "Tokaji Aszú",
+    "family": "wine",
+    "style": "Botrytised Sweet Wine",
+    "abv": 11,
+    "glass": "whitewine",
+    "color": "#d9a032",
+    "foam": false,
+    "sensory": {
+      "sweetness": 9,
+      "bitterness": 1,
+      "body": 7,
+      "oak": 2,
+      "acidity": 8
+    },
+    "clues": [
+      "Deep amber, with apricot, honey and orange peel, and piercing acidity cutting through intense sweetness.",
+      "Made by adding grapes shrivelled by noble rot to a base wine, with sweetness once measured in baskets called puttonyos.",
+      "Its volcanic hillside vineyards were formally classified in the 18th century, among the first wine areas in the world to be ranked."
+    ],
+    "country": "Hungary",
+    "continent": "Europe",
+    "region": "Tokaj wine region, northeast Hungary",
+    "story": "Tokaji Aszú is a sweet wine from the Tokaj hills, where autumn mists encourage noble rot. The shrivelled aszú berries are steeped in wine to create a drink with extraordinary sweetness balanced by acidity.",
+    "wikipedia": {
+      "title": "Tokaji",
+      "url": "https://en.wikipedia.org/wiki/Tokaji"
+    },
+    "image": "/drinks/tokaji-aszu.webp",
+    "imageCredit": {
+      "author": "Agne27",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:3_puttonyos_Tokaji.jpg",
+      "file": "File:3 puttonyos Tokaji.jpg",
+      "attribution": "\"3 puttonyos Tokaji\", by Agne27, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons"
+    },
+    "origin": {
+      "lat": 48.12,
+      "lng": 21.41,
+      "precision": "area"
+    }
+  },
+  {
+    "id": "madeira-wine",
+    "name": "Madeira Wine",
+    "family": "fortified",
+    "style": "Heated Fortified Wine",
+    "abv": 19,
+    "glass": "copita",
+    "color": "#a8571d",
+    "foam": false,
+    "sensory": {
+      "sweetness": 5,
+      "bitterness": 3,
+      "body": 7,
+      "oak": 6,
+      "acidity": 9
+    },
+    "clues": [
+      "Burnt caramel, roasted nuts and orange peel, with searing acidity, and it lasts for months once opened.",
+      "It is deliberately heated during ageing, traditionally in warm lofts, to mimic a long tropical sea voyage.",
+      "Casks sent on long ocean voyages to distant colonies came back tasting better, which is how its method was discovered."
+    ],
+    "country": "Portugal",
+    "continent": "Europe",
+    "region": "Madeira island (Funchal)",
+    "story": "Madeira is made on a volcanic Atlantic island. Heating and oxidation during ageing make it unusually tough, so bottles can stay drinkable for a very long time.",
+    "wikipedia": {
+      "title": "Madeira wine",
+      "url": "https://en.wikipedia.org/wiki/Madeira_wine"
+    },
+    "image": "/drinks/madeira-wine.webp",
+    "imageCredit": {
+      "author": "Origenes.Adamantius",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Madeira_Barbeito_Verdelho_Old_Reserva_-_Bottle_Glass.jpg",
+      "file": "File:Madeira Barbeito Verdelho Old Reserva - Bottle Glass.jpg",
+      "attribution": "\"Madeira Barbeito Verdelho Old Reserva - Bottle Glass\", by Origenes.Adamantius, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    },
+    "origin": {
+      "lat": 32.65,
+      "lng": -16.91,
+      "precision": "area"
+    }
+  },
+  {
+    "id": "marsala-superiore",
+    "name": "Marsala Superiore",
+    "family": "fortified",
+    "style": "Fortified Wine",
+    "abv": 18,
+    "glass": "copita",
+    "color": "#8c4a1c",
+    "foam": false,
+    "sensory": {
+      "sweetness": 5,
+      "bitterness": 3,
+      "body": 6,
+      "oak": 5,
+      "acidity": 5
+    },
+    "clues": [
+      "Amber to brown, with dried apricot, vanilla and brown sugar, in dry or sweet styles.",
+      "Fortified with grape spirit, and sometimes sweetened with cooked grape must that also deepens the colour.",
+      "Developed as a commercial wine at a western harbour by an English merchant in the late 18th century."
+    ],
+    "country": "Italy",
+    "continent": "Europe",
+    "region": "Marsala, Sicily",
+    "story": "Marsala was popularised by English merchants who wanted a local rival to Port and Madeira. It is widely used in cooking, but good aged examples are made for sipping.",
+    "wikipedia": {
+      "title": "Marsala wine",
+      "url": "https://en.wikipedia.org/wiki/Marsala_wine"
+    },
+    "image": "/drinks/marsala-superiore.webp",
+    "imageCredit": {
+      "author": "Dedda71",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Marsala.jpg",
+      "file": "File:Marsala.jpg",
+      "attribution": "\"Marsala\", by Dedda71, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons"
+    },
+    "origin": {
+      "lat": 37.8,
+      "lng": 12.43,
+      "precision": "area"
+    }
+  },
+  {
+    "id": "quebec-ice-cider",
+    "name": "Québec Ice Cider",
+    "family": "cider",
+    "style": "Ice Cider",
+    "abv": 10,
+    "glass": "cordial",
+    "color": "#e6b84a",
+    "foam": false,
+    "sensory": {
+      "sweetness": 9,
+      "bitterness": 1,
+      "body": 7,
+      "oak": 0,
+      "acidity": 7
+    },
+    "clues": [
+      "Syrupy gold, with baked apple, honey and caramel, kept lively by bright acidity.",
+      "Made from the juice of frozen apples, concentrated by winter cold, then fermented very slowly.",
+      "Invented in the late 1980s by a French-born winemaker in a province better known for its maple syrup."
+    ],
+    "country": "Canada",
+    "continent": "North America",
+    "region": "Eastern Townships (Dunham), Quebec",
+    "origin": {
+      "lat": 45.13,
+      "lng": -72.8,
+      "precision": "area"
+    },
+    "story": "Ice cider is made when apples are frozen, either on the tree or after picking, so the juice is rich in sugar. It is fermented slowly and served in small glasses like a dessert wine.",
+    "wikipedia": {
+      "title": "Ice cider",
+      "url": "https://en.wikipedia.org/wiki/Ice_cider"
+    },
+    "image": "/drinks/quebec-ice-cider.webp",
+    "imageCredit": {
+      "author": "Hayden Soloviev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Quebec_Ice_Cider.jpg",
+      "file": "File:Quebec Ice Cider.jpg",
+      "attribution": "\"Quebec Ice Cider\", by Hayden Soloviev, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "frankfurt-apfelwein",
+    "name": "Apfelwein (Hessian Cider)",
+    "family": "cider",
+    "style": "Dry Still Cider",
+    "abv": 6,
+    "glass": "tumbler",
+    "color": "#d8b24a",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 4,
+      "body": 3,
+      "oak": 0,
+      "acidity": 9
+    },
+    "clues": [
+      "Cloudy yellow and mouth-puckeringly sour and tannic, often cut with sparkling water.",
+      "Served from a blue-grey stoneware jug into glasses with a diamond-ribbed pattern.",
+      "A river-city tavern tradition, with a famous district on the south bank where the taverns hang out a wreath when a new batch is ready."
+    ],
+    "country": "Germany",
+    "continent": "Europe",
+    "region": "Frankfurt (Sachsenhausen), Hesse",
+    "story": "Apfelwein is the local cider of Frankfurt and its region. It is dry and sour, served in tavern gardens in a ribbed glass, and often mixed with sparkling water as a \"sauer gespritzter\".",
+    "wikipedia": {
+      "title": "Apfelwein",
+      "url": "https://en.wikipedia.org/wiki/Apfelwein"
+    },
+    "image": "/drinks/frankfurt-apfelwein.webp",
+    "imageCredit": {
+      "author": "Eva K. on Commons / Eva K. on German Wikipedia",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Apfelwein_Geripptes_Bembel.jpg",
+      "file": "File:Apfelwein Geripptes Bembel.jpg",
+      "attribution": "\"Apfelwein Geripptes Bembel\", by Eva K. on Commons / Eva K. on German Wikipedia, CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5), via Wikimedia Commons"
+    },
+    "origin": {
+      "lat": 50.1,
+      "lng": 8.69,
+      "precision": "area"
+    }
+  },
+  {
+    "id": "medovukha",
+    "name": "Medovukha",
+    "family": "mead",
+    "style": "Spiced Honey Drink",
+    "abv": 8,
+    "glass": "goblet",
+    "color": "#d99a2b",
+    "foam": false,
+    "sensory": {
+      "sweetness": 6,
+      "bitterness": 1,
+      "body": 4,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Golden, floral and honeyed, with herbs or forest berries and a soft, warming finish.",
+      "Honey diluted with water and fermented with herbs, spices or berries, traditionally a feast-day drink.",
+      "Recorded in medieval chronicles of the East Slavic lands, long before vodka took over as the national drink."
+    ],
+    "country": "Ukraine and Russia",
+    "continent": "Europe",
+    "region": "East Slavic lands (Kyiv area)",
+    "origin": {
+      "lat": 50.45,
+      "lng": 30.52,
+      "precision": "disputed"
+    },
+    "story": "Medovukha is a honey-based drink of the East Slavic lands, with many regional recipes. Its origin is spread across the region and it has been made for many centuries.",
+    "image": null
+  },
+  {
+    "id": "lithuanian-midus",
+    "name": "Midus",
+    "family": "mead",
+    "style": "Traditional Mead",
+    "abv": 12,
+    "glass": "goblet",
+    "color": "#c98a1e",
+    "foam": false,
+    "sensory": {
+      "sweetness": 6,
+      "bitterness": 1,
+      "body": 5,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Amber, thick and honey-sweet, sometimes spiced, with floral notes and a warming finish.",
+      "Honey is fermented and aged for months or even years, often with a herbal infusion.",
+      "Made in a Baltic country where beekeeping in the forest goes back many centuries."
+    ],
+    "country": "Lithuania",
+    "continent": "Europe",
+    "region": "Vilnius area",
+    "origin": {
+      "lat": 54.69,
+      "lng": 25.28,
+      "precision": "area"
+    },
+    "story": "Midus is the Lithuanian mead. Beekeeping has deep roots in the Baltic forests, and midus has long been served at celebrations and festivals.",
+    "wikipedia": {
+      "title": "Midus",
+      "url": "https://en.wikipedia.org/wiki/Midus"
+    },
+    "image": null
+  },
+  {
+    "id": "baijiu-maotai",
+    "name": "Baijiu (Moutai style)",
+    "family": "traditional",
+    "style": "Sorghum Spirit",
+    "abv": 53,
+    "glass": "cup",
+    "color": "#e8e6df",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 3,
+      "body": 7,
+      "oak": 0,
+      "acidity": 4
+    },
+    "clues": [
+      "Clear and fiery, with a pungent, savoury aroma of soy sauce, fermented beans and a long dry finish.",
+      "Distilled from sorghum fermented in earthen pits with a wheat-based starter, over many repeated rounds.",
+      "This \"sauce aroma\" style is made in a river valley town in a mountainous inland province and served at toasts and banquets."
+    ],
+    "country": "China",
+    "continent": "Asia",
+    "region": "Maotai town, Renhuai, Guizhou",
+    "story": "Baijiu is a family of Chinese grain spirits. The sauce-aroma style from the Maotai area is made by solid-state fermentation and distillation, and is traditionally drunk in small cups during toasts.",
+    "wikipedia": {
+      "title": "Baijiu",
+      "url": "https://en.wikipedia.org/wiki/Baijiu"
+    },
+    "origin": {
+      "lat": 27.85,
+      "lng": 106.38,
+      "precision": "area"
+    },
+    "image": "/drinks/baijiu-maotai.webp",
+    "imageCredit": {
+      "author": "Badagnani",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jiugui.jpg",
+      "file": "File:Jiugui.jpg",
+      "attribution": "\"Jiugui\", by Badagnani, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "russian-kvass",
+    "name": "Kvass",
+    "family": "traditional",
+    "style": "Fermented Bread Drink",
+    "abv": 1.5,
+    "glass": "highball",
+    "color": "#5a3517",
+    "foam": false,
+    "sensory": {
+      "sweetness": 4,
+      "bitterness": 2,
+      "body": 3,
+      "oak": 0,
+      "acidity": 5
+    },
+    "clues": [
+      "Dark brown, lightly fizzy, tangy and malty, tasting of toasted rye bread with almost no alcohol.",
+      "Made by fermenting rye bread with water and sugar, and in summer sold from street tanks.",
+      "Documented in medieval chronicles more than a thousand years ago and a staple in homes across a vast region."
+    ],
+    "country": "Ukraine and Russia",
+    "continent": "Europe",
+    "region": "East Slavic lands (Kyiv to Moscow)",
+    "origin": {
+      "lat": 53.1,
+      "lng": 34.1,
+      "precision": "disputed"
+    },
+    "story": "Kvass is a lightly fermented bread drink found across Eastern Europe. Its origin is shared across the region, so the pin shows a representative spot between Kyiv and Moscow.",
+    "wikipedia": {
+      "title": "Kvass",
+      "url": "https://en.wikipedia.org/wiki/Kvass"
+    },
+    "image": "/drinks/russian-kvass.webp",
+    "imageCredit": {
+      "author": "Mr.Icon (Mricon)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Mint_bread_kvas.jpg",
+      "file": "File:Mint bread kvas.jpg",
+      "attribution": "\"Mint bread kvas\", by Mr.Icon (Mricon), CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "kentucky-bourbon",
+    "name": "Kentucky Straight Bourbon",
+    "family": "spirits",
+    "style": "American Whiskey",
+    "abv": 45,
+    "glass": "tumbler",
+    "color": "#b5651d",
+    "foam": false,
+    "sensory": {
+      "sweetness": 5,
+      "bitterness": 3,
+      "body": 6,
+      "oak": 8,
+      "acidity": 2
+    },
+    "clues": [
+      "Amber, with caramel, vanilla and baked corn sweetness and a spicy kick, finishing long and warm.",
+      "By law it must be made from at least 51% corn and aged in new, charred oak containers.",
+      "Legend ties its name to a county named after a French royal house, though the legal definition applies across the whole country."
+    ],
+    "country": "United States",
+    "continent": "North America",
+    "region": "Bardstown, Kentucky",
+    "story": "Most bourbon is made in Kentucky, though it can be made anywhere in the United States. Its legal definition requires a mash of at least 51% corn and new charred oak barrels, which gives its vanilla and caramel character.",
+    "wikipedia": {
+      "title": "Bourbon whiskey",
+      "url": "https://en.wikipedia.org/wiki/Bourbon_whiskey"
+    },
+    "image": "/drinks/kentucky-bourbon.webp",
+    "imageCredit": {
+      "author": "Gatorfan252525",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_whiskey_cart_with_a_selection_of_different_bourbon_whiskey.jpg",
+      "file": "File:A whiskey cart with a selection of different bourbon whiskey.jpg",
+      "attribution": "\"A whiskey cart with a selection of different bourbon whiskey\", by Gatorfan252525, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    },
+    "origin": {
+      "lat": 37.81,
+      "lng": -85.47,
+      "precision": "area"
+    }
+  },
+  {
+    "id": "peruvian-pisco",
+    "name": "Peruvian Pisco",
+    "family": "spirits",
+    "style": "Grape Brandy",
+    "abv": 42,
+    "glass": "coupe",
+    "color": "#efe9d2",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 2,
+      "body": 4,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Clear, aromatic and grapey, with floral and citrus notes and a smooth, warm finish.",
+      "Distilled in a single pass from fermented grape juice, rested in neutral vessels, and never diluted with water.",
+      "Named after a coastal port town and river valley on a desert coast, and claimed as a national spirit by two neighbouring countries."
+    ],
+    "country": "Peru",
+    "continent": "South America",
+    "region": "Pisco, Ica Region",
+    "origin": {
+      "lat": -13.71,
+      "lng": -76.21,
+      "precision": "disputed"
+    },
+    "story": "Peru's pisco takes its name from the port of Pisco in the Ica Region. Chile also makes a grape brandy called pisco, in its Atacama and Coquimbo regions, and the two countries dispute who invented it and who may use the name.",
+    "wikipedia": {
+      "title": "Pisco",
+      "url": "https://en.wikipedia.org/wiki/Pisco"
+    },
+    "image": "/drinks/peruvian-pisco.webp",
+    "imageCredit": {
+      "author": "Cocktailmarler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Range_of_Pisco.jpg",
+      "file": "File:Range of Pisco.jpg",
+      "attribution": "\"Range of Pisco\", by Cocktailmarler, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "amaretto",
+    "name": "Amaretto",
+    "family": "liqueurs",
+    "style": "Almond Liqueur",
+    "abv": 24,
+    "glass": "cordial",
+    "color": "#8b4a1b",
+    "foam": false,
+    "sensory": {
+      "sweetness": 9,
+      "bitterness": 3,
+      "body": 5,
+      "oak": 0,
+      "acidity": 1
+    },
+    "clues": [
+      "Dark amber, intensely sweet, with marzipan, toasted almond and a faint bitter edge.",
+      "Despite the nutty flavour, many versions are flavoured with apricot kernels rather than almonds.",
+      "Its name means \"a little bitter\", and a Renaissance legend tells of an artist's model who gave the first bottle as a gift."
+    ],
+    "country": "Italy",
+    "continent": "Europe",
+    "region": "Saronno, Lombardy",
+    "story": "Amaretto is an Italian almond-flavoured liqueur associated with the town of Saronno. It is sweet and marzipan-like, and is served neat, on ice, or in cocktails.",
+    "wikipedia": {
+      "title": "Amaretto",
+      "url": "https://en.wikipedia.org/wiki/Amaretto"
+    },
+    "image": "/drinks/amaretto.webp",
+    "imageCredit": {
+      "author": "Infrogmation of New Orleans",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Amaretto_Bottles_4.JPG",
+      "file": "File:Amaretto Bottles 4.JPG",
+      "attribution": "\"Amaretto Bottles 4\", by Infrogmation of New Orleans, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons"
+    },
+    "origin": {
+      "lat": 45.63,
+      "lng": 9.04,
+      "precision": "area"
+    }
+  },
+  {
+    "id": "benedictine",
+    "name": "Bénédictine",
+    "family": "liqueurs",
+    "style": "Herbal Liqueur",
+    "abv": 40,
+    "glass": "snifter",
+    "color": "#c9892a",
+    "foam": false,
+    "sensory": {
+      "sweetness": 7,
+      "bitterness": 4,
+      "body": 6,
+      "oak": 2,
+      "acidity": 1
+    },
+    "clues": [
+      "Golden, honeyed and herbal, with saffron, hyssop, citrus peel and warm baking spice.",
+      "A closely guarded recipe uses more than two dozen plants and spices, which are macerated, distilled and aged.",
+      "Created in the 19th century by a wine merchant who said he had rediscovered an old monastic recipe, and still made in an ornate building near the sea."
+    ],
+    "country": "France",
+    "continent": "Europe",
+    "region": "Fécamp, Normandy",
+    "story": "Bénédictine was launched in the 1860s by Alexandre Le Grand, who credited an old recipe from the abbey of Fécamp. It is still produced in the town, in the Palais Bénédictine.",
+    "origin": {
+      "lat": 49.76,
+      "lng": 0.37,
+      "precision": "area"
+    },
+    "image": null
+  },
+  {
+    "id": "aperol-spritz-can",
+    "name": "Canned Aperol Spritz",
+    "family": "rtd",
+    "style": "Canned Aperitivo Cocktail",
+    "abv": 8,
+    "glass": "goblet",
+    "color": "#ff6a1a",
+    "foam": false,
+    "sensory": {
+      "sweetness": 6,
+      "bitterness": 5,
+      "body": 2,
+      "oak": 0,
+      "acidity": 4
+    },
+    "clues": [
+      "Bright orange, bubbly and bittersweet, with orange peel, rhubarb and herbal notes.",
+      "Built from a bitter orange aperitif, sparkling wine and a splash of soda, served over ice.",
+      "A pre-dinner ritual of a lagoon city and its mainland neighbours, which spread worldwide from the 2000s."
+    ],
+    "country": "Italy",
+    "continent": "Europe",
+    "region": "Veneto (Padua and Venice)",
+    "story": "The Spritz is an aperitivo tradition of north-east Italy, and the bitter orange aperitif at its heart was created in Padua in 1919. Canned versions make it portable.",
+    "wikipedia": {
+      "title": "Spritz (cocktail)",
+      "url": "https://en.wikipedia.org/wiki/Spritz_(cocktail)"
+    },
+    "image": "/drinks/aperol-spritz-can.webp",
+    "imageCredit": {
+      "author": "JIP",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aperol_Spritz_aboard_Viking_Mariella.jpg",
+      "file": "File:Aperol Spritz aboard Viking Mariella.jpg",
+      "attribution": "\"Aperol Spritz aboard Viking Mariella\", by JIP, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    },
+    "origin": {
+      "lat": 45.41,
+      "lng": 11.88,
+      "precision": "area"
+    }
+  },
+  {
+    "id": "pina-colada-can",
+    "name": "Canned Piña Colada",
+    "family": "rtd",
+    "style": "Canned Cocktail",
+    "abv": 10,
+    "glass": "can",
+    "color": "#f3e6b8",
+    "foam": false,
+    "sensory": {
+      "sweetness": 9,
+      "bitterness": 0,
+      "body": 5,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Creamy, pale and tropical, tasting of coconut and pineapple with a rum backbone.",
+      "The classic recipe combines rum, cream of coconut and pineapple juice, blended with ice.",
+      "An island territory made it its official drink in 1978, and two bars in its capital both claim to have invented it."
+    ],
+    "country": "Puerto Rico",
+    "continent": "North America",
+    "region": "San Juan",
+    "story": "The Piña Colada is linked to San Juan, where rival claims credit different bars in the 1950s. It was made the official drink of Puerto Rico in 1978, and canned versions are sold as a ready-to-drink cocktail.",
+    "wikipedia": {
+      "title": "Piña colada",
+      "url": "https://en.wikipedia.org/wiki/Pi%C3%B1a_colada"
+    },
+    "image": null,
+    "origin": {
+      "lat": 18.47,
+      "lng": -66.11,
+      "precision": "area"
+    }
+  },
+  {
+    "id": "ginger-beer",
+    "name": "Ginger Beer",
+    "family": "lowno",
+    "style": "Ginger Soft Drink",
+    "abv": 0,
+    "glass": "highball",
+    "color": "#d9b04a",
+    "foam": true,
+    "sensory": {
+      "sweetness": 6,
+      "bitterness": 1,
+      "body": 3,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Cloudy, fiery and sweet, with a peppery ginger bite and lively bubbles.",
+      "Traditionally brewed from a \"plant\" of ginger, sugar and yeast, but most versions today are simply carbonated and alcohol free.",
+      "Developed in the mid-18th century in a large northern county of its home nation, then exported widely in stoneware bottles."
+    ],
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "region": "Yorkshire, England",
+    "origin": {
+      "lat": 53.96,
+      "lng": -1.08,
+      "precision": "area"
+    },
+    "story": "Ginger beer began as a fermented drink in Yorkshire in the 1700s. Modern bottled versions are usually alcohol free, and it is a popular mixer.",
+    "wikipedia": {
+      "title": "Ginger beer",
+      "url": "https://en.wikipedia.org/wiki/Ginger_beer"
+    },
+    "image": "/drinks/ginger-beer.webp",
+    "imageCredit": {
+      "author": "Aatu Dorochenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ginger_beer_bottle_assortment.jpg",
+      "file": "File:Ginger beer bottle assortment.jpg",
+      "attribution": "\"Ginger beer bottle assortment\", by Aatu Dorochenko, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "tepache",
+    "name": "Tepache",
+    "family": "lowno",
+    "style": "Fermented Pineapple Drink",
+    "abv": 2,
+    "glass": "jar",
+    "color": "#d99a3a",
+    "foam": true,
+    "sensory": {
+      "sweetness": 5,
+      "bitterness": 1,
+      "body": 3,
+      "oak": 0,
+      "acidity": 6
+    },
+    "clues": [
+      "Cloudy amber, lightly fizzy, sweet and tangy with brown sugar and fermented fruit.",
+      "Made from pineapple rinds and unrefined cane sugar, fermented for a few days, often with cinnamon.",
+      "Its name comes from a Nahuatl word, and it is sold from street stalls and jars in the country's capital."
+    ],
+    "country": "Mexico",
+    "continent": "North America",
+    "region": "Mexico City (central Mexico)",
+    "origin": {
+      "lat": 19.43,
+      "lng": -99.13,
+      "precision": "area"
+    },
+    "story": "Tepache is a lightly fermented drink made from pineapple peels and sugar. It is sold at street stalls in Mexico and drunk within days, while it is still fresh and bubbly.",
+    "wikipedia": {
+      "title": "Tepache",
+      "url": "https://en.wikipedia.org/wiki/Tepache"
+    },
+    "image": "/drinks/tepache.webp",
+    "imageCredit": {
+      "author": "Thelmadatter",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:TepacheStraw.JPG",
+      "file": "File:TepacheStraw.JPG",
+      "attribution": "\"TepacheStraw\", by Thelmadatter, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "tsingtao-lager",
+    "name": "Tsingtao Lager",
+    "family": "beer",
+    "style": "Pale Lager",
+    "abv": 4.7,
+    "glass": "pilsner",
+    "color": "#f0c040",
+    "foam": true,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 3,
+      "body": 3,
+      "oak": 0,
+      "acidity": 2
+    },
+    "clues": [
+      "Pale gold, light-bodied and crisp, with a gentle grainy sweetness and a clean finish.",
+      "Brewed bottom-fermented in the German lager tradition, a legacy of its colonial-era founders.",
+      "Founded in 1903 by German settlers in a port city on a peninsula that was then a leased territory."
+    ],
+    "country": "China",
+    "continent": "Asia",
+    "region": "Qingdao, Shandong",
+    "origin": {
+      "lat": 36.07,
+      "lng": 120.38,
+      "precision": "area"
+    },
+    "story": "Tsingtao is an older spelling of Qingdao, a coastal city that was a German leased territory in the early 1900s. The brewery opened in 1903 and the lager became one of the best known Chinese beers, and the city now hosts a large summer beer festival.",
+    "image": null,
+    "wikipedia": {
+      "title": "Tsingtao Brewery",
+      "url": "https://en.wikipedia.org/wiki/Tsingtao_Brewery"
+    }
+  },
+  {
+    "id": "koshu-wine",
+    "name": "Koshu Wine",
+    "family": "wine",
+    "style": "Dry White Wine",
+    "abv": 11.5,
+    "glass": "whitewine",
+    "color": "#e8dfa0",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 2,
+      "body": 3,
+      "oak": 1,
+      "acidity": 6
+    },
+    "clues": [
+      "Pale and delicate, with citrus, white peach and a faint pithy bitterness, often suggested with raw fish.",
+      "Made from a pink-skinned grape thought to have travelled along the Silk Road, trained on high overhead trellises to cope with humid summers.",
+      "Grown in a mountain-ringed basin that is its country's oldest and largest wine region, within sight of its most famous volcano."
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "region": "Katsunuma, Yamanashi",
+    "origin": {
+      "lat": 35.66,
+      "lng": 138.72,
+      "precision": "area"
+    },
+    "story": "Yamanashi is Japan's main wine region, in the Kofu Basin near Mount Fuji. Koshu vines are often trained on overhead trellises to keep the grapes airy in the humid summers, producing light, dry white wines.",
+    "image": null
+  },
+  {
+    "id": "shaoxing-huangjiu",
+    "name": "Shaoxing Huangjiu",
+    "family": "traditional",
+    "style": "Aged Rice Wine",
+    "abv": 15.5,
+    "glass": "bowl",
+    "color": "#b5651d",
+    "foam": false,
+    "sensory": {
+      "sweetness": 4,
+      "bitterness": 2,
+      "body": 6,
+      "oak": 3,
+      "acidity": 3
+    },
+    "clues": [
+      "Amber to deep brown, nutty and caramel-like, with notes of dried plum and soy, often served warm.",
+      "Made by fermenting steamed glutinous rice with a wheat-based starter, then pressing and ageing it in clay jars, sometimes for many years.",
+      "Named for a canal-laced city where tradition says a jar was buried at a daughter's birth, to be opened at her wedding."
+    ],
+    "country": "China",
+    "continent": "Asia",
+    "region": "Shaoxing, Zhejiang",
+    "origin": {
+      "lat": 30,
+      "lng": 120.58,
+      "precision": "area"
+    },
+    "story": "Huangjiu means \"yellow wine\". Shaoxing is its best known home, and the wine is also a key cooking ingredient in Chinese kitchens. Aged jars were traditionally buried and later opened for celebrations.",
+    "image": "/drinks/shaoxing-huangjiu.webp",
+    "wikipedia": {
+      "title": "Shaoxing wine",
+      "url": "https://en.wikipedia.org/wiki/Shaoxing_wine"
+    },
+    "imageCredit": {
+      "author": "Bernt Rostad",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shaoxing_Rice_Wine,_Huadiao,_10ys,_bottle_and_glass.jpg",
+      "file": "File:Shaoxing Rice Wine, Huadiao, 10ys, bottle and glass.jpg",
+      "attribution": "\"Shaoxing Rice Wine, Huadiao, 10ys, bottle and glass\", by Bernt Rostad, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "tongba",
+    "name": "Tongba (Himalayan Millet Beer)",
+    "family": "traditional",
+    "style": "Fermented Millet Drink",
+    "abv": 5,
+    "glass": "jar",
+    "color": "#d9b48a",
+    "foam": false,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 2,
+      "body": 5,
+      "oak": 0,
+      "acidity": 4
+    },
+    "clues": [
+      "Cloudy, mildly sour and grainy, with a warm, bread-like sweetness.",
+      "Fermented millet grains are served in a tall wooden or bamboo mug, topped up with hot water and sipped through a thin bamboo straw.",
+      "A winter warmer of a mountain people in the Himalayan foothills, east of its country's capital."
+    ],
+    "country": "Nepal",
+    "continent": "Asia",
+    "region": "Ilam, eastern Nepal (Limbu homeland)",
+    "origin": {
+      "lat": 26.91,
+      "lng": 87.93,
+      "precision": "area"
+    },
+    "story": "Tongba is associated with the Limbu people of eastern Nepal and nearby Himalayan hills. Hot water is poured over fermented millet and the drink is sipped through a straw, with the mug topped up several times.",
+    "image": "/drinks/tongba.webp",
+    "wikipedia": {
+      "title": "Tongba",
+      "url": "https://en.wikipedia.org/wiki/Tongba"
+    },
+    "imageCredit": {
+      "author": "James Heilman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:ChangeDrink.JPG",
+      "file": "File:ChangeDrink.JPG",
+      "attribution": "\"ChangeDrink\", by James Heilman, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "kerala-toddy",
+    "name": "Palm Toddy (Kallu)",
+    "family": "traditional",
+    "style": "Fermented Palm Sap",
+    "abv": 4,
+    "glass": "tumbler",
+    "color": "#efe6d2",
+    "foam": true,
+    "sensory": {
+      "sweetness": 4,
+      "bitterness": 1,
+      "body": 3,
+      "oak": 0,
+      "acidity": 5
+    },
+    "clues": [
+      "Milky, lightly fizzy, sweet-sour and yeasty, and best drunk within hours of tapping.",
+      "Sap is collected from the flower stalk of a palm and ferments naturally, almost as soon as it is collected.",
+      "Served in roadside shops of a southwestern coastal state of backwaters, usually with spicy fish curry."
+    ],
+    "country": "India",
+    "continent": "Asia",
+    "region": "Kerala (Malabar coast)",
+    "origin": {
+      "lat": 10,
+      "lng": 76.3,
+      "precision": "area"
+    },
+    "story": "Toddy is made across tropical Asia and Africa. In Kerala it is sold as kallu in licensed toddy shops, traditionally alongside strongly spiced food, and it is best fresh because it keeps changing as it ferments.",
+    "image": null,
+    "wikipedia": {
+      "title": "Palm wine",
+      "url": "https://en.wikipedia.org/wiki/Palm_wine"
+    }
+  },
+  {
+    "id": "andong-soju",
+    "name": "Andong Soju",
+    "family": "spirits",
+    "style": "Distilled Rice Spirit",
+    "abv": 45,
+    "glass": "cup",
+    "color": "#eef1ee",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 2,
+      "body": 5,
+      "oak": 0,
+      "acidity": 1
+    },
+    "clues": [
+      "Clear and potent, with a grainy, slightly sweet aroma and a long, warming finish.",
+      "Distilled from fermented grain such as rice in a pot still, and often aged in jars.",
+      "Its home is a historic inland city in a mountainous province, where the craft is said to descend from a distilling method brought in the 13th century."
+    ],
+    "country": "South Korea",
+    "continent": "Asia",
+    "region": "Andong, North Gyeongsang",
+    "origin": {
+      "lat": 36.57,
+      "lng": 128.73,
+      "precision": "area"
+    },
+    "story": "Most soju sold today is a diluted, mass-produced spirit. Traditional Andong soju is stronger and more flavourful, made by distilling fermented grain, and is protected as a regional heritage drink.",
+    "image": "/drinks/andong-soju.webp",
+    "wikipedia": {
+      "title": "Andong soju",
+      "url": "https://en.wikipedia.org/wiki/Andong_soju"
+    },
+    "imageCredit": {
+      "author": "Matt and Nayoung Wilson from Atlanta and surrounding, US",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Korean_distilled_liquor-Andong_soju-01.jpg",
+      "file": "File:Korean distilled liquor-Andong soju-01.jpg",
+      "attribution": "\"Korean distilled liquor-Andong soju-01\", by Matt and Nayoung Wilson from Atlanta and surrounding, US, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "japanese-whisky-yamazaki",
+    "name": "Japanese Single Malt Whisky",
+    "family": "spirits",
+    "style": "Single Malt Whisky",
+    "abv": 43,
+    "glass": "glencairn",
+    "color": "#b8742a",
+    "foam": false,
+    "sensory": {
+      "sweetness": 5,
+      "bitterness": 2,
+      "body": 6,
+      "oak": 6,
+      "acidity": 2
+    },
+    "clues": [
+      "Amber, with honey, dried fruit and a hint of incense and sandalwood, softer than its Scottish cousins.",
+      "Often partly aged in barrels made from a native oak whose wood gives coconut and incense notes.",
+      "The first commercial distillery for it opened in 1923 on the edge of an old imperial capital, chosen for its misty river valley."
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "region": "Yamazaki, Osaka Prefecture",
+    "origin": {
+      "lat": 34.89,
+      "lng": 135.68,
+      "precision": "area"
+    },
+    "story": "Shinjiro Torii built the Yamazaki distillery in 1923 in a misty valley where rivers meet, near Kyoto. Japanese whisky follows the Scottish method but has developed its own style, including ageing in native mizunara oak.",
+    "image": null
+  },
+  {
+    "id": "goan-feni",
+    "name": "Goan Feni",
+    "family": "spirits",
+    "style": "Cashew or Coconut Spirit",
+    "abv": 43,
+    "glass": "cordial",
+    "color": "#f0f0e6",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 3,
+      "body": 4,
+      "oak": 0,
+      "acidity": 2
+    },
+    "clues": [
+      "Clear and fiery, with a fruity, slightly funky aroma and a sharp, vegetal finish.",
+      "Distilled from the fermented juice of cashew apples, or from coconut palm sap, in traditional pot stills.",
+      "Protected by a geographical indication, and made in a small coastal state once ruled by Portugal."
+    ],
+    "country": "India",
+    "continent": "Asia",
+    "region": "Goa",
+    "origin": {
+      "lat": 15.3,
+      "lng": 74.08,
+      "precision": "area"
+    },
+    "story": "Cashew trees were brought to Goa by the Portuguese, and the juice of the cashew apple is fermented and distilled to make feni. Coconut feni is the older style, and feni is protected by a geographical indication.",
+    "image": null
+  },
+  {
+    "id": "lambanog",
+    "name": "Lambanog",
+    "family": "spirits",
+    "style": "Coconut Palm Spirit",
+    "abv": 40,
+    "glass": "cordial",
+    "color": "#f2f2ee",
+    "foam": false,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 1,
+      "body": 3,
+      "oak": 0,
+      "acidity": 1
+    },
+    "clues": [
+      "Clear, smooth and slightly sweet, with a faint coconut and floral aroma and a clean, fiery finish.",
+      "Made by distilling fermented palm sap, usually from coconut flower stalks, once drunk as toddy.",
+      "A fiesta staple of a Southeast Asian island nation, strongly linked to a coconut-growing province south of its capital."
+    ],
+    "country": "Philippines",
+    "continent": "Asia",
+    "region": "Tayabas, Quezon province",
+    "origin": {
+      "lat": 14.03,
+      "lng": 121.59,
+      "precision": "area"
+    },
+    "story": "Lambanog is a coconut palm spirit from the Philippines, strongly linked to Quezon province, whose coconut groves supply the sap. It is common at fiestas and family gatherings, and some producers add fruit flavours.",
+    "image": "/drinks/lambanog.webp",
+    "wikipedia": {
+      "title": "Lambanog",
+      "url": "https://en.wikipedia.org/wiki/Lambanog"
+    },
+    "imageCredit": {
+      "author": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lambanog_stacksA.jpg",
+      "file": "File:Lambanog stacksA.jpg",
+      "attribution": "\"Lambanog stacksA\", CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "umeshu",
+    "name": "Umeshu",
+    "family": "liqueurs",
+    "style": "Plum Liqueur",
+    "abv": 12,
+    "glass": "tumbler",
+    "color": "#d9a441",
+    "foam": false,
+    "sensory": {
+      "sweetness": 7,
+      "bitterness": 1,
+      "body": 4,
+      "oak": 0,
+      "acidity": 5
+    },
+    "clues": [
+      "Golden amber, syrupy sweet and tart, with marzipan-like almond notes from the fruit's stone.",
+      "Unripe green fruit is steeped with sugar in a clear spirit for months, often in a large glass jar at home.",
+      "Home steeping is an early-summer ritual, and the top producing area is on a peninsula south of a big western port city."
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "region": "Minabe, Wakayama",
+    "origin": {
+      "lat": 33.78,
+      "lng": 135.33,
+      "precision": "area"
+    },
+    "story": "Umeshu is made from ume, often called Japanese plum or apricot. Wakayama is Japan's leading ume producer, and many families steep their own jars in early summer when the green fruit is picked.",
+    "image": "/drinks/umeshu.webp",
+    "wikipedia": {
+      "title": "Umeshu",
+      "url": "https://en.wikipedia.org/wiki/Umeshu"
+    },
+    "imageCredit": {
+      "author": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Umeshu_on_the_rocks.jpg",
+      "file": "File:Umeshu on the rocks.jpg",
+      "attribution": "\"Umeshu on the rocks\", CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "amazake",
+    "name": "Amazake",
+    "family": "lowno",
+    "style": "Sweet Fermented Rice Drink",
+    "abv": 0,
+    "glass": "cup",
+    "color": "#f1e6c8",
+    "foam": false,
+    "sensory": {
+      "sweetness": 8,
+      "bitterness": 0,
+      "body": 5,
+      "oak": 0,
+      "acidity": 2
+    },
+    "clues": [
+      "Thick, creamy and naturally sweet, with a porridge-like texture and a mild rice flavour, served warm.",
+      "Cooked rice is broken down by a mould culture, so no sugar is added.",
+      "A centuries-old winter drink, often served at shrines around the new year."
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "region": "Kyoto region (made across Japan)",
+    "origin": {
+      "lat": 35.01,
+      "lng": 135.77,
+      "precision": "disputed"
+    },
+    "story": "Amazake means \"sweet sake\". The version made with rice koji has no alcohol, while another is made from sake lees. It is made across Japan, so the pin is only representative, and it is often served warm in winter.",
+    "image": "/drinks/amazake.webp",
+    "wikipedia": {
+      "title": "Amazake",
+      "url": "https://en.wikipedia.org/wiki/Amazake"
+    },
+    "imageCredit": {
+      "author": "emily_harbour_in_july",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Amazake_by_emily_harbour_in_july.jpg",
+      "file": "File:Amazake by emily harbour in july.jpg",
+      "attribution": "\"Amazake by emily harbour in july\", by emily_harbour_in_july, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "georgian-qvevri-wine",
+    "name": "Georgian Qvevri Wine",
+    "family": "wine",
+    "style": "Amber Wine (Skin Contact)",
+    "abv": 12.5,
+    "glass": "whitewine",
+    "color": "#d4922a",
+    "foam": false,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 5,
+      "body": 6,
+      "oak": 0,
+      "acidity": 6
+    },
+    "clues": [
+      "Amber to orange, with dried apricot, tea-like tannins and nutty notes, unusual for a white grape.",
+      "Grapes ferment with their skins, seeds and stems in large egg-shaped clay vessels buried in the ground.",
+      "A method listed by UNESCO, from a Caucasus nation where traces of winemaking some 8,000 years old have been found."
+    ],
+    "country": "Georgia",
+    "continent": "Asia",
+    "region": "Kakheti",
+    "origin": {
+      "lat": 41.92,
+      "lng": 45.47,
+      "precision": "area"
+    },
+    "story": "Qvevri winemaking buries clay vessels in the ground to ferment and age wine, and has been listed by UNESCO. Kakheti is the main wine region of Georgia, where white grapes fermented with their skins give amber wines.",
+    "image": null
+  },
+  {
+    "id": "cachaca-minas",
+    "name": "Cachaça (Minas Gerais)",
+    "family": "spirits",
+    "style": "Sugarcane Spirit",
+    "abv": 40,
+    "glass": "cordial",
+    "color": "#f2efe4",
+    "foam": false,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 1,
+      "body": 3,
+      "oak": 1,
+      "acidity": 1
+    },
+    "clues": [
+      "Clear to pale straw, grassy and lightly sweet, with a fresh sugarcane aroma and a peppery finish.",
+      "Distilled from fresh-pressed cane juice rather than molasses, and the base of the national cocktail of a South American country.",
+      "Many small copper-still producers in a hilly inland state north of Rio de Janeiro make an artisanal version."
+    ],
+    "country": "Brazil",
+    "continent": "South America",
+    "region": "Minas Gerais",
+    "origin": {
+      "lat": -19.92,
+      "lng": -43.94,
+      "precision": "area"
+    },
+    "story": "Cachaça is Brazil's sugarcane spirit, made from fresh cane juice. The state of Minas Gerais is known for many small artisanal distilleries, and some versions are rested in native woods.",
+    "image": "/drinks/cachaca-minas.webp",
+    "wikipedia": {
+      "title": "Cachaça",
+      "url": "https://en.wikipedia.org/wiki/Cacha%C3%A7a"
+    },
+    "imageCredit": {
+      "author": "Tom Tom at German Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Cachaca.JPG",
+      "file": "File:Cachaca.JPG",
+      "attribution": "\"Cachaca\", by Tom Tom at German Wikipedia, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "mezcal-espadin",
+    "name": "Mezcal Espadín",
+    "family": "spirits",
+    "style": "Agave Spirit",
+    "abv": 45,
+    "glass": "copita",
+    "color": "#f0ede4",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 3,
+      "body": 4,
+      "oak": 1,
+      "acidity": 2
+    },
+    "clues": [
+      "Clear, with wood smoke, roasted fruit and earthy minerality, often sipped slowly with orange slices.",
+      "Made from agave hearts cooked in underground pits lined with hot stones, then crushed and fermented.",
+      "Most of its country's production comes from a southern state whose capital shares its name, using a widely planted agave variety."
+    ],
+    "country": "Mexico",
+    "continent": "North America",
+    "region": "Oaxaca",
+    "origin": {
+      "lat": 16.86,
+      "lng": -96.38,
+      "precision": "area"
+    },
+    "story": "Mezcal is a Mexican agave spirit, with most production in the state of Oaxaca. Espadín is the most widely planted agave variety used. The smoky character comes from roasting the agave hearts in earth pits.",
+    "image": "/drinks/mezcal-espadin.webp",
+    "wikipedia": {
+      "title": "Mezcal",
+      "url": "https://en.wikipedia.org/wiki/Mezcal"
+    },
+    "imageCredit": {
+      "author": "ProtoplasmaKid",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mezcal_bottles_.jpg",
+      "file": "File:Mezcal bottles .jpg",
+      "attribution": "\"Mezcal bottles\", by ProtoplasmaKid, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "chicha-de-jora",
+    "name": "Chicha de Jora",
+    "family": "traditional",
+    "style": "Maize Beer",
+    "abv": 3,
+    "glass": "tumbler",
+    "color": "#d6a84f",
+    "foam": false,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 1,
+      "body": 5,
+      "oak": 0,
+      "acidity": 4
+    },
+    "clues": [
+      "Cloudy and golden, lightly sour and cereal-like, usually served in a large glass at informal restaurants.",
+      "Brewed from germinated, sun-dried maize that is boiled and fermented, and in some traditions made for ritual offerings.",
+      "Linked to the Inca heartland in the high Andes, around a former imperial capital in southern Peru."
+    ],
+    "country": "Peru",
+    "continent": "South America",
+    "region": "Cusco region",
+    "origin": {
+      "lat": -13.53,
+      "lng": -71.97,
+      "precision": "area"
+    },
+    "story": "Chicha de jora is an Andean maize beer made from germinated corn (jora). It was important in Inca-era society and is still brewed in the Cusco region, where small restaurants called chicherías serve it.",
+    "image": "/drinks/chicha-de-jora.webp",
+    "wikipedia": {
+      "title": "Chicha de jora",
+      "url": "https://en.wikipedia.org/wiki/Chicha_de_jora"
+    },
+    "imageCredit": {
+      "author": "Dtarazona",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Chicha_de_jora_en_vaso.JPG",
+      "file": "File:Chicha de jora en vaso.JPG",
+      "attribution": "\"Chicha de jora en vaso\", by Dtarazona, Public domain, via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "singani",
+    "name": "Singani",
+    "family": "spirits",
+    "style": "Grape Brandy",
+    "abv": 40,
+    "glass": "tulip",
+    "color": "#f2f0e8",
+    "foam": false,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 1,
+      "body": 3,
+      "oak": 0,
+      "acidity": 2
+    },
+    "clues": [
+      "Clear, highly aromatic and floral, with grape, jasmine and citrus notes, usually mixed with soda or lime.",
+      "Distilled from a Muscat grape variety grown on high-altitude vineyards, among the highest in the world, and not aged in oak.",
+      "A national spirit of a landlocked Andean country, made in a southern valley region near the Argentine border."
+    ],
+    "country": "Bolivia",
+    "continent": "South America",
+    "region": "Tarija valleys",
+    "origin": {
+      "lat": -21.53,
+      "lng": -64.73,
+      "precision": "area"
+    },
+    "story": "Singani is a Bolivian grape distillate made from Muscat of Alexandria grapes grown at high altitude, mainly in the valleys around Tarija. It is bottled clear, with a floral aroma, and is often mixed in cocktails.",
+    "image": "/drinks/singani.webp",
+    "wikipedia": {
+      "title": "Singani",
+      "url": "https://en.wikipedia.org/wiki/Singani"
+    },
+    "imageCredit": {
+      "author": "DGFritz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Singani_major_brands.png",
+      "file": "File:Singani major brands.png",
+      "attribution": "\"Singani major brands\", by DGFritz, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "rhum-agricole",
+    "name": "Rhum Agricole",
+    "family": "spirits",
+    "style": "Fresh Cane Juice Rum",
+    "abv": 50,
+    "glass": "tulip",
+    "color": "#c8822b",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 1,
+      "body": 4,
+      "oak": 3,
+      "acidity": 1
+    },
+    "clues": [
+      "Grassy and vegetal, with fresh-cut cane, pepper and tropical fruit, quite different from molasses-based rum.",
+      "Distilled directly from fresh sugarcane juice, so it must be made during the harvest season.",
+      "Produced on a French Caribbean island, which has its own protected appellation for this style."
+    ],
+    "country": "France (Martinique)",
+    "continent": "North America",
+    "region": "Martinique",
+    "origin": {
+      "lat": 14.64,
+      "lng": -61.02,
+      "precision": "area"
+    },
+    "story": "Rhum agricole is distilled from fresh sugarcane juice instead of molasses. Martinique, a French overseas territory in the Caribbean, has a protected appellation for it. Note that it is an overseas part of France, in the Caribbean.",
+    "image": null,
+    "wikipedia": {
+      "title": "Rhum agricole",
+      "url": "https://en.wikipedia.org/wiki/Rhum_agricole"
+    }
+  },
+  {
+    "id": "jamaican-overproof-rum",
+    "name": "Jamaican Overproof Rum",
+    "family": "spirits",
+    "style": "Overproof White Rum",
+    "abv": 63,
+    "glass": "tumbler",
+    "color": "#f4f2ec",
+    "foam": false,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 2,
+      "body": 5,
+      "oak": 0,
+      "acidity": 2
+    },
+    "clues": [
+      "Clear and pungent, with overripe banana, solvent and tropical fruit, hitting very hard on the nose.",
+      "Made from long fermentations and pot stills, which build the high-ester \"funk\" this island style is known for.",
+      "Very strong, around 63 percent ABV, and a staple of home bars and festivals on its sugar-growing Caribbean island."
+    ],
+    "country": "Jamaica",
+    "continent": "North America",
+    "region": "Central and western Jamaica",
+    "origin": {
+      "lat": 18.35,
+      "lng": -77.65,
+      "precision": "area"
+    },
+    "story": "Jamaican pot-still rum is famous for its high-ester, funky character, built by long fermentation. White overproof versions are bottled at very high strength, and are used both for sipping and for mixing.",
+    "image": null,
+    "wikipedia": {
+      "title": "Rum",
+      "url": "https://en.wikipedia.org/wiki/Rum"
+    }
+  },
+  {
+    "id": "barbados-rum",
+    "name": "Barbados Aged Rum",
+    "family": "spirits",
+    "style": "Aged Rum",
+    "abv": 40,
+    "glass": "snifter",
+    "color": "#b8691e",
+    "foam": false,
+    "sensory": {
+      "sweetness": 4,
+      "bitterness": 1,
+      "body": 5,
+      "oak": 5,
+      "acidity": 2
+    },
+    "clues": [
+      "Amber and smooth, with toffee, banana, vanilla and light spice, medium-bodied and easy to sip.",
+      "Blends of column-still and pot-still rum, aged in used bourbon barrels.",
+      "Made on the easternmost island of the Caribbean, whose rum history goes back to the 1600s."
+    ],
+    "country": "Barbados",
+    "continent": "North America",
+    "region": "Bridgetown area",
+    "origin": {
+      "lat": 13.1,
+      "lng": -59.61,
+      "precision": "area"
+    },
+    "story": "Barbados is one of several Caribbean islands claiming a long rum heritage. Its aged rums typically blend pot-still and column-still spirit and mature in used bourbon casks, giving a smooth, toffee-like style.",
+    "image": null,
+    "wikipedia": {
+      "title": "Rum",
+      "url": "https://en.wikipedia.org/wiki/Rum"
+    }
+  },
+  {
+    "id": "kentucky-rye-whiskey",
+    "name": "Straight Rye Whiskey",
+    "family": "spirits",
+    "style": "Straight Rye Whiskey",
+    "abv": 45,
+    "glass": "tumbler",
+    "color": "#b5611a",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 3,
+      "body": 5,
+      "oak": 6,
+      "acidity": 2
+    },
+    "clues": [
+      "Amber, spicy and drier than bourbon, with black pepper, mint, rye bread and caramel.",
+      "Its mash must be at least 51 percent rye, and it is aged in new charred oak barrels.",
+      "Made in a Bourbon-belt state of the American South, though rye was historically also strong in the Mid-Atlantic."
+    ],
+    "country": "United States",
+    "continent": "North America",
+    "region": "Kentucky",
+    "origin": {
+      "lat": 38.2,
+      "lng": -84.87,
+      "precision": "area"
+    },
+    "story": "Straight rye whiskey must be made from at least 51 percent rye grain and aged in new charred oak. Rye was historically associated with Pennsylvania and Maryland, and Kentucky distilleries now make it too, so the pin is an approximate area.",
+    "image": "/drinks/kentucky-rye-whiskey.webp",
+    "wikipedia": {
+      "title": "Rye whiskey",
+      "url": "https://en.wikipedia.org/wiki/Rye_whiskey"
+    },
+    "imageCredit": {
+      "author": "User:kzirkel",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:A_bottle_of_Old_Overholt_Straight_Rye_Whiskey.jpg",
+      "file": "File:A bottle of Old Overholt Straight Rye Whiskey.jpg",
+      "attribution": "\"A bottle of Old Overholt Straight Rye Whiskey\", by User:kzirkel, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "napa-cabernet",
+    "name": "Napa Valley Cabernet Sauvignon",
+    "family": "wine",
+    "style": "Cabernet Sauvignon",
+    "abv": 14.5,
+    "glass": "redwine",
+    "color": "#591426",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 5,
+      "body": 8,
+      "oak": 5,
+      "acidity": 5
+    },
+    "clues": [
+      "Deep purple-red, full-bodied and rich, with blackcurrant, cedar, dark chocolate and firm tannins.",
+      "Grown in a narrow, warm valley that reached world attention when its wines placed well in a famous 1976 blind tasting in Paris.",
+      "A Californian valley north of San Francisco Bay, with a town named after its wine trade."
+    ],
+    "country": "United States",
+    "continent": "North America",
+    "region": "Napa Valley, California",
+    "origin": {
+      "lat": 38.5,
+      "lng": -122.27,
+      "precision": "area"
+    },
+    "story": "Napa Valley, north of San Francisco, is one of the best-known wine regions in the United States. Its Cabernet Sauvignon is typically ripe and full-bodied, and the valley's reputation was boosted by the 1976 Judgment of Paris tasting.",
+    "image": null,
+    "wikipedia": {
+      "title": "Cabernet Sauvignon",
+      "url": "https://en.wikipedia.org/wiki/Cabernet_Sauvignon"
+    }
+  },
+  {
+    "id": "niagara-icewine",
+    "name": "Niagara Vidal Icewine",
+    "family": "wine",
+    "style": "Icewine",
+    "abv": 10.5,
+    "glass": "whitewine",
+    "color": "#e3b53c",
+    "foam": false,
+    "sensory": {
+      "sweetness": 9,
+      "bitterness": 1,
+      "body": 6,
+      "oak": 0,
+      "acidity": 6
+    },
+    "clues": [
+      "Golden, syrupy and intensely sweet, with apricot, honey and lychee balanced by sharp acidity.",
+      "Made from grapes left on the vine into winter, picked frozen at about minus 8 degrees Celsius or colder, so only the sweet concentrate is pressed.",
+      "Produced in a lake-moderated peninsula between two Great Lakes, in a country that makes a large share of the world's supply."
+    ],
+    "country": "Canada",
+    "continent": "North America",
+    "region": "Niagara Peninsula, Ontario",
+    "origin": {
+      "lat": 43.25,
+      "lng": -79.07,
+      "precision": "area"
+    },
+    "story": "Icewine is made from grapes that freeze on the vine, which are pressed while frozen to give a small amount of very sweet juice. The Niagara Peninsula in Ontario, Canada, is a major producer, and Vidal is a common grape.",
+    "image": "/drinks/niagara-icewine.webp",
+    "wikipedia": {
+      "title": "Ice wine",
+      "url": "https://en.wikipedia.org/wiki/Ice_wine"
+    },
+    "imageCredit": {
+      "author": "Mya",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Frozen_grapes_in_Luxembourg.jpg",
+      "file": "File:Frozen grapes in Luxembourg.jpg",
+      "attribution": "\"Frozen grapes in Luxembourg\", by Mya, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "umqombothi",
+    "name": "Umqombothi",
+    "family": "traditional",
+    "style": "Sorghum and Maize Beer",
+    "abv": 3,
+    "glass": "bowl",
+    "color": "#d8b892",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 1,
+      "body": 6,
+      "oak": 0,
+      "acidity": 5
+    },
+    "clues": [
+      "Cloudy, thick and sour, with a yeasty, porridge-like taste, often shared from a large communal container.",
+      "Brewed from maize, sorghum malt and water, and traditionally made by women for ceremonies and gatherings.",
+      "A traditional beer of the Nguni peoples, including the Zulu and Xhosa, in the south of Africa."
+    ],
+    "country": "South Africa",
+    "continent": "Africa",
+    "region": "Gauteng (widespread across South Africa)",
+    "origin": {
+      "lat": -26.2,
+      "lng": 28.05,
+      "precision": "area"
+    },
+    "story": "Umqombothi is a traditional South African beer made from maize and sorghum malt. It is part of ceremonies and family gatherings among Nguni peoples. The pin is a broad area, because it is brewed across the country.",
+    "image": null,
+    "wikipedia": {
+      "title": "Umqombothi",
+      "url": "https://en.wikipedia.org/wiki/Umqombothi"
+    }
+  },
+  {
+    "id": "stellenbosch-pinotage",
+    "name": "Stellenbosch Pinotage",
+    "family": "wine",
+    "style": "Pinotage",
+    "abv": 14,
+    "glass": "redwine",
+    "color": "#5c1628",
+    "foam": false,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 4,
+      "body": 7,
+      "oak": 4,
+      "acidity": 4
+    },
+    "clues": [
+      "Deep red with dark berry, smoky and sometimes banana-like notes, and firm tannins.",
+      "A grape crossing of Pinot Noir and Cinsaut, created in the 1920s and now a signature variety of its country.",
+      "Grown around a university town in the Cape winelands, east of Cape Town."
+    ],
+    "country": "South Africa",
+    "continent": "Africa",
+    "region": "Stellenbosch, Western Cape",
+    "origin": {
+      "lat": -33.93,
+      "lng": 18.86,
+      "precision": "area"
+    },
+    "story": "Pinotage is a South African grape created in 1925 by crossing Pinot Noir with Cinsaut, then called Hermitage. Stellenbosch, home to a major university and many wine estates, is a core region for it.",
+    "image": "/drinks/stellenbosch-pinotage.webp",
+    "wikipedia": {
+      "title": "Pinotage",
+      "url": "https://en.wikipedia.org/wiki/Pinotage"
+    },
+    "imageCredit": {
+      "author": "Please note: This photo can be reproduced. Please quote the source as indicated below: Doris Schneider, Julius Kühn-Institut (JKI), Federal Research Centre for Cultivated Plants, Institute for Grapevine Breeding Geilweilerhof - 76833 Siebel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:VIVC9286_PINOTAGE_Full_plant_3638.jpg",
+      "file": "File:VIVC9286 PINOTAGE Full plant 3638.jpg",
+      "attribution": "\"VIVC9286 PINOTAGE Full plant 3638\", by Please note: This photo can be reproduced. Please quote the source as indicated below: Doris Schneider, Julius Kühn-Institut (JKI), Federal Research Centre for Cultivated Plants, Institute for Grapevine Breeding Geilweilerhof - 76833 Siebel, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "marula-cream-liqueur",
+    "name": "Marula Cream Liqueur",
+    "family": "liqueurs",
+    "style": "Cream Liqueur",
+    "abv": 17,
+    "glass": "cordial",
+    "color": "#e6d2b5",
+    "foam": false,
+    "sensory": {
+      "sweetness": 8,
+      "bitterness": 0,
+      "body": 6,
+      "oak": 0,
+      "acidity": 1
+    },
+    "clues": [
+      "Beige and creamy, sweet, with caramel, vanilla and a faint tropical fruit note.",
+      "Made from the fruit of a tree whose harvest is a wild, seasonal affair, and often linked in folklore to elephants.",
+      "Produced in the northeast of a southern African country, in a low-lying region near a famous game reserve."
+    ],
+    "country": "South Africa",
+    "continent": "Africa",
+    "region": "Limpopo / Lowveld",
+    "origin": {
+      "lat": -23.95,
+      "lng": 31.14,
+      "precision": "area"
+    },
+    "story": "Marula cream liqueur combines cream with spirit made from the fruit of the marula tree. The fruit is gathered across the southern African savanna, and the pin marks the Lowveld area of northeastern South Africa. The elephant story is folklore.",
+    "image": null,
+    "wikipedia": {
+      "title": "Amarula",
+      "url": "https://en.wikipedia.org/wiki/Amarula"
+    }
+  },
+  {
+    "id": "boukha",
+    "name": "Boukha",
+    "family": "spirits",
+    "style": "Fig Eau-de-Vie",
+    "abv": 36,
+    "glass": "cordial",
+    "color": "#f2f0e8",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 1,
+      "body": 3,
+      "oak": 0,
+      "acidity": 1
+    },
+    "clues": [
+      "Clear, with ripe fig aroma and a smooth, warm finish, often served chilled or in cocktails.",
+      "Distilled from fermented fruit, traditionally associated with the Jewish community of its country.",
+      "A North African spirit linked to the capital of a Mediterranean country, across the sea from Sicily."
+    ],
+    "country": "Tunisia",
+    "continent": "Africa",
+    "region": "Tunis",
+    "origin": {
+      "lat": 36.81,
+      "lng": 10.18,
+      "precision": "area"
+    },
+    "story": "Boukha is a Tunisian fig eau-de-vie, traditionally linked to the country's Jewish community. It is drunk as a digestif, chilled, or in cocktails, and Tunis is the area most associated with it.",
+    "image": "/drinks/boukha.webp",
+    "wikipedia": {
+      "title": "Boukha",
+      "url": "https://en.wikipedia.org/wiki/Boukha"
+    },
+    "imageCredit": {
+      "author": "Maxx1972 at Italian Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Boukha.jpg",
+      "file": "File:Boukha.jpg",
+      "attribution": "\"Boukha\", by Maxx1972 at Italian Wikipedia, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "togwa",
+    "name": "Togwa",
+    "family": "lowno",
+    "style": "Fermented Porridge Drink",
+    "abv": 0.5,
+    "glass": "tumbler",
+    "color": "#e8dcc4",
+    "foam": false,
+    "sensory": {
+      "sweetness": 4,
+      "bitterness": 0,
+      "body": 5,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Cloudy and slightly sweet, thick and gently sour, usually served cold in a cup.",
+      "Made from cooked maize or millet with malt, left to ferment lightly, so it is only barely alcoholic.",
+      "A refreshment sold on the coast of an East African country, near its largest city."
+    ],
+    "country": "Tanzania",
+    "continent": "Africa",
+    "region": "Dar es Salaam",
+    "origin": {
+      "lat": -6.79,
+      "lng": 39.21,
+      "precision": "area"
+    },
+    "story": "Togwa is a lightly fermented Tanzanian drink made from maize or millet and malted grain. It is low in alcohol and commonly served cold, and Dar es Salaam is the pin location used here, although the drink is made more widely.",
+    "image": null,
+    "wikipedia": {
+      "title": "Ulenje",
+      "url": "https://en.wikipedia.org/wiki/Ulenje"
+    }
+  },
+  {
+    "id": "bissap-hibiscus",
+    "name": "Bissap (Hibiscus Drink)",
+    "family": "lowno",
+    "style": "Hibiscus Infusion",
+    "abv": 0,
+    "glass": "highball",
+    "color": "#7a1224",
+    "foam": false,
+    "sensory": {
+      "sweetness": 6,
+      "bitterness": 1,
+      "body": 2,
+      "oak": 0,
+      "acidity": 7
+    },
+    "clues": [
+      "Ruby-red, sweet-tart and cold, with cranberry-like acidity and sometimes mint or ginger.",
+      "Brewed from dried flower calyces, then sweetened and chilled, and served at celebrations without alcohol.",
+      "A West African street drink, popular in the westernmost mainland capital of the continent and across many nearby countries."
+    ],
+    "country": "Senegal",
+    "continent": "Africa",
+    "region": "Dakar (widespread in West Africa)",
+    "origin": {
+      "lat": 14.72,
+      "lng": -17.47,
+      "precision": "disputed"
+    },
+    "story": "Bissap is a sweet and tart hibiscus drink made across West Africa. Dakar is used as a representative pin, but the drink belongs to a wide region and no single origin is agreed.",
+    "image": null,
+    "wikipedia": {
+      "title": "Hibiscus tea",
+      "url": "https://en.wikipedia.org/wiki/Hibiscus_tea"
+    }
+  },
+  {
+    "id": "lebanese-arak",
+    "name": "Lebanese Arak",
+    "family": "spirits",
+    "style": "Anise Spirit",
+    "abv": 53,
+    "glass": "highball",
+    "color": "#f4f6f7",
+    "foam": false,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 2,
+      "body": 3,
+      "oak": 0,
+      "acidity": 1
+    },
+    "clues": [
+      "Clear, strongly anise-scented, and turns milky white when water is added.",
+      "Distilled from grapes and then re-distilled with aniseed, and traditionally served with a shared mezze table.",
+      "A Levantine spirit from a mountainous country on the eastern Mediterranean, with a fertile inland valley for its grapes."
+    ],
+    "country": "Lebanon",
+    "continent": "Asia",
+    "region": "Bekaa Valley",
+    "origin": {
+      "lat": 33.85,
+      "lng": 35.9,
+      "precision": "area"
+    },
+    "story": "Arak is an anise-flavoured grape spirit that turns cloudy when mixed with water. In Lebanon, the Bekaa Valley is a main grape-growing area, and arak is commonly drunk with food.",
+    "image": "/drinks/lebanese-arak.webp",
+    "wikipedia": {
+      "title": "Arak (drink)",
+      "url": "https://en.wikipedia.org/wiki/Arak_(drink)"
+    },
+    "imageCredit": {
+      "author": "Preacher lad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Arak_with_water_and_ice.jpg",
+      "file": "File:Arak with water and ice.jpg",
+      "attribution": "\"Arak with water and ice\", by Preacher lad, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "turkish-raki",
+    "name": "Turkish Rakı",
+    "family": "spirits",
+    "style": "Anise Spirit",
+    "abv": 45,
+    "glass": "highball",
+    "color": "#f4f6f7",
+    "foam": false,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 2,
+      "body": 3,
+      "oak": 0,
+      "acidity": 1
+    },
+    "clues": [
+      "Clear, with a strong aniseed aroma that turns milky white with water, usually shared with meze and fish.",
+      "Made from distilled grapes or raisins plus aniseed, and nicknamed for an animal's milk.",
+      "A national drink of a country spanning two continents, with a well-known production area in its European Thrace region."
+    ],
+    "country": "Turkey",
+    "continent": "Asia",
+    "region": "Tekirdağ",
+    "origin": {
+      "lat": 40.98,
+      "lng": 27.51,
+      "precision": "area"
+    },
+    "story": "Rakı is Turkey's aniseed spirit, mixed with water and ice and served with meze. Tekirdağ in Thrace is known for it. Turkey spans both Europe and Asia, so its continent label is a convention in this game.",
+    "image": "/drinks/turkish-raki.webp",
+    "wikipedia": {
+      "title": "Rakı",
+      "url": "https://en.wikipedia.org/wiki/Rak%C4%B1"
+    },
+    "imageCredit": {
+      "author": "Garrett Ziegler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rak%C4%B1.jpg",
+      "file": "File:Rakı.jpg",
+      "attribution": "\"Rakı\", by Garrett Ziegler, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "armenian-brandy",
+    "name": "Armenian Brandy",
+    "family": "spirits",
+    "style": "Grape Brandy",
+    "abv": 40,
+    "glass": "snifter",
+    "color": "#a65619",
+    "foam": false,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 1,
+      "body": 5,
+      "oak": 5,
+      "acidity": 2
+    },
+    "clues": [
+      "Amber, smooth and rich, with dried apricot, vanilla and walnut notes.",
+      "Distilled from local grapes in pot stills and aged in oak, and widely marketed with an old national tradition.",
+      "A brandy of the southern Caucasus, associated with the capital city and a mountain valley."
+    ],
+    "country": "Armenia",
+    "continent": "Asia",
+    "region": "Yerevan area",
+    "origin": {
+      "lat": 40.18,
+      "lng": 44.51,
+      "precision": "area"
+    },
+    "story": "Armenian brandy is made from locally grown grapes and aged in oak. It is a well-known export, and Yerevan is the pin used for production.",
+    "image": null,
+    "wikipedia": {
+      "title": "Brandy",
+      "url": "https://en.wikipedia.org/wiki/Brandy"
+    }
+  },
+  {
+    "id": "persian-doogh",
+    "name": "Persian Doogh",
+    "family": "lowno",
+    "style": "Yoghurt Drink",
+    "abv": 0,
+    "glass": "highball",
+    "color": "#f2f2ec",
+    "foam": false,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 0,
+      "body": 4,
+      "oak": 0,
+      "acidity": 6
+    },
+    "clues": [
+      "Cool, tangy and salty, with a creamy texture and a mint aroma, sometimes fizzy.",
+      "Made by thinning yoghurt with water and adding salt and dried mint, and drunk with kebabs.",
+      "A refreshing drink of the Iranian plateau, with close relatives across West and Central Asia."
+    ],
+    "country": "Iran",
+    "continent": "Asia",
+    "region": "Tehran (widespread in the region)",
+    "origin": {
+      "lat": 35.69,
+      "lng": 51.39,
+      "precision": "disputed"
+    },
+    "story": "Doogh is a salted yoghurt drink associated with Iran, with similar drinks across West and Central Asia. Tehran is used as a pin, but no single origin is agreed.",
+    "image": null,
+    "wikipedia": {
+      "title": "Doogh",
+      "url": "https://en.wikipedia.org/wiki/Doogh"
+    }
+  },
+  {
+    "id": "kinmen-kaoliang",
+    "name": "Kinmen Kaoliang Liquor",
+    "family": "spirits",
+    "style": "Sorghum Spirit",
+    "abv": 58,
+    "glass": "cup",
+    "color": "#f0f2f2",
+    "foam": false,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 2,
+      "body": 3,
+      "oak": 0,
+      "acidity": 1
+    },
+    "clues": [
+      "Clear and fiery, with a grainy, slightly sweet aroma and a long dry finish.",
+      "Distilled from sorghum, a grain widely used in northern Chinese spirits.",
+      "Made on an island group just off the coast of mainland China, administered by Taiwan."
+    ],
+    "country": "Taiwan",
+    "continent": "Asia",
+    "region": "Kinmen Island",
+    "origin": {
+      "lat": 24.44,
+      "lng": 118.38,
+      "precision": "area"
+    },
+    "story": "Kaoliang is a sorghum liquor. Kinmen, an island group just off the coast of Fujian, is administered by Taiwan, and it is one of the best-known sources of this spirit.",
+    "image": null,
+    "wikipedia": {
+      "title": "Kaoliang liquor",
+      "url": "https://en.wikipedia.org/wiki/Kaoliang_liquor"
+    }
+  },
+  {
+    "id": "bia-hoi",
+    "name": "Bia Hơi",
+    "family": "beer",
+    "style": "Fresh Draught Beer",
+    "abv": 3.5,
+    "glass": "tumbler",
+    "color": "#e8b938",
+    "foam": true,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 2,
+      "body": 2,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Pale, light and very low in strength, served fresh from a keg in plastic stools on the street.",
+      "Brewed daily with no preservatives and sold within days, so it is cheap and short-lived.",
+      "A social drink of a Southeast Asian capital, associated with street corners in its old quarter."
+    ],
+    "country": "Vietnam",
+    "continent": "Asia",
+    "region": "Hanoi",
+    "origin": {
+      "lat": 21.03,
+      "lng": 105.85,
+      "precision": "area"
+    },
+    "story": "Bia hơi is fresh draught beer brewed locally and sold within days. It is cheap and low in alcohol, and is especially associated with the street corners of Hanoi.",
+    "image": null,
+    "wikipedia": {
+      "title": "Bia hơi",
+      "url": "https://en.wikipedia.org/wiki/Bia_h%C6%A1i"
+    }
+  },
+  {
+    "id": "ruou-can",
+    "name": "Rượu Cần",
+    "family": "traditional",
+    "style": "Jar Rice Wine",
+    "abv": 12,
+    "glass": "jar",
+    "color": "#d9a84e",
+    "foam": false,
+    "sensory": {
+      "sweetness": 4,
+      "bitterness": 1,
+      "body": 5,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Cloudy, sweet-sour and slightly yeasty, sipped communally through long straws.",
+      "Fermented in a big ceramic jar with rice or cassava and a herbal starter, then topped up with water.",
+      "Shared in festivals of ethnic minority peoples in the central uplands of a Southeast Asian country."
+    ],
+    "country": "Vietnam",
+    "continent": "Asia",
+    "region": "Central Highlands (Dak Lak)",
+    "origin": {
+      "lat": 12.67,
+      "lng": 108.04,
+      "precision": "area"
+    },
+    "story": "Rượu cần is a fermented drink shared from a jar through bamboo or cane straws, by ethnic minority communities in Vietnam's Central Highlands. It is a major part of festivals and community events.",
+    "image": null,
+    "wikipedia": {
+      "title": "Rượu cần",
+      "url": "https://en.wikipedia.org/wiki/R%C6%B0%E1%BB%A3u_c%E1%BA%A7n"
+    }
+  },
+  {
+    "id": "balinese-brem",
+    "name": "Balinese Brem",
+    "family": "traditional",
+    "style": "Black Rice Wine",
+    "abv": 5,
+    "glass": "cup",
+    "color": "#e8c670",
+    "foam": false,
+    "sensory": {
+      "sweetness": 6,
+      "bitterness": 1,
+      "body": 4,
+      "oak": 0,
+      "acidity": 4
+    },
+    "clues": [
+      "Purple-pink, sweet and mildly sour, with a fruity, slightly wine-like aroma.",
+      "Made from fermented sticky black rice, and often used in ceremonies.",
+      "A traditional drink of an Indonesian island known for its temples and terraced rice fields."
+    ],
+    "country": "Indonesia",
+    "continent": "Asia",
+    "region": "Bali",
+    "origin": {
+      "lat": -8.51,
+      "lng": 115.26,
+      "precision": "area"
+    },
+    "story": "Brem is a traditional Balinese fermented rice drink, made from sticky black rice, and used in religious ceremonies. Another related Indonesian product with the same name is a solid snack.",
+    "image": null,
+    "wikipedia": {
+      "title": "Brem",
+      "url": "https://en.wikipedia.org/wiki/Brem"
+    }
+  },
+  {
+    "id": "sarawak-tuak",
+    "name": "Sarawak Tuak",
+    "family": "traditional",
+    "style": "Rice Wine",
+    "abv": 10,
+    "glass": "cup",
+    "color": "#ebe3c7",
+    "foam": false,
+    "sensory": {
+      "sweetness": 4,
+      "bitterness": 1,
+      "body": 4,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Cloudy and sweet-sour, a little tangy, and traditionally served in small cups at a long gathering.",
+      "Fermented from glutinous rice and a starter, and central to harvest celebrations in longhouses.",
+      "A drink of Indigenous peoples on a large tropical island, in a Malaysian state with a river city as its capital."
+    ],
+    "country": "Malaysia",
+    "continent": "Asia",
+    "region": "Sarawak, Borneo",
+    "origin": {
+      "lat": 1.55,
+      "lng": 110.36,
+      "precision": "area"
+    },
+    "story": "Tuak in Sarawak is a rice wine made by Indigenous peoples such as the Iban, and is served at gatherings such as the Gawai harvest festival. In other places, tuak can mean palm wine.",
+    "image": "/drinks/sarawak-tuak.webp",
+    "wikipedia": {
+      "title": "Tuak",
+      "url": "https://en.wikipedia.org/wiki/Tuak"
+    },
+    "imageCredit": {
+      "author": "Jpatokal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tuak_tasting_flight.jpg",
+      "file": "File:Tuak tasting flight.jpg",
+      "attribution": "\"Tuak tasting flight\", by Jpatokal, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "marlborough-sauvignon-blanc",
+    "name": "Marlborough Sauvignon Blanc",
+    "family": "wine",
+    "style": "Sauvignon Blanc",
+    "abv": 13,
+    "glass": "whitewine",
+    "color": "#eef2b8",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 2,
+      "body": 3,
+      "oak": 0,
+      "acidity": 7
+    },
+    "clues": [
+      "Pale and zesty, with passionfruit, gooseberry, cut grass and a crisp, high-acid finish.",
+      "Grown in a sunny, dry, windy region at the northern tip of an island, in a country that is famous for this grape.",
+      "The largest wine region in New Zealand, on the South Island."
+    ],
+    "country": "New Zealand",
+    "continent": "Oceania",
+    "region": "Marlborough, South Island",
+    "origin": {
+      "lat": -41.51,
+      "lng": 173.96,
+      "precision": "area"
+    },
+    "story": "Marlborough, at the top of New Zealand's South Island, is the country's largest wine region. Its Sauvignon Blanc is known for bright, aromatic, high-acid wines with passionfruit and cut-grass notes.",
+    "image": null,
+    "wikipedia": {
+      "title": "Sauvignon blanc",
+      "url": "https://en.wikipedia.org/wiki/Sauvignon_blanc"
+    }
+  },
+  {
+    "id": "barossa-shiraz",
+    "name": "Barossa Valley Shiraz",
+    "family": "wine",
+    "style": "Shiraz",
+    "abv": 14.5,
+    "glass": "redwine",
+    "color": "#4a0e24",
+    "foam": false,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 3,
+      "body": 8,
+      "oak": 5,
+      "acidity": 4
+    },
+    "clues": [
+      "Inky and full-bodied, with blackberry, plum, pepper and chocolate.",
+      "Made from the same grape known as Syrah elsewhere, and some of its vines are more than a century old.",
+      "A warm valley north of a South Australian city, settled by German migrants."
+    ],
+    "country": "Australia",
+    "continent": "Oceania",
+    "region": "Barossa Valley, South Australia",
+    "origin": {
+      "lat": -34.53,
+      "lng": 138.96,
+      "precision": "area"
+    },
+    "story": "The Barossa Valley in South Australia is known for rich Shiraz, which is the Australian name for the Syrah grape. Some old vineyards, planted long ago, survive there.",
+    "image": null,
+    "wikipedia": {
+      "title": "Syrah",
+      "url": "https://en.wikipedia.org/wiki/Syrah"
+    }
+  },
+  {
+    "id": "bundaberg-rum",
+    "name": "Bundaberg Rum",
+    "family": "spirits",
+    "style": "Dark Rum",
+    "abv": 37,
+    "glass": "tumbler",
+    "color": "#b8661d",
+    "foam": false,
+    "sensory": {
+      "sweetness": 5,
+      "bitterness": 1,
+      "body": 5,
+      "oak": 4,
+      "acidity": 1
+    },
+    "clues": [
+      "Dark amber, with molasses, toffee and vanilla, commonly mixed with cola.",
+      "Made from the molasses left over from processing sugarcane, on the coast of a country with a big cane industry.",
+      "Produced in a sugar-growing town in the sub-tropical coast of Queensland."
+    ],
+    "country": "Australia",
+    "continent": "Oceania",
+    "region": "Bundaberg, Queensland",
+    "origin": {
+      "lat": -24.86,
+      "lng": 152.36,
+      "precision": "exact"
+    },
+    "story": "This is a molasses rum from a distillery in Bundaberg, Queensland, where the sugar industry supplies molasses. It is widely drunk in Australia, often with cola.",
+    "image": "/drinks/bundaberg-rum.webp",
+    "wikipedia": {
+      "title": "Bundaberg Rum",
+      "url": "https://en.wikipedia.org/wiki/Bundaberg_Rum"
+    },
+    "imageCredit": {
+      "author": "Bundabergrum",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundaberg_Rum_Reserve_-_Numbered_Bottle.jpg",
+      "file": "File:Bundaberg Rum Reserve - Numbered Bottle.jpg",
+      "attribution": "\"Bundaberg Rum Reserve - Numbered Bottle\", by Bundabergrum, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "fijian-kava",
+    "name": "Fijian Kava (Yaqona)",
+    "family": "lowno",
+    "style": "Kava",
+    "abv": 0,
+    "glass": "bowl",
+    "color": "#9e8c6c",
+    "foam": false,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 5,
+      "body": 3,
+      "oak": 0,
+      "acidity": 1
+    },
+    "clues": [
+      "Muddy and greyish-brown, earthy and peppery, and it numbs the lips and tongue.",
+      "Made by mixing the ground root of a pepper-family plant with water, not by fermenting, and passed around in a half coconut shell.",
+      "A ceremonial drink across the South Pacific, central to social life on an island nation east of Vanuatu."
+    ],
+    "country": "Fiji",
+    "continent": "Oceania",
+    "region": "Suva (widespread across the Pacific)",
+    "origin": {
+      "lat": -18.14,
+      "lng": 178.44,
+      "precision": "disputed"
+    },
+    "story": "Kava is made from the root of a Pacific plant mixed with cold water. It is a ceremonial and social drink in Fiji, Tonga, Samoa and Vanuatu. Its origin is widely shared across the region, so the pin is only representative.",
+    "image": "/drinks/fijian-kava.webp",
+    "wikipedia": {
+      "title": "Kava",
+      "url": "https://en.wikipedia.org/wiki/Kava"
+    },
+    "imageCredit": {
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Starr_070515-7054_Piper_methysticum.jpg",
+      "file": "File:Starr 070515-7054 Piper methysticum.jpg",
+      "attribution": "\"Starr 070515-7054 Piper methysticum\", by Forest & Kim Starr, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "norwegian-aquavit",
+    "name": "Norwegian Aquavit (Linie)",
+    "family": "spirits",
+    "style": "Aquavit",
+    "abv": 41.5,
+    "glass": "cordial",
+    "color": "#e3b954",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 2,
+      "body": 4,
+      "oak": 4,
+      "acidity": 2
+    },
+    "clues": [
+      "Amber and savoury, with caraway, dill and a warm spice, usually drunk with Christmas food.",
+      "Matured in old sherry casks that have been shipped across the equator and back, and the voyage is named on the label.",
+      "Associated with a Scandinavian country, with its port city on a long fjord in the mid-north."
+    ],
+    "country": "Norway",
+    "continent": "Europe",
+    "region": "Trondheim area",
+    "origin": {
+      "lat": 63.43,
+      "lng": 10.39,
+      "precision": "area"
+    },
+    "story": "Linie aquavit is a Norwegian aquavit flavoured mainly with caraway. The casks are shipped across the equator and back, and the voyage is shown on the label. The pin marks the Trondheim area.",
+    "image": null,
+    "wikipedia": {
+      "title": "Akvavit",
+      "url": "https://en.wikipedia.org/wiki/Akvavit"
+    }
+  },
+  {
+    "id": "swedish-punsch",
+    "name": "Swedish Punsch",
+    "family": "liqueurs",
+    "style": "Arrack Punch Liqueur",
+    "abv": 26,
+    "glass": "cordial",
+    "color": "#e6c85c",
+    "foam": false,
+    "sensory": {
+      "sweetness": 8,
+      "bitterness": 1,
+      "body": 5,
+      "oak": 0,
+      "acidity": 2
+    },
+    "clues": [
+      "Golden and sweet, with a rum-like, spiced aroma, often served warm.",
+      "Based on an imported spirit from Southeast Asia, brought to the north in the 1700s, then sweetened.",
+      "Drunk in a Nordic country with a traditional Thursday dish of pea soup and pancakes."
+    ],
+    "country": "Sweden",
+    "continent": "Europe",
+    "region": "Stockholm",
+    "origin": {
+      "lat": 59.33,
+      "lng": 18.07,
+      "precision": "area"
+    },
+    "story": "Swedish punsch is a sweet liqueur based on arrack, a spirit from Java, which was imported into Sweden in the 18th century. It is served warm or cold, and is traditionally served with pea soup and pancakes on Thursdays.",
+    "image": null,
+    "wikipedia": {
+      "title": "Punsch",
+      "url": "https://en.wikipedia.org/wiki/Punsch"
+    }
+  },
+  {
+    "id": "finnish-lonkero",
+    "name": "Finnish Lonkero (Long Drink)",
+    "family": "rtd",
+    "style": "Gin Long Drink",
+    "abv": 5.5,
+    "glass": "can",
+    "color": "#dce4e8",
+    "foam": true,
+    "sensory": {
+      "sweetness": 4,
+      "bitterness": 1,
+      "body": 2,
+      "oak": 0,
+      "acidity": 3
+    },
+    "clues": [
+      "Pale, fizzy and grapefruit-flavoured, tart and refreshing, sold in cans.",
+      "Mixed from gin and grapefruit soda, and created for a big sporting event in the 1950s.",
+      "A canned drink from a Nordic country that hosted a Summer Olympics in 1952."
+    ],
+    "country": "Finland",
+    "continent": "Europe",
+    "region": "Helsinki",
+    "origin": {
+      "lat": 60.17,
+      "lng": 24.94,
+      "precision": "area"
+    },
+    "story": "Lonkero, or the long drink, is a gin and grapefruit mix created in Finland for the 1952 Summer Olympics in Helsinki. It is now sold in cans and is widely drunk in Finland.",
+    "image": null,
+    "wikipedia": {
+      "title": "Long drink",
+      "url": "https://en.wikipedia.org/wiki/Long_drink"
+    }
+  },
+  {
+    "id": "bulgarian-rakia",
+    "name": "Bulgarian Rakia",
+    "family": "spirits",
+    "style": "Fruit Brandy",
+    "abv": 42,
+    "glass": "cordial",
+    "color": "#e8c668",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 1,
+      "body": 4,
+      "oak": 1,
+      "acidity": 1
+    },
+    "clues": [
+      "Clear to pale gold, with ripe plum or grape aroma, and usually served with a cold salad.",
+      "A distilled fruit spirit, often from home stills, offered to guests as a sign of hospitality.",
+      "A Balkan brandy associated with a country whose capital is Sofia."
+    ],
+    "country": "Bulgaria",
+    "continent": "Europe",
+    "region": "Central Bulgaria",
+    "origin": {
+      "lat": 42.88,
+      "lng": 24.71,
+      "precision": "area"
+    },
+    "story": "Rakia is a fruit brandy common across the Balkans. In Bulgaria it is often made from grapes or plums, and is offered to guests with a salad.",
+    "image": null,
+    "wikipedia": {
+      "title": "Rakia",
+      "url": "https://en.wikipedia.org/wiki/Rakia"
+    }
+  },
+  {
+    "id": "greek-ouzo",
+    "name": "Greek Ouzo",
+    "family": "spirits",
+    "style": "Anise Spirit",
+    "abv": 40,
+    "glass": "highball",
+    "color": "#f4f6f7",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 1,
+      "body": 3,
+      "oak": 0,
+      "acidity": 1
+    },
+    "clues": [
+      "Clear, with a strong aniseed aroma that turns milky with water, served with small plates.",
+      "Distilled with aniseed and sometimes fennel or mastic, and drunk slowly over a long meal.",
+      "Associated with an island in the northeast Aegean, close to the Turkish coast."
+    ],
+    "country": "Greece",
+    "continent": "Europe",
+    "region": "Plomari, Lesbos",
+    "origin": {
+      "lat": 38.98,
+      "lng": 26.37,
+      "precision": "area"
+    },
+    "story": "Ouzo is a Greek anise spirit, mixed with water and served with meze. The island of Lesbos, especially the town of Plomari, is closely linked with its production.",
+    "image": null,
+    "wikipedia": {
+      "title": "Ouzo",
+      "url": "https://en.wikipedia.org/wiki/Ouzo"
+    }
+  },
+  {
+    "id": "greek-retsina",
+    "name": "Greek Retsina",
+    "family": "wine",
+    "style": "Resinated White Wine",
+    "abv": 11.5,
+    "glass": "whitewine",
+    "color": "#e8d974",
+    "foam": false,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 2,
+      "body": 3,
+      "oak": 0,
+      "acidity": 5
+    },
+    "clues": [
+      "Pale gold, dry and piney, with a resinous, almost turpentine-like edge.",
+      "Flavoured with tree resin, a practice linked to the ancient use of resin to seal storage vessels.",
+      "A traditional white wine of a Mediterranean country, strongly tied to the region around its capital."
+    ],
+    "country": "Greece",
+    "continent": "Europe",
+    "region": "Attica",
+    "origin": {
+      "lat": 37.98,
+      "lng": 23.73,
+      "precision": "area"
+    },
+    "story": "Retsina is a Greek white wine flavoured with pine resin, a practice linked to ancient methods of sealing wine containers. Attica, around Athens, is closely associated with it.",
+    "image": null,
+    "wikipedia": {
+      "title": "Retsina",
+      "url": "https://en.wikipedia.org/wiki/Retsina"
+    }
+  },
+  {
+    "id": "barolo",
+    "name": "Barolo",
+    "family": "wine",
+    "style": "Nebbiolo Red Wine",
+    "abv": 14,
+    "glass": "redwine",
+    "color": "#8c2424",
+    "foam": false,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 5,
+      "body": 8,
+      "oak": 5,
+      "acidity": 7
+    },
+    "clues": [
+      "Pale garnet, with a high-tannin, high-acid structure and notes of tar, roses, cherry and truffle.",
+      "Made from a single late-ripening grape and often aged for years before release.",
+      "A northwest Italian red from hills in the Langhe, nicknamed the king of wines."
+    ],
+    "country": "Italy",
+    "continent": "Europe",
+    "region": "Langhe, Piedmont",
+    "origin": {
+      "lat": 44.61,
+      "lng": 7.94,
+      "precision": "area"
+    },
+    "story": "Barolo is a red wine made from Nebbiolo in the Langhe hills of Piedmont, Italy. It is known for high tannin and acidity, and for needing time in the cellar.",
+    "image": "/drinks/barolo.webp",
+    "wikipedia": {
+      "title": "Barolo",
+      "url": "https://en.wikipedia.org/wiki/Barolo"
+    },
+    "imageCredit": {
+      "author": "Biskuit",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cascin_Adelaide_Barolo_%26_decanter.jpg",
+      "file": "File:Cascin Adelaide Barolo & decanter.jpg",
+      "attribution": "\"Cascin Adelaide Barolo & decanter\", by Biskuit, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "prosecco-valdobbiadene",
+    "name": "Valdobbiadene Prosecco Superiore",
+    "family": "wine",
+    "style": "Sparkling Wine",
+    "abv": 11.5,
+    "glass": "flute",
+    "color": "#f0ebb8",
+    "foam": false,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 1,
+      "body": 3,
+      "oak": 0,
+      "acidity": 5
+    },
+    "clues": [
+      "Pale and bubbly, with pear, green apple and floral notes, and light, fresh bubbles.",
+      "Made from the Glera grape, with a second fermentation in a large sealed tank, not in the bottle.",
+      "From steep hills north of Venice, whose vineyard landscape became a World Heritage site in 2019."
+    ],
+    "country": "Italy",
+    "continent": "Europe",
+    "region": "Valdobbiadene, Veneto",
+    "origin": {
+      "lat": 45.9,
+      "lng": 12,
+      "precision": "area"
+    },
+    "story": "Prosecco Superiore comes from the hills between Conegliano and Valdobbiadene in the Veneto. It is made from Glera and uses the tank method. The wider origin of Prosecco is debated, so this is an area pin.",
+    "image": "/drinks/prosecco-valdobbiadene.webp",
+    "wikipedia": {
+      "title": "Prosecco",
+      "url": "https://en.wikipedia.org/wiki/Prosecco"
+    },
+    "imageCredit": {
+      "author": "Sandstein",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Prosecco_di_Conegliano_bottle_and_glass.jpg",
+      "file": "File:Prosecco di Conegliano bottle and glass.jpg",
+      "attribution": "\"Prosecco di Conegliano bottle and glass\", by Sandstein, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "bordeaux-left-bank",
+    "name": "Left Bank Bordeaux (Pauillac)",
+    "family": "wine",
+    "style": "Cabernet Blend",
+    "abv": 13.5,
+    "glass": "redwine",
+    "color": "#5e1324",
+    "foam": false,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 5,
+      "body": 8,
+      "oak": 6,
+      "acidity": 5
+    },
+    "clues": [
+      "Deep red, structured and firm, with blackcurrant, cedar, graphite and pencil shavings.",
+      "A blend led by Cabernet Sauvignon, grown on gravel soils beside a wide estuary.",
+      "Part of a region whose top estates were ranked in an 1855 classification, northwest of a big port city."
+    ],
+    "country": "France",
+    "continent": "Europe",
+    "region": "Pauillac, Médoc",
+    "origin": {
+      "lat": 45.2,
+      "lng": -0.75,
+      "precision": "area"
+    },
+    "story": "The Left Bank of Bordeaux, including Pauillac in the Médoc, produces wines based on Cabernet Sauvignon grown on gravel soils. The 1855 classification ranked its leading estates.",
+    "image": null,
+    "wikipedia": {
+      "title": "Bordeaux wine",
+      "url": "https://en.wikipedia.org/wiki/Bordeaux_wine"
+    }
+  },
+  {
+    "id": "calvados",
+    "name": "Calvados Pays d'Auge",
+    "family": "spirits",
+    "style": "Apple Brandy",
+    "abv": 40,
+    "glass": "snifter",
+    "color": "#b8691e",
+    "foam": false,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 1,
+      "body": 5,
+      "oak": 5,
+      "acidity": 2
+    },
+    "clues": [
+      "Amber, with baked apple, vanilla, spice and a warm finish, often drunk between courses.",
+      "Distilled from cider apples, sometimes with pears, and aged in oak.",
+      "A brandy from the green, rainy northwest of a European country, in a district named for its valley."
+    ],
+    "country": "France",
+    "continent": "Europe",
+    "region": "Pays d'Auge, Normandy",
+    "origin": {
+      "lat": 49.15,
+      "lng": 0.12,
+      "precision": "area"
+    },
+    "story": "Calvados is an apple brandy from Normandy, France. The Pays d'Auge appellation requires double distillation in pot stills, and the spirit is aged in oak.",
+    "image": null,
+    "wikipedia": {
+      "title": "Calvados",
+      "url": "https://en.wikipedia.org/wiki/Calvados"
+    }
+  },
+  {
+    "id": "pastis",
+    "name": "Marseille Pastis",
+    "family": "liqueurs",
+    "style": "Anise Liqueur",
+    "abv": 45,
+    "glass": "highball",
+    "color": "#e3c449",
+    "foam": false,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 1,
+      "body": 3,
+      "oak": 0,
+      "acidity": 1
+    },
+    "clues": [
+      "Yellow-green, strongly aniseed and licorice, and turns cloudy when chilled water is added.",
+      "Created in the 20th century, after a stronger green spirit was banned, and drunk before dinner.",
+      "The classic aperitif of a Mediterranean port city in the south of France."
+    ],
+    "country": "France",
+    "continent": "Europe",
+    "region": "Marseille",
+    "origin": {
+      "lat": 43.3,
+      "lng": 5.37,
+      "precision": "area"
+    },
+    "story": "Pastis is a French anise-flavoured aperitif, mixed with cold water. It became popular after absinthe was banned in France, and Marseille is strongly linked to it.",
+    "image": null,
+    "wikipedia": {
+      "title": "Pastis",
+      "url": "https://en.wikipedia.org/wiki/Pastis"
+    }
+  },
+  {
+    "id": "campbeltown-single-malt",
+    "name": "Campbeltown Single Malt Scotch",
+    "family": "spirits",
+    "style": "Single Malt Scotch",
+    "abv": 46,
+    "glass": "glencairn",
+    "color": "#c98c2e",
+    "foam": false,
+    "sensory": {
+      "sweetness": 2,
+      "bitterness": 2,
+      "body": 6,
+      "oak": 4,
+      "acidity": 2
+    },
+    "clues": [
+      "Amber, oily and briny, with salt, smoke, toffee and a touch of fruit.",
+      "Once made in dozens of distilleries in one small town, with only a handful operating today.",
+      "A Scotch whisky region on a peninsula at the southwest end of Scotland, once a major port."
+    ],
+    "country": "Scotland",
+    "continent": "Europe",
+    "region": "Campbeltown, Kintyre",
+    "origin": {
+      "lat": 55.43,
+      "lng": -5.61,
+      "precision": "area"
+    },
+    "story": "Campbeltown is one of the traditional whisky regions of Scotland. In the 19th century it had many distilleries, and now only a few remain. Its malts are known for a salty, oily character.",
+    "image": null,
+    "wikipedia": {
+      "title": "Campbeltown single malts",
+      "url": "https://en.wikipedia.org/wiki/Campbeltown_single_malts"
+    }
+  },
+  {
+    "id": "basque-txakoli",
+    "name": "Basque Txakoli",
+    "family": "wine",
+    "style": "Dry White Wine",
+    "abv": 11,
+    "glass": "whitewine",
+    "color": "#eef2c4",
+    "foam": false,
+    "sensory": {
+      "sweetness": 1,
+      "bitterness": 1,
+      "body": 2,
+      "oak": 0,
+      "acidity": 8
+    },
+    "clues": [
+      "Pale, very dry, slightly spritzy and sharp, with citrus and sea-spray notes.",
+      "Poured from a height into a small glass to wake up its bubbles, and drunk with grilled fish.",
+      "Grown on steep coastal vineyards of a Spanish region with its own language and food culture."
+    ],
+    "country": "Spain",
+    "continent": "Europe",
+    "region": "Getaria, Basque Country",
+    "origin": {
+      "lat": 43.3,
+      "lng": -2.2,
+      "precision": "area"
+    },
+    "story": "Txakoli is a light, high-acid white wine from the Basque Country, often poured from a height. Getaria is a well-known coastal area for it.",
+    "image": "/drinks/basque-txakoli.webp",
+    "wikipedia": {
+      "title": "Txakoli",
+      "url": "https://en.wikipedia.org/wiki/Txakoli"
+    },
+    "imageCredit": {
+      "author": "Josu Goñi Etxabe",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Txakolin_mahastia_Getaria_2006-05-07.JPG",
+      "file": "File:Txakolin mahastia Getaria 2006-05-07.JPG",
+      "attribution": "\"Txakolin mahastia Getaria 2006-05-07\", by Josu Goñi Etxabe, Public domain, via Wikimedia Commons"
+    }
+  },
+  {
+    "id": "london-porter",
+    "name": "English Porter",
+    "family": "beer",
+    "style": "Porter",
+    "abv": 5.2,
+    "glass": "pint",
+    "color": "#24120c",
+    "foam": true,
+    "sensory": {
+      "sweetness": 3,
+      "bitterness": 4,
+      "body": 6,
+      "oak": 2,
+      "acidity": 3
+    },
+    "clues": [
+      "Very dark brown, with roasted malt, chocolate and coffee, a smooth, medium body.",
+      "A dark beer style that rose in the 1700s and is often linked to street and river workers.",
+      "Developed in a large European capital, before stout became a separate style."
+    ],
+    "country": "England",
+    "continent": "Europe",
+    "region": "London",
+    "origin": {
+      "lat": 51.51,
+      "lng": -0.13,
+      "precision": "area"
+    },
+    "story": "Porter is a dark beer style that became popular in 18th century London. It is a forerunner of stout.",
+    "image": null,
+    "wikipedia": {
+      "title": "Porter (beer)",
+      "url": "https://en.wikipedia.org/wiki/Porter_(beer)"
+    }
+  }
+]

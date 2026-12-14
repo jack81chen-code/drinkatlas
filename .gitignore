@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-artifact/
+.DS_Store
+*.log
+*.zip
+/drinks.json
+.env
+.env.*
+.wrangler/
