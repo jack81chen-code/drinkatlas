@@ -27,7 +27,7 @@ export function buildShareText(session) {
     (session.mode === 'daily' ? `🌍 ${APP_NAME} #${session.dayNo}` : `🌍 ${APP_NAME} Practice`) + (level ? ` · ${level}` : '')
   const lines = session.guesses.map((g, i) => {
     const fam = FAMILY_BY_ID[DRINK_BY_ID[session.ids[i]].family]
-    return `${fam.emoji} ${closenessSquare(g.pts)} ${g.pts} pts · ${formatKm(g.km)}`
+    return `${fam.emoji} ${closenessSquare(g.pts)} ${g.pts.toLocaleString('en-US')} pts · ${formatKm(g.km)}`
   })
   return [
     title,

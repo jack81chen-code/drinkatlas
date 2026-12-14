@@ -63,12 +63,13 @@ export default function Results({ session, palate, onPractice, onHome, onStats, 
                 <span className="text-xl" aria-hidden="true">{fam.emoji}</span>
                 <div className="min-w-0 flex-1">
                   <div className="truncate text-sm font-semibold text-white">{d.name}</div>
-                  <div className="truncate text-xs text-slate-500">
-                    {d.region} · {formatKm(g.km)} away
+                  <div className="text-xs leading-snug text-slate-500" data-testid="round-region">{d.region}</div>
+                  <div className="text-xs leading-snug text-slate-500" data-testid="round-distance">
+                    {g.difficulty === 'casual' ? (g.correct ? '✅ Correct' : `❌ Not this one · ${formatKm(g.km)}`) : `${formatKm(g.km)} away`}
                   </div>
                 </div>
                 <span aria-hidden="true">{closenessSquare(g.pts)}</span>
-                <span className="w-12 text-right text-sm font-bold tabular-nums text-amber-300">{g.pts}</span>
+                <span className="w-14 shrink-0 text-right text-sm font-bold tabular-nums text-amber-300" data-testid="round-points">{g.pts.toLocaleString('en-US')}</span>
               </div>
             )
           })}
