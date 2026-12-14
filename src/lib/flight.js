@@ -13,7 +13,8 @@ export const isDailyEligible = (d) => d.origin.precision !== 'disputed'
 const dailyDrinks = drinks.filter(isDailyEligible)
 export const DRINK_BY_ID = Object.fromEntries(drinks.map((d) => [d.id, d]))
 
-const EPOCH = Date.UTC(2026, 0, 1)
+// Launch day is #1. (Daily flights are seeded by date and family rotation by this number.)
+const EPOCH = Date.UTC(2026, 11, 14)
 
 export function localDateStr(date = new Date()) {
   const y = date.getFullYear()
