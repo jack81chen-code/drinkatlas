@@ -115,8 +115,14 @@ function drawCountryNames(map, layer, theme, pins, loose = false) {
     const tw = c.name.length * 6.6 + 6
     if (c.span * pxPerDeg < tw * (loose ? 0.4 : 0.85)) continue // Casual guessing: show smaller countries too, the overlap check below keeps labels apart
     for (const shift of [0, 360, -360]) {
-      const p = map.project([c.lng + shift, c.lat])
-      if (p.x < tw / 2 || p.x > w - tw / 2 || p.y < 14 || p.y > h - 14) continue
+      const raw = map.project([c.lng + shift, c.lat])
+      // Zoomed in, a country's centre can be off screen while much of the country is still in view. Slide the name to the nearest
+      // on-screen spot, as long as that spot is still within the country's own extent (about a third of its width from the centre).
+      const p = {
+        x: Math.min(w - tw / 2 - 8, Math.max(tw / 2 + 8, raw.x)),
+        y: Math.min(h - 18, Math.max(44, raw.y)),
+      }
+      if (Math.hypot(p.x - raw.x, p.y - raw.y) > c.span * pxPerDeg * 0.35) continue
       // Casual guessing: when an answer pin sits on the label, nudge the name just below or above the pin instead of dropping it.
       let placed = null
       for (const dy of loose ? [0, 30, -30] : [0]) {
