@@ -12,23 +12,23 @@ fino-sherry,Fino Sherry,fortified,Sherry,,,,,
 vermouth-di-torino,Vermouth di Torino,fortified,Vermouth,,,,,
 asturian-sidra,Sidra Natural Asturiana,cider,,,,,,
 english-perry,Traditional English Perry,cider,Perry,,,,,
-ethiopian-tej,Tej,mead,Tej,,,,,
-polish-poltorak,Półtorak,mead,,,,,,
+ethiopian-tej,Tej,mead,Tej,,,,,,File:Tej (Ethiopian honey wine) (27241999346).jpg
+polish-poltorak,Półtorak,mead,,,,,,,File:Lubelski Półtorak.jpg
 junmai-ginjo-sake,Junmai Ginjo Sake,traditional,Sake,,,,,
 makgeolli,Makgeolli,traditional,Makgeolli,,,,,
 pulque,Pulque,traditional,Pulque,,,,,
-islay-single-malt,Islay Single Malt Scotch,spirits,,,,,,
+islay-single-malt,Islay Single Malt Scotch,spirits,,,,,,,File:Lagavulin Islay Single Malt Scotch Whisky The Distillers edition.jpg
 tequila-blanco,Tequila Blanco,spirits,Tequila,,,,,
 cognac,Cognac VSOP,spirits,Cognac,,,,,
 green-chartreuse,Green Chartreuse,liqueurs,Chartreuse (liqueur),,,,,
 limoncello,Limoncello,liqueurs,Limoncello,,,,,
 tokyo-chuhai,Lemon Chū-hai,rtd,Chūhai,,,,,
 hard-seltzer,Hard Seltzer,rtd,Hard seltzer,,,,,
-kombucha,Kombucha,lowno,Kombucha,,,,,
+kombucha,Kombucha,lowno,Kombucha,,,,,,File:Kombucha rosehip.jpg
 alkoholfrei-weissbier,Alkoholfreies Weissbier,lowno,,,,,,
 koelsch,Kölsch,beer,Kölsch (beer),4.8,pilsner,#f2c14e,,,
-saison-dupont,Saison,beer,Saison,6.5,tulip,#e0a526,,,
-chianti-classico,Chianti Classico,wine,Chianti,13.5,redwine,#7a1f2b,,,
+saison-dupont,Saison,beer,Saison,6.5,tulip,#e0a526,,,File:Saisonduponttweebio.jpg
+chianti-classico,Chianti Classico,wine,Chianti,13.5,redwine,#7a1f2b,,,File:Chianti Classico example bottle - Annata type.jpg
 tokaji-aszu,Tokaji Aszú,wine,Tokaji,11,whitewine,#d9a032,,,
 madeira-wine,Madeira Wine,fortified,Madeira wine,19,copita,#a8571d,,,
 marsala-superiore,Marsala Superiore,fortified,Marsala wine,18,copita,#8c4a1c,,,
@@ -46,13 +46,13 @@ aperol-spritz-can,Canned Aperol Spritz,rtd,Aperol Spritz,8,goblet,#ff6a1a,,,
 pina-colada-can,Canned Piña Colada,rtd,Piña colada,10,can,#f3e6b8,,,
 ginger-beer,Ginger Beer,lowno,Ginger beer,0,highball,#d9b04a,53.96,-1.08,
 tepache,Tepache,lowno,Tepache,2,jar,#d99a3a,19.43,-99.13,
-tsingtao-lager,Tsingtao Lager,beer,Tsingtao Brewery,4.7,pilsner,#f0c040,36.07,120.38,
-koshu-wine,Koshu Wine,wine,Koshu (grape),11.5,whitewine,#e8dfa0,35.66,138.72,
+tsingtao-lager,Tsingtao Lager,beer,Tsingtao Brewery,4.7,pilsner,#f0c040,36.07,120.38,File:Bottle of Tsingtao beer.jpg
+koshu-wine,Koshu Wine,wine,Koshu (grape),11.5,whitewine,#e8dfa0,35.66,138.72,File:Katsunuma vineyard 02.jpg
 shaoxing-huangjiu,Shaoxing Huangjiu,traditional,Shaoxing wine,15.5,bowl,#b5651d,30,120.58,
 tongba,Tongba (Himalayan Millet Beer),traditional,Tongba,5,jar,#d9b48a,26.91,87.93,
 kerala-toddy,Palm Toddy (Kallu),traditional,Palm wine,4,tumbler,#efe6d2,10,76.3,
 andong-soju,Andong Soju,spirits,Andong soju,45,cup,#eef1ee,36.57,128.73,
-japanese-whisky-yamazaki,Japanese Single Malt Whisky,spirits,Japanese whisky,43,glencairn,#b8742a,34.89,135.68,
+japanese-whisky-yamazaki,Japanese Single Malt Whisky,spirits,Japanese whisky,43,glencairn,#b8742a,34.89,135.68,File:The Yamazaki Single Malt Whisky Aged 12 years.JPG
 goan-feni,Goan Feni,spirits,Feni,43,cordial,#f0f0e6,15.3,74.08,
 lambanog,Lambanog,spirits,Lambanog,40,cordial,#f2f2ee,14.03,121.59,
 umeshu,Umeshu,liqueurs,Umeshu,12,tumbler,#d9a441,33.78,135.33,
@@ -63,8 +63,8 @@ mezcal-espadin,Mezcal Espadín,spirits,Mezcal,45,copita,#f0ede4,16.86,-96.38,
 chicha-de-jora,Chicha de Jora,traditional,Chicha de jora,3,tumbler,#d6a84f,-13.53,-71.97,
 singani,Singani,spirits,Singani,40,tulip,#f2f0e8,-21.53,-64.73,
 rhum-agricole,Rhum Agricole,spirits,Rhum agricole,50,tulip,#c8822b,14.64,-61.02,
-jamaican-overproof-rum,Jamaican Overproof Rum,spirits,Rum,63,tumbler,#f4f2ec,18.35,-77.65,
-barbados-rum,Barbados Aged Rum,spirits,Rum,40,snifter,#b8691e,13.10,-59.61,
+jamaican-overproof-rum,Jamaican Overproof Rum,spirits,Rum,63,tumbler,#f4f2ec,18.35,-77.65,File:Wray & Nephew White Overproof Rum (cropped).jpg
+barbados-rum,Barbados Aged Rum,spirits,Rum,40,snifter,#b8691e,13.10,-59.61,File:Mount Gay Eclipse Cocktails.JPG
 kentucky-rye-whiskey,Straight Rye Whiskey,spirits,Rye whiskey,45,tumbler,#b5611a,38.20,-84.87,
 napa-cabernet,Napa Valley Cabernet Sauvignon,wine,Cabernet Sauvignon,14.5,redwine,#591426,38.50,-122.27,
 niagara-icewine,Niagara Vidal Icewine,wine,Ice wine,10.5,whitewine,#e3b53c,43.25,-79.07,
@@ -77,10 +77,10 @@ bissap-hibiscus,Bissap (Hibiscus Drink),lowno,Hibiscus tea,0,highball,#7a1224,14
 lebanese-arak,Lebanese Arak,spirits,Arak (drink),53,highball,#f4f6f7,33.85,35.90,
 turkish-raki,Turkish Rakı,spirits,Rakı,45,highball,#f4f6f7,40.98,27.51,
 armenian-brandy,Armenian Brandy,spirits,Armenian brandy,40,snifter,#a65619,40.18,44.51,
-persian-doogh,Persian Doogh,lowno,Doogh,0,highball,#f2f2ec,35.69,51.39,
-kinmen-kaoliang,Kinmen Kaoliang Liquor,spirits,Kaoliang wine,58,cup,#f0f2f2,24.44,118.38,
-bia-hoi,Bia Hơi,beer,Bia hơi,3.5,tumbler,#e8b938,21.03,105.85,
-ruou-can,Rượu Cần,traditional,Rượu cần,12,jar,#d9a84e,12.67,108.04,
+persian-doogh,Persian Doogh,lowno,Doogh,0,highball,#f2f2ec,35.69,51.39,File:Dough (ayran ) dei Qashqai in Iran.jpg
+kinmen-kaoliang,Kinmen Kaoliang Liquor,spirits,Kaoliang wine,58,cup,#f0f2f2,24.44,118.38,File:2012-06-05 Liquor products by the Kinmen Distillery.jpg
+bia-hoi,Bia Hơi,beer,Bia hơi,3.5,tumbler,#e8b938,21.03,105.85,File:Bia Hoi (fresh beer) in Hanoi (1345342880).jpg
+ruou-can,Rượu Cần,traditional,Rượu cần,12,jar,#d9a84e,12.67,108.04,File:Ruou can jars in E De long house.png
 balinese-brem,Balinese Brem,traditional,Brem,5,cup,#e8c670,-8.51,115.26,
 sarawak-tuak,Sarawak Tuak,traditional,Tuak,10,cup,#ebe3c7,1.55,110.36,
 marlborough-sauvignon-blanc,Marlborough Sauvignon Blanc,wine,Sauvignon blanc,13,whitewine,#eef2b8,-41.51,173.96,
@@ -89,18 +89,18 @@ bundaberg-rum,Bundaberg Rum,spirits,Bundaberg Rum,37,tumbler,#b8661d,-24.86,152.
 fijian-kava,Fijian Kava (Yaqona),lowno,Kava,0,bowl,#9e8c6c,-18.14,178.44,
 norwegian-aquavit,Norwegian Aquavit (Linie),spirits,Akvavit,41.5,cordial,#e3b954,63.43,10.39,
 swedish-punsch,Swedish Punsch,liqueurs,Punsch,26,cordial,#e6c85c,59.33,18.07,
-finnish-lonkero,Finnish Lonkero (Long Drink),rtd,Long drink,5.5,can,#dce4e8,60.17,24.94,
+finnish-lonkero,Finnish Lonkero (Long Drink),rtd,Long drink,5.5,can,#dce4e8,60.17,24.94,"File:The Finnish Long Drink captured in Montauk, NY.jpg"
 bulgarian-rakia,Bulgarian Rakia,spirits,Rakia,42,cordial,#e8c668,42.88,24.71,
 greek-ouzo,Greek Ouzo,spirits,Ouzo,40,highball,#f4f6f7,38.98,26.37,
-greek-retsina,Greek Retsina,wine,Retsina,11.5,whitewine,#e8d974,37.98,23.73,
+greek-retsina,Greek Retsina,wine,Retsina,11.5,whitewine,#e8d974,37.98,23.73,File:Retsina wine bottle.jpg
 barolo,Barolo,wine,Barolo,14,redwine,#8c2424,44.61,7.94,
 prosecco-valdobbiadene,Valdobbiadene Prosecco Superiore,wine,Prosecco,11.5,flute,#f0ebb8,45.90,12.00,
-bordeaux-left-bank,Left Bank Bordeaux (Pauillac),wine,Bordeaux wine,13.5,redwine,#5e1324,45.20,-0.75,
-calvados,Calvados Pays d'Auge,spirits,Calvados,40,snifter,#b8691e,49.15,0.12,
+bordeaux-left-bank,Left Bank Bordeaux (Pauillac),wine,Bordeaux wine,13.5,redwine,#5e1324,45.20,-0.75,File:HK Central 荷李活道 32 Hollywood Road 些利街 Shelley Street 建業榮基中心 Kinwick Centre shop M&S Food Marks and Spencer store bottled wines August 2020 SS2 37.jpg
+calvados,Calvados Pays d'Auge,spirits,Calvados,40,snifter,#b8691e,49.15,0.12,File:Bottle of Boulard calvados.jpg
 pastis,Marseille Pastis,liqueurs,Pastis,45,highball,#e3c449,43.30,5.37,
 campbeltown-single-malt,Campbeltown Single Malt Scotch,spirits,Campbeltown single malts,46,glencairn,#c98c2e,55.43,-5.61,
 basque-txakoli,Basque Txakoli,wine,Txakoli,11,whitewine,#eef2c4,43.30,-2.20,
-london-porter,English Porter,beer,Porter (beer),5.2,pint,#24120c,51.51,-0.13,
+london-porter,English Porter,beer,Porter (beer),5.2,pint,#24120c,51.51,-0.13,File:Red Brick porter (6175146624).jpg
 japanese-rice-lager,Japanese Rice Lager (Sapporo-style),beer,Sapporo Breweries,4.9,pint,#e8c85a,43.06,141.35,
 taiwan-beer,Taiwan Beer,beer,Taiwan Beer,4.5,tumbler,#d99a2b,25.03,121.57,
 singha-beer,Singha Beer,beer,Singha,5,tumbler,#e3b93c,13.99,100.54,

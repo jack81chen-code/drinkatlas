@@ -493,7 +493,15 @@
       "precision": "area"
     },
     "story": "Tej is the traditional honey wine of Ethiopia and is served at celebrations. Gesho leaves and sticks are added to balance sweetness with a gentle bitterness.",
-    "image": null
+    "image": "/drinks/ethiopian-tej.webp",
+    "imageCredit": {
+      "author": "cotterillmike",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Tej_(Ethiopian_honey_wine)_(27241999346).jpg",
+      "file": "File:Tej (Ethiopian honey wine) (27241999346).jpg",
+      "attribution": "\"Tej (Ethiopian honey wine) (27241999346)\", by cotterillmike, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en), via Wikimedia Commons"
+    }
   },
   {
     "id": "polish-poltorak",
@@ -529,7 +537,15 @@
       "title": "Półtorak",
       "url": "https://en.wikipedia.org/wiki/P%C3%B3%C5%82torak"
     },
-    "image": null
+    "image": "/drinks/polish-poltorak.webp",
+    "imageCredit": {
+      "author": "Kpalion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lubelski_P%C3%B3%C5%82torak.jpg",
+      "file": "File:Lubelski Półtorak.jpg",
+      "attribution": "\"Lubelski Półtorak\", by Kpalion, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
   },
   {
     "id": "junmai-ginjo-sake",
@@ -693,7 +709,15 @@
       "precision": "area"
     },
     "story": "Islay whiskies are famous for peat smoke and maritime character. Distilleries line the island's south coast, and the island is only about 25 miles long.",
-    "image": null
+    "image": "/drinks/islay-single-malt.webp",
+    "imageCredit": {
+      "author": "Look Sharp!",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lagavulin_Islay_Single_Malt_Scotch_Whisky_The_Distillers_edition.jpg",
+      "file": "File:Lagavulin Islay Single Malt Scotch Whisky The Distillers edition.jpg",
+      "attribution": "\"Lagavulin Islay Single Malt Scotch Whisky The Distillers edition\", by Look Sharp!, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
   },
   {
     "id": "tequila-blanco",
@@ -969,7 +993,19 @@
       "precision": "disputed"
     },
     "story": "Kombucha's early history is murky, with stories pointing to Manchuria and spread through Russia and Europe in the 20th century. Treat the pin as a best-supported traditional origin, not a certainty.",
-    "image": null
+    "image": "/drinks/kombucha.webp",
+    "wikipedia": {
+      "title": "Kombucha",
+      "url": "https://en.wikipedia.org/wiki/Kombucha"
+    },
+    "imageCredit": {
+      "author": "KVDP (talk)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Kombucha_rosehip.jpg",
+      "file": "File:Kombucha rosehip.jpg",
+      "attribution": "\"Kombucha rosehip\", by KVDP (talk), Public domain, via Wikimedia Commons"
+    }
   },
   {
     "id": "alkoholfrei-weissbier",
@@ -1081,7 +1117,15 @@
       "lng": 3.95,
       "precision": "area"
     },
-    "image": null
+    "image": "/drinks/saison-dupont.webp",
+    "imageCredit": {
+      "author": "Dirk Van Esbroeck",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Saisonduponttweebio.jpg",
+      "file": "File:Saisonduponttweebio.jpg",
+      "attribution": "\"Saisonduponttweebio\", by Dirk Van Esbroeck, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons"
+    }
   },
   {
     "id": "chianti-classico",
@@ -1113,7 +1157,19 @@
       "lng": 11.37,
       "precision": "area"
     },
-    "image": null
+    "image": "/drinks/chianti-classico.webp",
+    "wikipedia": {
+      "title": "Chianti",
+      "url": "https://en.wikipedia.org/wiki/Chianti"
+    },
+    "imageCredit": {
+      "author": "FranzKafka2000",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chianti_Classico_example_bottle_-_Annata_type.jpg",
+      "file": "File:Chianti Classico example bottle - Annata type.jpg",
+      "attribution": "\"Chianti Classico example bottle - Annata type\", by FranzKafka2000, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
+    }
   },
   {
     "id": "tokaji-aszu",
@@ -1853,10 +1909,18 @@
       "precision": "area"
     },
     "story": "Tsingtao is an older spelling of Qingdao, a coastal city that was a German leased territory in the early 1900s. The brewery opened in 1903 and the lager became one of the best known Chinese beers, and the city now hosts a large summer beer festival.",
-    "image": null,
+    "image": "/drinks/tsingtao-lager.webp",
     "wikipedia": {
       "title": "Tsingtao Brewery",
       "url": "https://en.wikipedia.org/wiki/Tsingtao_Brewery"
+    },
+    "imageCredit": {
+      "author": "EAKI78",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bottle_of_Tsingtao_beer.jpg",
+      "file": "File:Bottle of Tsingtao beer.jpg",
+      "attribution": "\"Bottle of Tsingtao beer\", by EAKI78, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
     }
   },
   {
@@ -1889,7 +1953,15 @@
       "precision": "area"
     },
     "story": "Yamanashi is Japan's main wine region, in the Kofu Basin near Mount Fuji. Koshu vines are often trained on overhead trellises to keep the grapes airy in the humid summers, producing light, dry white wines.",
-    "image": null
+    "image": "/drinks/koshu-wine.webp",
+    "imageCredit": {
+      "author": "genta_hgr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Katsunuma_vineyard_02.jpg",
+      "file": "File:Katsunuma vineyard 02.jpg",
+      "attribution": "\"Katsunuma vineyard 02\", by genta_hgr, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons"
+    }
   },
   {
     "id": "shaoxing-huangjiu",
@@ -2089,7 +2161,15 @@
       "precision": "area"
     },
     "story": "Shinjiro Torii built the Yamazaki distillery in 1923 in a misty valley where rivers meet, near Kyoto. Japanese whisky follows the Scottish method but has developed its own style, including ageing in native mizunara oak.",
-    "image": null
+    "image": "/drinks/japanese-whisky-yamazaki.webp",
+    "imageCredit": {
+      "author": "Look Sharp!",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Yamazaki_Single_Malt_Whisky_Aged_12_years.JPG",
+      "file": "File:The Yamazaki Single Malt Whisky Aged 12 years.JPG",
+      "attribution": "\"The Yamazaki Single Malt Whisky Aged 12 years\", by Look Sharp!, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons"
+    }
   },
   {
     "id": "goan-feni",
@@ -2529,10 +2609,18 @@
       "precision": "area"
     },
     "story": "Jamaican pot-still rum is famous for its high-ester, funky character, built by long fermentation. White overproof versions are bottled at very high strength, and are used both for sipping and for mixing.",
-    "image": null,
+    "image": "/drinks/jamaican-overproof-rum.webp",
     "wikipedia": {
       "title": "Rum",
       "url": "https://en.wikipedia.org/wiki/Rum"
+    },
+    "imageCredit": {
+      "author": "ZeugeDerNacht.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wray_%26_Nephew_White_Overproof_Rum_(cropped).jpg",
+      "file": "File:Wray & Nephew White Overproof Rum (cropped).jpg",
+      "attribution": "\"Wray & Nephew White Overproof Rum (cropped)\", by ZeugeDerNacht., CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
     }
   },
   {
@@ -2565,10 +2653,18 @@
       "precision": "area"
     },
     "story": "Barbados is one of several Caribbean islands claiming a long rum heritage. Its aged rums typically blend pot-still and column-still spirit and mature in used bourbon casks, giving a smooth, toffee-like style.",
-    "image": null,
+    "image": "/drinks/barbados-rum.webp",
     "wikipedia": {
       "title": "Rum",
       "url": "https://en.wikipedia.org/wiki/Rum"
+    },
+    "imageCredit": {
+      "author": "Aneil Lutchman",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Gay_Eclipse_Cocktails.JPG",
+      "file": "File:Mount Gay Eclipse Cocktails.JPG",
+      "attribution": "\"Mount Gay Eclipse Cocktails\", by Aneil Lutchman, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0), via Wikimedia Commons"
     }
   },
   {
@@ -3081,10 +3177,18 @@
       "precision": "disputed"
     },
     "story": "Doogh is a salted yoghurt drink associated with Iran, with similar drinks across West and Central Asia. Tehran is used as a pin, but no single origin is agreed.",
-    "image": null,
+    "image": "/drinks/persian-doogh.webp",
     "wikipedia": {
       "title": "Doogh",
       "url": "https://en.wikipedia.org/wiki/Doogh"
+    },
+    "imageCredit": {
+      "author": "Marcuscalabresus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dough_(ayran_)_dei_Qashqai_in_Iran.jpg",
+      "file": "File:Dough (ayran ) dei Qashqai in Iran.jpg",
+      "attribution": "\"Dough (ayran ) dei Qashqai in Iran\", by Marcuscalabresus, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
     }
   },
   {
@@ -3117,10 +3221,18 @@
       "precision": "area"
     },
     "story": "Kaoliang is a sorghum liquor. Kinmen, an island group just off the coast of Fujian, is administered by Taiwan, and it is one of the best-known sources of this spirit.",
-    "image": null,
+    "image": "/drinks/kinmen-kaoliang.webp",
     "wikipedia": {
       "title": "Kaoliang liquor",
       "url": "https://en.wikipedia.org/wiki/Kaoliang_liquor"
+    },
+    "imageCredit": {
+      "author": "tomscoffin",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2012-06-05_Liquor_products_by_the_Kinmen_Distillery.jpg",
+      "file": "File:2012-06-05 Liquor products by the Kinmen Distillery.jpg",
+      "attribution": "\"2012-06-05 Liquor products by the Kinmen Distillery\", by tomscoffin, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons"
     }
   },
   {
@@ -3153,10 +3265,18 @@
       "precision": "area"
     },
     "story": "Bia hơi is fresh draught beer brewed locally and sold within days. It is cheap and low in alcohol, and is especially associated with the street corners of Hanoi.",
-    "image": null,
+    "image": "/drinks/bia-hoi.webp",
     "wikipedia": {
       "title": "Bia hơi",
       "url": "https://en.wikipedia.org/wiki/Bia_h%C6%A1i"
+    },
+    "imageCredit": {
+      "author": "thalling55",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bia_Hoi_(fresh_beer)_in_Hanoi_(1345342880).jpg",
+      "file": "File:Bia Hoi (fresh beer) in Hanoi (1345342880).jpg",
+      "attribution": "\"Bia Hoi (fresh beer) in Hanoi (1345342880)\", by thalling55, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons"
     }
   },
   {
@@ -3189,10 +3309,18 @@
       "precision": "area"
     },
     "story": "Rượu cần is a fermented drink shared from a jar through bamboo or cane straws, by ethnic minority communities in Vietnam's Central Highlands. It is a major part of festivals and community events.",
-    "image": null,
+    "image": "/drinks/ruou-can.webp",
     "wikipedia": {
       "title": "Rượu cần",
       "url": "https://en.wikipedia.org/wiki/R%C6%B0%E1%BB%A3u_c%E1%BA%A7n"
+    },
+    "imageCredit": {
+      "author": "Binh Giang",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Ruou_can_jars_in_E_De_long_house.png",
+      "file": "File:Ruou can jars in E De long house.png",
+      "attribution": "\"Ruou can jars in E De long house\", by Binh Giang, Public domain, via Wikimedia Commons"
     }
   },
   {
@@ -3537,10 +3665,18 @@
       "precision": "area"
     },
     "story": "Lonkero, or the long drink, is a gin and grapefruit mix created in Finland for the 1952 Summer Olympics in Helsinki. It is now sold in cans and is widely drunk in Finland.",
-    "image": null,
+    "image": "/drinks/finnish-lonkero.webp",
     "wikipedia": {
       "title": "Long drink",
       "url": "https://en.wikipedia.org/wiki/Long_drink"
+    },
+    "imageCredit": {
+      "author": "Makizz11",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Finnish_Long_Drink_captured_in_Montauk,_NY.jpg",
+      "file": "File:The Finnish Long Drink captured in Montauk, NY.jpg",
+      "attribution": "\"The Finnish Long Drink captured in Montauk, NY\", by Makizz11, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
     }
   },
   {
@@ -3645,10 +3781,18 @@
       "precision": "area"
     },
     "story": "Retsina is a Greek white wine flavoured with pine resin, a practice linked to ancient methods of sealing wine containers. Attica, around Athens, is closely associated with it.",
-    "image": null,
+    "image": "/drinks/greek-retsina.webp",
     "wikipedia": {
       "title": "Retsina",
       "url": "https://en.wikipedia.org/wiki/Retsina"
+    },
+    "imageCredit": {
+      "author": "Eduardo",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Retsina_wine_bottle.jpg",
+      "file": "File:Retsina wine bottle.jpg",
+      "attribution": "\"Retsina wine bottle\", by Eduardo, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0), via Wikimedia Commons"
     }
   },
   {
@@ -3769,10 +3913,18 @@
       "precision": "area"
     },
     "story": "The Left Bank of Bordeaux, including Pauillac in the Médoc, produces wines based on Cabernet Sauvignon grown on gravel soils. The 1855 classification ranked its leading estates.",
-    "image": null,
+    "image": "/drinks/bordeaux-left-bank.webp",
     "wikipedia": {
       "title": "Bordeaux wine",
       "url": "https://en.wikipedia.org/wiki/Bordeaux_wine"
+    },
+    "imageCredit": {
+      "author": "Kam LAOU 312 332",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:HK_Central_%E8%8D%B7%E6%9D%8E%E6%B4%BB%E9%81%93_32_Hollywood_Road_%E4%BA%9B%E5%88%A9%E8%A1%97_Shelley_Street_%E5%BB%BA%E6%A5%AD%E6%A6%AE%E5%9F%BA%E4%B8%AD%E5%BF%83_Kinwick_Centre_shop_M%26S_Food_Marks_and_Spencer_store_bottled_wines_August_2020_SS2_37.jpg",
+      "file": "File:HK Central 荷李活道 32 Hollywood Road 些利街 Shelley Street 建業榮基中心 Kinwick Centre shop M&S Food Marks and Spencer store bottled wines August 2020 SS2 37.jpg",
+      "attribution": "\"HK Central 荷李活道 32 Hollywood Road 些利街 Shelley Street 建業榮基中心 Kinwick Centre shop M&S Food Marks and Spencer store bottled wines August 2020 SS2 37\", by Kam LAOU 312 332, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
     }
   },
   {
@@ -3805,10 +3957,18 @@
       "precision": "area"
     },
     "story": "Calvados is an apple brandy from Normandy, France. The Pays d'Auge appellation requires double distillation in pot stills, and the spirit is aged in oak.",
-    "image": null,
+    "image": "/drinks/calvados.webp",
     "wikipedia": {
       "title": "Calvados",
       "url": "https://en.wikipedia.org/wiki/Calvados"
+    },
+    "imageCredit": {
+      "author": "Miika Silfverberg from Vantaa, Finland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bottle_of_Boulard_calvados.jpg",
+      "file": "File:Bottle of Boulard calvados.jpg",
+      "attribution": "\"Bottle of Boulard calvados\", by Miika Silfverberg from Vantaa, Finland, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0), via Wikimedia Commons"
     }
   },
   {
@@ -3957,10 +4117,18 @@
       "precision": "area"
     },
     "story": "Porter is a dark beer style that became popular in 18th century London. It is a forerunner of stout.",
-    "image": null,
+    "image": "/drinks/london-porter.webp",
     "wikipedia": {
       "title": "Porter (beer)",
       "url": "https://en.wikipedia.org/wiki/Porter_(beer)"
+    },
+    "imageCredit": {
+      "author": "Erik Cleves Kristensen",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Brick_porter_(6175146624).jpg",
+      "file": "File:Red Brick porter (6175146624).jpg",
+      "attribution": "\"Red Brick porter (6175146624)\", by Erik Cleves Kristensen, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons"
     }
   },
   {
