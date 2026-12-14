@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { FAMILIES, FAMILY_BY_ID } from '../data/families.js'
 import { DRINK_BY_ID } from '../lib/flight.js'
 import { formatKm } from '../lib/geo.js'
+import { MIN_PLAYERS_FOR_PERCENTILE } from '../lib/track.js'
 import { APP_NAME } from '../config.js'
 import Disclaimer from './Disclaimer.jsx'
 import { buildShareText, closenessSquare, copyText, shareScore } from '../lib/share.js'
@@ -46,9 +47,17 @@ export default function Results({ session, palate, onPractice, onHome, onStats, 
           <div className="text-sm text-slate-400">out of 5,000</div>
           {session.mode === 'daily' && todayCount != null && (
             <div className="mt-1 text-xs text-slate-400" data-testid="todays-explorers">
-              Today's explorers: {todayCount.toLocaleString('en-US')}
+              Today's explorers: {todayCount.todayCompletions.toLocaleString('en-US')}
             </div>
           )}
+          {session.mode === 'daily' &&
+            todayCount != null &&
+            todayCount.percentile != null &&
+            todayCount.modeCompletions >= MIN_PLAYERS_FOR_PERCENTILE && (
+              <div className="mt-1 text-sm font-semibold text-amber-200" data-testid="percentile">
+                You beat {todayCount.percentile}% of today's {session.difficulty === 'casual' ? 'Casual' : 'Explorer'} players
+              </div>
+            )}
           <div className="mt-2 inline-block rounded-full bg-slate-800 px-3 py-1 text-sm font-semibold text-slate-200">
             {rankFor(total, flightDifficulty(session.guesses))}
           </div>

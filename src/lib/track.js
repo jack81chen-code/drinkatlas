@@ -1,6 +1,8 @@
 // Anonymous play counting. Sends a random per-device ID plus the flight date to /api/track (a Cloudflare Pages Function).
 // Never blocks the game: every failure (offline, local dev with no function, blocked by an ad blocker) is ignored.
 const ID_KEY = 'da_player_id'
+// Keep in step with MIN_PLAYERS_FOR_PERCENTILE in functions/api/track.js (a test checks both).
+export const MIN_PLAYERS_FOR_PERCENTILE = 10
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
 
 function makeId() {
@@ -26,8 +28,11 @@ export function getPlayerId() {
   }
 }
 
-/** Fire and forget. Resolves to the day's completion count, or null when it is not available. */
-export async function track(event, { date, score } = {}) {
+/**
+ * Fire and forget. Resolves to { todayCompletions, percentile, modeCompletions } or null when it is not available.
+ * `percentile` is null until the player's mode has MIN_PLAYERS_FOR_PERCENTILE completions that day.
+ */
+export async function track(event, { date, score, difficulty } = {}) {
   try {
     const playerId = getPlayerId()
     if (!playerId) return null
@@ -36,13 +41,17 @@ export async function track(event, { date, score } = {}) {
     const res = await fetch('/api/track', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ event, playerId, date, ...(event === 'daily_complete' ? { mode: 'daily', score } : {}) }),
+      body: JSON.stringify({ event, playerId, date, ...(event === 'daily_complete' ? { mode: 'daily', score, difficulty } : {}) }),
       signal: ctl.signal,
       keepalive: true,
     }).finally(() => clearTimeout(timer))
     if (!res.ok || !(res.headers.get('content-type') || '').includes('json')) return null
-    const n = (await res.json()).todayCompletions
-    return Number.isInteger(n) && n >= 0 ? n : null
+    const j = await res.json()
+    const n = j.todayCompletions
+    if (!Number.isInteger(n) || n < 0) return null
+    const pct = Number.isInteger(j.percentile) && j.percentile >= 0 && j.percentile <= 100 ? j.percentile : null
+    const m = Number.isInteger(j.modeCompletions) && j.modeCompletions >= 0 ? j.modeCompletions : 0
+    return { todayCompletions: n, percentile: pct, modeCompletions: m }
   } catch {
     return null
   }

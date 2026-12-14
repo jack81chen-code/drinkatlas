@@ -91,3 +91,10 @@ The default map is the bundled Natural Earth country outlines (public domain, no
 ## Testing aid: reset today's Daily
 
 Open the site with `?debug` in the address (for example `https://drinkatlas.pages.dev/?debug`). When today's Daily has been started or finished, the main page then shows "Reset today's Daily (testing)", which deletes today's saved flight after a confirmation so it can be played again, in either mode. Stats, streak and the explorers count are not changed or counted twice (both already count a player once per day). The button does not appear without `?debug`.
+
+## Percentile line
+
+- `daily_complete` now also sends `difficulty` (`casual` or `explorer`). The function keeps a score histogram per date and mode in `STATS_KV` (`h:<date>:<mode>:<bucket>`, 250-point buckets 0 to 20, bucket 20 is a perfect 5,000) and a per-mode completion counter, all expiring after 90 days.
+- The reply is `{ todayCompletions, percentile, modeCompletions, difficulty }`. `percentile` is the share of the other players in the same mode that the player beat (lower buckets count as beaten, the same bucket as half beaten) and is `null` until the mode has 10 completions that date.
+- The Results card always shows "Today's explorers: N", and adds "You beat X% of today's Explorer (or Casual) players" once the mode has at least 10 completions. A player is ranked with the first score and mode they sent, so a replay or `?debug` reset cannot change it. Players counted before this feature, and old pages that send no `difficulty`, are not in the histograms.
+- The numbers are approximate (KV has no atomic increment) and the scores come from the player's own device, so anyone can fake one. Do not use the percentile for prizes.

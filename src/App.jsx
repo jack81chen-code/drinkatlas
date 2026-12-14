@@ -54,7 +54,7 @@ export default function App() {
   const [stats, setStats] = useState(loadStats)
   const [showStats, setShowStats] = useState(false)
   const [, setResetTick] = useState(0)
-  const [todayCount, setTodayCount] = useState(null) // finished players for this Daily, from /api/track; null = not available
+  const [todayCount, setTodayCount] = useState(null) // { todayCompletions, percentile, modeCompletions } from /api/track; null = not available
   // 'casual' (pick 1 of 4 pins, continent hint) is the default on first visit; 'explorer' is free-tap with no hint.
   const [difficulty, setDifficultyState] = useState(() => (load(KEYS.difficulty) === 'explorer' ? 'explorer' : 'casual'))
   function setDifficulty(d) {
@@ -74,15 +74,16 @@ export default function App() {
   // so repeating the call only fetches the current number.
   const finishedDaily = session?.finished && session.mode === 'daily'
   const dailyDate = session?.date
+  const dailyMode = session?.difficulty
   const dailyTotal = finishedDaily ? session.guesses.reduce((s, g) => s + g.pts, 0) : 0
   useEffect(() => {
     if (!finishedDaily) return
     let live = true
-    track('daily_complete', { date: dailyDate, score: dailyTotal }).then((n) => live && setTodayCount(n))
+    track('daily_complete', { date: dailyDate, score: dailyTotal, difficulty: dailyMode }).then((n) => live && setTodayCount(n))
     return () => {
       live = false
     }
-  }, [finishedDaily, dailyDate, dailyTotal])
+  }, [finishedDaily, dailyDate, dailyTotal, dailyMode])
 
   function confirmAge() {
     save(KEYS.age, true)
