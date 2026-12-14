@@ -54,7 +54,7 @@ export default function App() {
   const [stats, setStats] = useState(loadStats)
   const [showStats, setShowStats] = useState(false)
   const [, setResetTick] = useState(0)
-  const [todayCount, setTodayCount] = useState(null) // { todayCompletions, percentile, modeCompletions } from /api/track; null = not available
+  const [todayCount, setTodayCount] = useState(null) // { todayCompletions, todayStarts, percentile, modeCompletions } from /api/track; null = not available
   // 'casual' (pick 1 of 4 pins, continent hint) is the default on first visit; 'explorer' is free-tap with no hint.
   const [difficulty, setDifficultyState] = useState(() => (load(KEYS.difficulty) === 'explorer' ? 'explorer' : 'casual'))
   function setDifficulty(d) {

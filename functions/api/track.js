@@ -3,8 +3,9 @@
 //
 // Body: { event: 'game_start' | 'daily_complete', playerId: <uuid>, date: 'YYYY-MM-DD',
 //         mode?: 'daily', score?: 0..5000, difficulty?: 'casual' | 'explorer' }
-// Reply: { todayCompletions, percentile, modeCompletions, difficulty }
+// Reply: { todayCompletions, todayStarts, percentile, modeCompletions, difficulty }
 //   todayCompletions  all completions counted for that flight date
+//   todayStarts       all players who started (opened) that flight date
 //   modeCompletions   completions in the player's own mode (casual or explorer) with a score histogram
 //   percentile        0..100, the share of the OTHER players in that mode this player beat; null until modeCompletions >= 10
 //
@@ -122,7 +123,7 @@ export async function handleTrack(request, env, now = Date.now()) {
       }
     }
   }
-  const out = { todayCompletions: await readCount(kv, completionsKey), percentile: null, modeCompletions: 0, difficulty: mode }
+  const out = { todayCompletions: await readCount(kv, completionsKey), todayStarts: await readCount(kv, `c:${date}:starts`), percentile: null, modeCompletions: 0, difficulty: mode }
   if (event === 'daily_complete' && mode) {
     out.modeCompletions = await readCount(kv, `c:${date}:${mode}:completions`)
     if (out.modeCompletions >= MIN_PLAYERS_FOR_PERCENTILE) {

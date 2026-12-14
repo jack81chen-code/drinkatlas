@@ -27,6 +27,7 @@ test('track: counts each player once per event and date, and returns todayComple
   await post(env, { event: 'game_start', playerId: ID2, date: '2026-03-02' })
   await post(env, { event: 'game_start', playerId: ID2, date: '2026-03-02' })
   assert.equal(env.STATS_KV.m.get('c:2026-03-02:starts'), '2')
+  assert.equal((await (await post(env, done(ID1))).json()).todayStarts, 2, 'reply includes starts alongside completions')
   assert.equal(env.STATS_KV.m.get('c:2026-03-02:score'), '4000', 'only the first score of each player is added')
 })
 

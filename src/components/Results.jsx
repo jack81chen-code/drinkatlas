@@ -47,7 +47,7 @@ export default function Results({ session, palate, onPractice, onHome, onStats, 
           <div className="text-sm text-slate-400">out of 5,000</div>
           {session.mode === 'daily' && todayCount != null && (
             <div className="mt-1 text-xs text-slate-400" data-testid="todays-explorers">
-              Today's explorers: {todayCount.todayCompletions.toLocaleString('en-US')}
+              Today's explorers: {todayCount.todayCompletions.toLocaleString('en-US')} finished{todayCount.todayStarts != null ? ` · ${todayCount.todayStarts.toLocaleString('en-US')} started` : ''}
             </div>
           )}
           {session.mode === 'daily' &&

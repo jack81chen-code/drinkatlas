@@ -29,7 +29,7 @@ export function getPlayerId() {
 }
 
 /**
- * Fire and forget. Resolves to { todayCompletions, percentile, modeCompletions } or null when it is not available.
+ * Fire and forget. Resolves to { todayCompletions, todayStarts, percentile, modeCompletions } or null when it is not available.
  * `percentile` is null until the player's mode has MIN_PLAYERS_FOR_PERCENTILE completions that day.
  */
 export async function track(event, { date, score, difficulty } = {}) {
@@ -51,7 +51,8 @@ export async function track(event, { date, score, difficulty } = {}) {
     if (!Number.isInteger(n) || n < 0) return null
     const pct = Number.isInteger(j.percentile) && j.percentile >= 0 && j.percentile <= 100 ? j.percentile : null
     const m = Number.isInteger(j.modeCompletions) && j.modeCompletions >= 0 ? j.modeCompletions : 0
-    return { todayCompletions: n, percentile: pct, modeCompletions: m }
+    const st = Number.isInteger(j.todayStarts) && j.todayStarts >= 0 ? j.todayStarts : null
+    return { todayCompletions: n, todayStarts: st, percentile: pct, modeCompletions: m }
   } catch {
     return null
   }
