@@ -16,6 +16,7 @@ const BY_COUNTRY = {
   Barbados: 'North America', 'France (Martinique)': 'North America',
   Tunisia: 'Africa', Tanzania: 'Africa', Senegal: 'Africa', Iran: 'Asia', Lebanon: 'Asia', Malaysia: 'Asia',
   Bulgaria: 'Europe', Fiji: 'Oceania',
+  Wales: 'Europe', Cyprus: 'Asia', Mongolia: 'Asia', 'Sri Lanka': 'Asia', Nepal: 'Asia', Ghana: 'Africa', Croatia: 'Europe',
   Argentina: 'South America', Peru: 'South America', Chile: 'South America', Brazil: 'South America',
   Colombia: 'South America', Uruguay: 'South America', Bolivia: 'South America',
   Australia: 'Oceania', 'New Zealand': 'Oceania',
