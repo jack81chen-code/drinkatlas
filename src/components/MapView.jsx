@@ -188,7 +188,7 @@ export default function MapView({ canPlace, choices, pin, onPick, reveal }) {
   onPickRef.current = onPick
   revealedRef.current = !!reveal
   const choicesRef = useRef(null)
-  choicesRef.current = choices ?? null // Casual: country names are drawn while guessing so the 4 pins can be told apart
+  choicesRef.current = choices ?? null // country names are drawn while guessing too
   themeRef.current = theme
 
   // Create the map once.
@@ -268,10 +268,12 @@ export default function MapView({ canPlace, choices, pin, onPick, reveal }) {
     const draw = () => {
       raf = 0
       const casualPins = choicesRef.current
-      if (!revealedRef.current && !casualPins?.length) return layer.replaceChildren()
+      // Names are always drawn. While guessing, keep them clear of the answer pins (Casual) or of the placed guess pin (Explorer).
       const pins = revealedRef.current
         ? [guessMarker.current, truthMarker.current].filter(Boolean).map((m) => m.getLngLat())
-        : casualPins.map((c) => ({ lng: c.lng, lat: c.lat }))
+        : casualPins?.length
+          ? casualPins.map((c) => ({ lng: c.lng, lat: c.lat }))
+          : [guessMarker.current].filter(Boolean).map((m) => m.getLngLat())
       drawCountryNames(map, layer, themeRef.current, pins, !revealedRef.current)
     }
     drawNamesRef.current = () => {
@@ -287,7 +289,7 @@ export default function MapView({ canPlace, choices, pin, onPick, reveal }) {
       drawNamesRef.current = () => {}
     }
   }, [ready])
-  useEffect(() => drawNamesRef.current(), [reveal, theme, styleEpoch, choices])
+  useEffect(() => drawNamesRef.current(), [reveal, theme, styleEpoch, choices, pin])
 
   // Light / Dark toggle: swap the whole basemap style; the style.load handler restores overlay and label state.
   useEffect(() => {

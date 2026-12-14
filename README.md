@@ -101,4 +101,4 @@ Open the site with `?debug` in the address (for example `https://drinkatlas.page
 
 ## Country names on the map
 
-The bundled Natural Earth map draws country names as HTML labels (`drawCountryNames` in `src/components/MapView.jsx`). **Casual** shows them while guessing (so the 4 lettered pins can be told apart; a name that would sit under a pin is moved just above or below it) and on the reveal. **Explorer** shows no names while guessing, so it stays a pure geography test, and shows them on the reveal. Very small countries stay unlabelled when there is no room.
+The bundled Natural Earth map draws country names as HTML labels (`drawCountryNames` in `src/components/MapView.jsx`) in both modes, while guessing and on the reveal. While guessing, a name that would sit under a Casual answer pin or the Explorer guess pin is moved just above or below it. Very small countries stay unlabelled when there is no room.
