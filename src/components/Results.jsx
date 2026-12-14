@@ -116,6 +116,8 @@ export default function Results({ session, palate, onPractice, onHome, onStats, 
           </p>
         </section>
 
+        {/* Sharing is for the Daily only: everyone plays the same 5 drinks, so cards can be compared. Practice flights are random. */}
+        {session.mode === 'daily' && (
         <section aria-label="Share" className="space-y-2">
           <pre className="whitespace-pre-wrap rounded-xl bg-slate-900 p-3 text-xs leading-relaxed text-slate-300 ring-1 ring-slate-800">{text}</pre>
           <button
@@ -137,6 +139,7 @@ export default function Results({ session, palate, onPractice, onHome, onStats, 
           )}
           <p className="text-center text-[11px] text-slate-500">Works with WhatsApp, X and RedNote. No spoilers.</p>
         </section>
+        )}
 
         <div className="grid gap-2">
           <button onClick={onPractice} className="rounded-xl border border-slate-700 px-3 py-3 text-sm font-semibold text-slate-200 active:bg-slate-900" data-testid="practice-again">
