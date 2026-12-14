@@ -13,7 +13,7 @@ import {
   localDateStr,
 } from './lib/flight.js'
 import { casualScore, cluePenalty, haversineKm, scoreFromKm } from './lib/geo.js'
-import { KEYS, load, save } from './lib/storage.js'
+import { KEYS, load, remove, save } from './lib/storage.js'
 import { loadStats, recordFlight } from './lib/stats.js'
 import { track } from './lib/track.js'
 
@@ -53,6 +53,7 @@ export default function App() {
   const [palate, setPalate] = useState(() => load(KEYS.palate, {}))
   const [stats, setStats] = useState(loadStats)
   const [showStats, setShowStats] = useState(false)
+  const [, setResetTick] = useState(0)
   const [todayCount, setTodayCount] = useState(null) // finished players for this Daily, from /api/track; null = not available
   // 'casual' (pick 1 of 4 pins, continent hint) is the default on first visit; 'explorer' is free-tap with no hint.
   const [difficulty, setDifficultyState] = useState(() => (load(KEYS.difficulty) === 'explorer' ? 'explorer' : 'casual'))
@@ -130,6 +131,16 @@ export default function App() {
   function playDaily() {
     setSession(savedDaily() ?? newSession('daily', difficulty))
   }
+  // Testing aid, only offered on the main page when the address has ?debug. Removes today's saved Daily so it can be played again.
+  // Stats and the explorers count are not changed: both already count a player once per day.
+  const debug = typeof location !== 'undefined' && new URLSearchParams(location.search).has('debug')
+  function resetDaily() {
+    if (!window.confirm("Reset today's Daily? Your finished rounds for today will be deleted. Stats stay as they are.")) return
+    remove(KEYS.session)
+    setTodayCount(null)
+    setSession(null)
+    setResetTick((n) => n + 1) // re-read the saved Daily on the main page
+  }
   function playPractice(d = difficulty) {
     setSession(newSession('practice', d))
   }
@@ -153,6 +164,7 @@ export default function App() {
         onDifficulty={setDifficulty}
         daily={{ saved, dayNo: dayNumber(localDateStr()) }}
         onDaily={playDaily}
+        onResetDaily={debug && saved ? resetDaily : null}
         onPractice={() => playPractice()}
       />
       {statsModal}

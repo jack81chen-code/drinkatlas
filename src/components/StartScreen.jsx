@@ -21,7 +21,7 @@ const LABEL = { casual: 'Casual', explorer: 'Explorer' }
  * Main page. The difficulty chosen here is fixed for the whole flight: it cannot be changed during a game.
  * A Daily flight that is already started or finished today keeps the difficulty it was started with.
  */
-export default function StartScreen({ onStats, difficulty, onDifficulty, daily, onDaily, onPractice }) {
+export default function StartScreen({ onResetDaily, onStats, difficulty, onDifficulty, daily, onDaily, onPractice }) {
   const locked = !!daily.saved // today's Daily already exists: it keeps its mode, but the selector still sets Practice
   const shown = difficulty
   const played = daily.saved?.guesses.length ?? 0
@@ -98,6 +98,11 @@ export default function StartScreen({ onStats, difficulty, onDifficulty, daily, 
           </button>
         </div>
 
+        {onResetDaily && (
+          <button onClick={onResetDaily} data-testid="reset-daily" className="rounded-xl border border-rose-500/50 px-4 py-2.5 text-xs font-semibold text-rose-300 active:bg-slate-900">
+            ♻️ Reset today's Daily (testing)
+          </button>
+        )}
         <Disclaimer className="border-t border-slate-800 pt-3 text-center" />
       </div>
     </div>

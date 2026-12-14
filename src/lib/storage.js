@@ -25,3 +25,11 @@ export function save(key, value) {
     /* storage may be unavailable (private mode); the game still works */
   }
 }
+
+export function remove(key) {
+  try {
+    localStorage.removeItem(PREFIX + key)
+  } catch {
+    /* ignore */
+  }
+}
