@@ -98,3 +98,7 @@ Open the site with `?debug` in the address (for example `https://drinkatlas.page
 - The reply is `{ todayCompletions, percentile, modeCompletions, difficulty }`. `percentile` is the share of the other players in the same mode that the player beat (lower buckets count as beaten, the same bucket as half beaten) and is `null` until the mode has 10 completions that date.
 - The Results card always shows "Today's explorers: N", and adds "You beat X% of today's Explorer (or Casual) players" once the mode has at least 10 completions. A player is ranked with the first score and mode they sent, so a replay or `?debug` reset cannot change it. Players counted before this feature, and old pages that send no `difficulty`, are not in the histograms.
 - The numbers are approximate (KV has no atomic increment) and the scores come from the player's own device, so anyone can fake one. Do not use the percentile for prizes.
+
+## Country names on the map
+
+The bundled Natural Earth map draws country names as HTML labels (`drawCountryNames` in `src/components/MapView.jsx`). **Casual** shows them while guessing (so the 4 lettered pins can be told apart; a name that would sit under a pin is moved just above or below it) and on the reveal. **Explorer** shows no names while guessing, so it stays a pure geography test, and shows them on the reveal. Very small countries stay unlabelled when there is no room.

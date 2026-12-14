@@ -101,28 +101,39 @@ const LABEL_COLORS = {
  * largest first, each only if its name fits inside it at the current zoom and clears labels already placed
  * and the two pins' callouts.
  */
-function drawCountryNames(map, layer, theme, pins) {
+function drawCountryNames(map, layer, theme, pins, loose = false) {
   layer.replaceChildren()
   const { clientWidth: w, clientHeight: h } = map.getContainer()
   const pxPerDeg = (512 * 2 ** map.getZoom()) / 360
   const { color, halo } = LABEL_COLORS[theme]
   const taken = pins.flatMap((ll) => {
     const p = map.project(ll)
-    return [{ x1: p.x - 80, x2: p.x + 80, y1: p.y - 34, y2: p.y + 34 }]
+    // Reveal pins carry callout labels, so they keep a wide clear zone. Casual answer pins are small circles.
+    return [loose ? { x1: p.x - 24, x2: p.x + 24, y1: p.y - 24, y2: p.y + 24 } : { x1: p.x - 80, x2: p.x + 80, y1: p.y - 34, y2: p.y + 34 }]
   })
   for (const c of countryLabels) {
     const tw = c.name.length * 6.6 + 6
-    if (c.span * pxPerDeg < tw * 0.85) continue
+    if (c.span * pxPerDeg < tw * (loose ? 0.4 : 0.85)) continue // Casual guessing: show smaller countries too, the overlap check below keeps labels apart
     for (const shift of [0, 360, -360]) {
       const p = map.project([c.lng + shift, c.lat])
       if (p.x < tw / 2 || p.x > w - tw / 2 || p.y < 14 || p.y > h - 14) continue
-      const box = { x1: p.x - tw / 2, x2: p.x + tw / 2, y1: p.y - 7, y2: p.y + 7 }
-      if (taken.some((t) => box.x1 < t.x2 && box.x2 > t.x1 && box.y1 < t.y2 && box.y2 > t.y1)) break
-      taken.push(box)
+      // Casual guessing: when an answer pin sits on the label, nudge the name just below or above the pin instead of dropping it.
+      let placed = null
+      for (const dy of loose ? [0, 30, -30] : [0]) {
+        const y = p.y + dy
+        if (y < 14 || y > h - 14) continue
+        const box = { x1: p.x - tw / 2, x2: p.x + tw / 2, y1: y - 7, y2: y + 7 }
+        if (!taken.some((t) => box.x1 < t.x2 && box.x2 > t.x1 && box.y1 < t.y2 && box.y2 > t.y1)) {
+          placed = { box, y }
+          break
+        }
+      }
+      if (!placed) break
+      taken.push(placed.box)
       const el = document.createElement('span')
       el.className = 'gt-country-label'
       el.textContent = c.name
-      el.style.cssText = `left:${p.x}px;top:${p.y}px;color:${color};--halo:${halo}`
+      el.style.cssText = `left:${p.x}px;top:${placed.y}px;color:${color};--halo:${halo}`
       layer.appendChild(el)
       break
     }
@@ -176,6 +187,8 @@ export default function MapView({ canPlace, choices, pin, onPick, reveal }) {
   canPlaceRef.current = canPlace
   onPickRef.current = onPick
   revealedRef.current = !!reveal
+  const choicesRef = useRef(null)
+  choicesRef.current = choices ?? null // Casual: country names are drawn while guessing so the 4 pins can be told apart
   themeRef.current = theme
 
   // Create the map once.
@@ -254,9 +267,12 @@ export default function MapView({ canPlace, choices, pin, onPick, reveal }) {
     let raf = 0
     const draw = () => {
       raf = 0
-      if (!revealedRef.current) return layer.replaceChildren()
-      const pins = [guessMarker.current, truthMarker.current].filter(Boolean).map((m) => m.getLngLat())
-      drawCountryNames(map, layer, themeRef.current, pins)
+      const casualPins = choicesRef.current
+      if (!revealedRef.current && !casualPins?.length) return layer.replaceChildren()
+      const pins = revealedRef.current
+        ? [guessMarker.current, truthMarker.current].filter(Boolean).map((m) => m.getLngLat())
+        : casualPins.map((c) => ({ lng: c.lng, lat: c.lat }))
+      drawCountryNames(map, layer, themeRef.current, pins, !revealedRef.current)
     }
     drawNamesRef.current = () => {
       if (!raf) raf = requestAnimationFrame(draw)
@@ -271,7 +287,7 @@ export default function MapView({ canPlace, choices, pin, onPick, reveal }) {
       drawNamesRef.current = () => {}
     }
   }, [ready])
-  useEffect(() => drawNamesRef.current(), [reveal, theme, styleEpoch])
+  useEffect(() => drawNamesRef.current(), [reveal, theme, styleEpoch, choices])
 
   // Light / Dark toggle: swap the whole basemap style; the style.load handler restores overlay and label state.
   useEffect(() => {
@@ -379,7 +395,7 @@ export default function MapView({ canPlace, choices, pin, onPick, reveal }) {
     choiceMarkers.current = markers
     const bounds = new maplibregl.LngLatBounds([choices[0].lng, choices[0].lat], [choices[0].lng, choices[0].lat])
     choices.forEach((c) => bounds.extend([c.lng, c.lat]))
-    map.fitBounds(bounds, { padding: { top: 84, bottom: 56, left: 56, right: 56 }, maxZoom: 5, duration: 700 })
+    map.fitBounds(bounds, { padding: { top: 84, bottom: 84, left: 56, right: 56 }, maxZoom: 5, duration: 700 })
     return () => {
       markers.forEach((m) => m.remove())
       choiceMarkers.current = []
