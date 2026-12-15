@@ -5,6 +5,7 @@ import { formatKm } from '../lib/geo.js'
 import { MIN_PLAYERS_FOR_PERCENTILE } from '../lib/track.js'
 import { APP_NAME } from '../config.js'
 import Disclaimer from './Disclaimer.jsx'
+import FeedbackBox from './FeedbackBox.jsx'
 import { buildShareText, closenessSquare, copyText, shareScore } from '../lib/share.js'
 
 import { flightDifficulty, rankFor } from '../lib/rank.js'
@@ -140,6 +141,8 @@ export default function Results({ session, palate, onPractice, onHome, onStats, 
           <p className="text-center text-[11px] text-slate-500">Works with WhatsApp, X and RedNote. No spoilers.</p>
         </section>
         )}
+
+        <FeedbackBox session={session} />
 
         <div className="grid gap-2">
           <button onClick={onPractice} className="rounded-xl border border-slate-700 px-3 py-3 text-sm font-semibold text-slate-200 active:bg-slate-900" data-testid="practice-again">

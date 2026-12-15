@@ -57,3 +57,24 @@ export async function track(event, { date, score, difficulty } = {}) {
     return null
   }
 }
+
+export const MAX_FEEDBACK_TEXT = 500 // keep in step with MAX_TEXT in functions/api/feedback.js (a test checks both)
+
+/** Send optional feedback. Resolves true when it was stored, false otherwise (never throws). */
+export async function sendFeedback({ date, rating, text, mode, difficulty }) {
+  try {
+    const playerId = getPlayerId()
+    if (!playerId) return false
+    const ctl = new AbortController()
+    const timer = setTimeout(() => ctl.abort(), 8000)
+    const res = await fetch('/api/feedback', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ playerId, date, rating: rating || undefined, text: (text || '').trim().slice(0, MAX_FEEDBACK_TEXT), mode, difficulty }),
+      signal: ctl.signal,
+    }).finally(() => clearTimeout(timer))
+    return res.ok
+  } catch {
+    return false
+  }
+}

@@ -8,7 +8,7 @@ export default function Disclaimer({ className = '' }) {
       responsibly and never drink and drive. Drink names, brands and trademarks belong to their respective owners; {APP_NAME} is not
       affiliated with or endorsed by them. Photos are from Wikimedia Commons and credited where shown. Origins are
       approximate. No account is needed. The game counts plays with a random anonymous ID stored on your device, and keeps no
-      name, email or location.
+      name, email or location. If you send feedback, it is stored with that anonymous ID.
     </p>
   )
 }

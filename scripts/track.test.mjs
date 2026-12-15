@@ -121,3 +121,28 @@ test('track: clients without a difficulty (older pages) and markers from before 
   assert.equal(rep.modeCompletions, 0, 'not added to a histogram afterwards')
   assert.equal(rep.todayCompletions, 1)
 })
+
+import { handleFeedback, MAX_TEXT } from '../functions/api/feedback.js'
+import { MAX_FEEDBACK_TEXT } from '../src/lib/track.js'
+const fb = (env, body) => handleFeedback(new Request('https://x.test/api/feedback', { method: 'POST', body: JSON.stringify(body) }), env, NOW)
+
+test('feedback: stores one entry per player per date, validates input', async () => {
+  const kv = new FakeKV(); const env = { STATS_KV: kv }
+  assert.equal(MAX_TEXT, MAX_FEEDBACK_TEXT, 'client and server limits match')
+  assert.equal((await fb(env, { playerId: ID1, date: '2026-03-02', rating: 4, text: ' nice\u0000 ', mode: 'daily', difficulty: 'casual' })).status, 200)
+  const e = JSON.parse(kv.m.get(`f:2026-03-02:${ID1}`))
+  assert.deepEqual([e.rating, e.text, e.mode, e.difficulty], [4, 'nice', 'daily', 'casual'])
+  await fb(env, { playerId: ID1, date: '2026-03-02', text: 'second' })
+  assert.equal([...kv.m.keys()].filter((k) => k.startsWith('f:')).length, 1, 'repeat replaces')
+  for (const bad of [
+    { playerId: 'x', date: '2026-03-02', text: 'a' },
+    { playerId: ID1, date: '2030-01-01', text: 'a' },
+    { playerId: ID1, date: '2026-03-02' },
+    { playerId: ID1, date: '2026-03-02', text: '   ' },
+    { playerId: ID1, date: '2026-03-02', rating: 9 },
+    { playerId: ID1, date: '2026-03-02', text: 'x'.repeat(MAX_TEXT + 1) },
+    { playerId: ID1, date: '2026-03-02', text: 5 },
+  ]) assert.equal((await fb(env, bad)).status, 400, JSON.stringify(bad).slice(0, 60))
+  assert.equal((await handleFeedback(new Request('https://x.test/', { method: 'GET' }), env, NOW)).status, 405)
+  assert.equal((await fb({}, { playerId: ID1, date: '2026-03-02', text: 'a' })).status, 503)
+})

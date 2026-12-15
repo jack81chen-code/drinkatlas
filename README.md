@@ -88,6 +88,9 @@ The default map is the bundled Natural Earth country outlines (public domain, no
 - **Deploy:** Cloudflare dashboard, Workers & Pages, Create, Pages, connect the GitHub repo (build command `npm run build`, output `dist`; the `functions/` folder is picked up automatically). Then create a KV namespace (Storage & Databases, KV) and bind it in the Pages project under Settings, Bindings, KV namespace, with the variable name `STATS_KV` (for Production and Preview). Redeploy after adding the binding. Local test: `npx wrangler pages dev dist --kv=STATS_KV`.
 - The Disclaimer text says plays are counted with an anonymous ID. If you add a cookie banner or privacy policy for your region, check whether a random ID stored on the device needs consent there (this varies by country; I have not verified the rules).
 
+## Feedback box
+After each game the results screen has an optional feedback box (1 to 5 stars and up to 500 characters). It posts to `functions/api/feedback.js`, which stores one entry per anonymous player ID per flight date in `STATS_KV` under `f:<date>:<playerId>` (kept 180 days). Read the entries in the Cloudflare dashboard: Workers & Pages, KV, the `STATS_KV` namespace, filter by prefix `f:`. Nothing else (name, email, IP) is stored.
+
 ## Testing aid: reset today's Daily
 
 Open the site with `?debug` in the address (for example `https://drinkatlas.pages.dev/?debug`). When today's Daily has been started or finished, the main page then shows "Reset today's Daily (testing)", which deletes today's saved flight after a confirmation so it can be played again, in either mode. Stats, streak and the explorers count are not changed or counted twice (both already count a player once per day). The button does not appear without `?debug`.
