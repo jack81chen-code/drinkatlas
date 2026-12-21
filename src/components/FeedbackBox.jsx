@@ -40,6 +40,7 @@ export default function FeedbackBox({ session }) {
         ))}
       </div>
       <textarea
+        aria-label="Your feedback (optional)"
         value={text}
         onChange={(e) => setText(e.target.value.slice(0, MAX_FEEDBACK_TEXT))}
         rows={3}
