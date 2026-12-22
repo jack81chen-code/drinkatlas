@@ -29,7 +29,7 @@ export default function StartScreen({ onResetDaily, onStats, difficulty, onDiffi
     ? `Play Daily #${daily.dayNo} (${LABEL[difficulty]})`
     : daily.saved.finished
       ? `View today's results (Daily #${daily.dayNo}, ${LABEL[daily.saved.difficulty]})`
-      : `Continue Daily #${daily.dayNo}, ${LABEL[daily.saved.difficulty]} (round ${Math.min(played + 1, 5)}/5)`
+      : `Continue Daily #${daily.dayNo}, ${LABEL[daily.saved.difficulty]} (round ${Math.min(daily.saved.phase === 'reveal' ? played : played + 1, 5)}/5)`
 
   return (
     <div className="fixed inset-0 overflow-y-auto bg-slate-950" data-testid="start-screen">

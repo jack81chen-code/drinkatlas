@@ -45,10 +45,10 @@ function PhotoCard({ drink, family }) {
       style={{ background: `radial-gradient(120% 90% at 50% 0%, ${drink.color}55, #0f172a 70%)` }}
     >
       {drink.image ? (
-        <img src={import.meta.env.BASE_URL + drink.image.replace(/^\//, '')} alt={drink.name} className="h-44 w-full object-cover" loading="lazy" />
+        <img src={import.meta.env.BASE_URL + drink.image.replace(/^\//, '')} alt={drink.name} className="h-44 w-full object-cover object-[center_35%]" loading="lazy" />
       ) : (
-        <div className="flex h-44 items-center justify-center text-slate-200">
-          <Glassware type={drink.glass} color={drink.color} foam={drink.foam} className="h-36" />
+        <div className="flex h-44 items-start justify-center pt-3 text-slate-200">
+          <Glassware type={drink.glass} color={drink.color} foam={drink.foam} className="h-24" />
         </div>
       )}
       {/* Bottom scrim: dark enough that name and photo credit stay readable on bright photos. */}
@@ -219,25 +219,25 @@ export default function GameScreen({ session, onLock, onNext, onClues, onHome, o
         </div>
       </header>
 
-      <div className="flex min-h-0 flex-1 flex-col md:flex-row">
-        <div className="relative min-h-0 min-w-0 flex-1 md:order-2">
+      <div className="flex min-h-0 flex-1 flex-col md:flex-row land:flex-row">
+        <div className="relative min-h-0 min-w-0 flex-1 md:order-2 land:order-2">
           <MapView canPlace={phase === 'guess' && !casual} choices={choices} pin={pin} onPick={setPin} reveal={reveal} />
         </div>
 
         <section
-          className={`flex shrink-0 flex-col border-t border-slate-800 bg-slate-950 md:order-1 md:w-[25rem] md:max-h-none md:border-r md:border-t-0 md:pt-8 ${collapsed ? '' : 'max-h-[56dvh]'}`}
+          className={`flex shrink-0 flex-col border-t border-slate-800 bg-slate-950 md:order-1 md:w-[25rem] md:max-h-none md:border-r md:border-t-0 md:pt-8 land:order-1 land:w-[19rem] land:max-h-none land:border-r land:border-t-0 land:pt-1 ${collapsed ? '' : 'max-h-[56dvh]'}`}
           aria-label="Drink details"
         >
           <button
             onClick={() => setCollapsed((c) => !c)}
-            className="flex h-6 w-full shrink-0 items-center justify-center text-slate-500 md:hidden"
+            className="flex h-6 w-full shrink-0 items-center justify-center text-slate-500 md:hidden land:hidden"
             aria-label={collapsed ? 'Expand drink details' : 'Collapse drink details'}
             aria-expanded={!collapsed}
           >
             <span className="h-1 w-10 rounded-full bg-slate-700" />
           </button>
 
-          <div className={`min-h-0 flex-1 overflow-y-auto px-4 pb-3 pt-1 md:pt-4 ${collapsed ? 'hidden md:block' : ''}`}>
+          <div className={`min-h-0 flex-1 overflow-y-auto px-4 pb-3 pt-1 md:pt-4 ${collapsed ? 'hidden md:block land:block' : ''}`}>
             <div className="mb-3 flex flex-wrap items-center gap-2">
               <span className="text-xs font-semibold uppercase tracking-wide text-slate-500">
                 Round {roundIdx + 1}/{ROUNDS}

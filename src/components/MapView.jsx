@@ -165,6 +165,12 @@ function makePin(kind, letter = '') {
   el.addEventListener('click', (e) => e.stopPropagation()) // tapping the pin itself must not re-place it
   return el
 }
+/** fitBounds padding that always leaves room for the map itself: on a short (landscape) map the fixed padding would exceed it. */
+function fitPadding(map, pad) {
+  const { clientWidth: w, clientHeight: h } = map.getContainer()
+  const cap = (v, size) => Math.max(8, Math.min(v, Math.floor(size * 0.3)))
+  return { top: cap(pad.top, h), bottom: cap(pad.bottom, h), left: cap(pad.left, w), right: cap(pad.right, w) }
+}
 const setPinLabel = (marker, text) => {
   const l = marker?.getElement().querySelector('.gt-pin-label')
   if (l) l.textContent = text || ''
@@ -377,7 +383,7 @@ export default function MapView({ canPlace, choices, pin, onPick, reveal }) {
     const bounds = new maplibregl.LngLatBounds(start, start)
     coords.forEach((c) => bounds.extend(c))
     map.fitBounds(bounds, {
-      padding: { top: 112, bottom: 64, left: 84, right: 84 }, // top clears the theme toggle above the target callout
+      padding: fitPadding(map, { top: 112, bottom: 64, left: 96, right: 96 }), // top clears the theme toggle above the target callout
       maxZoom: 6,
       duration: 1200,
     })
@@ -403,13 +409,20 @@ export default function MapView({ canPlace, choices, pin, onPick, reveal }) {
       el.dataset.index = String(i)
       el.setAttribute('role', 'button')
       el.setAttribute('aria-label', `Answer ${String.fromCharCode(65 + i)}`)
+      el.tabIndex = 0 // reachable with Tab; Enter or Space picks it
       el.addEventListener('click', () => onPickRef.current({ lat: c.lat, lng: c.lng }))
+      el.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault()
+          onPickRef.current({ lat: c.lat, lng: c.lng })
+        }
+      })
       return new maplibregl.Marker({ element: el }).setLngLat([c.lng, c.lat]).addTo(map)
     })
     choiceMarkers.current = markers
     const bounds = new maplibregl.LngLatBounds([choices[0].lng, choices[0].lat], [choices[0].lng, choices[0].lat])
     choices.forEach((c) => bounds.extend([c.lng, c.lat]))
-    map.fitBounds(bounds, { padding: { top: 84, bottom: 84, left: 56, right: 56 }, maxZoom: 5, duration: 700 })
+    map.fitBounds(bounds, { padding: fitPadding(map, { top: 84, bottom: 84, left: 56, right: 56 }), maxZoom: 5, duration: 700 })
     return () => {
       markers.forEach((m) => m.remove())
       choiceMarkers.current = []
@@ -450,7 +463,7 @@ export default function MapView({ canPlace, choices, pin, onPick, reveal }) {
 
       {choices?.length > 0 && !reveal && !pin && (
         <div className="pointer-events-none absolute inset-x-0 bottom-8 z-10 flex justify-center px-4">
-          <div className="gt-pop rounded-full bg-slate-900/90 px-4 py-2 text-sm font-medium text-amber-300 shadow-lg ring-1 ring-amber-500/40 backdrop-blur">
+          <div className="gt-pop gt-hint rounded-full bg-slate-900/90 px-4 py-2 text-sm font-medium text-amber-300 shadow-lg ring-1 ring-amber-500/40 backdrop-blur">
             Tap a lettered pin to choose
           </div>
         </div>
@@ -458,7 +471,7 @@ export default function MapView({ canPlace, choices, pin, onPick, reveal }) {
 
       {canPlace && !pin && (
         <div className="pointer-events-none absolute inset-x-0 bottom-8 z-10 flex justify-center px-4">
-          <div className="gt-pop rounded-full bg-slate-900/90 px-4 py-2 text-sm font-medium text-amber-300 shadow-lg ring-1 ring-amber-500/40 backdrop-blur">
+          <div className="gt-pop gt-hint rounded-full bg-slate-900/90 px-4 py-2 text-sm font-medium text-amber-300 shadow-lg ring-1 ring-amber-500/40 backdrop-blur">
             Tap the map to drop your pin
           </div>
         </div>

@@ -85,6 +85,35 @@ export default function App() {
     }
   }, [finishedDaily, dailyDate, dailyTotal, dailyMode])
 
+  // The browser Back button returns to the main page instead of leaving the site (Daily progress is saved either way).
+  const inGame = !!session
+  useEffect(() => {
+    if (!inGame) return
+    window.history.pushState({ da: 1 }, '')
+    const onPop = () => {
+      setSession(null)
+      setShowStats(false)
+    }
+    window.addEventListener('popstate', onPop)
+    return () => {
+      window.removeEventListener('popstate', onPop)
+      if (window.history.state?.da) window.history.back() // left through Menu: drop the extra entry too
+    }
+  }, [inGame])
+
+  // A main page left open past midnight must show (and start) the new day's Daily, so re-read the date every minute and on return to the tab.
+  useEffect(() => {
+    const tick = () => setResetTick((n) => n + 1)
+    const iv = setInterval(tick, 60000)
+    document.addEventListener('visibilitychange', tick)
+    window.addEventListener('focus', tick)
+    return () => {
+      clearInterval(iv)
+      document.removeEventListener('visibilitychange', tick)
+      window.removeEventListener('focus', tick)
+    }
+  }, [])
+
   function confirmAge() {
     save(KEYS.age, true)
     setAgeOk(true)

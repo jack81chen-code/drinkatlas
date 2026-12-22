@@ -26,7 +26,7 @@ tokyo-chuhai,Lemon Chū-hai,rtd,Chūhai,,,,,
 hard-seltzer,Hard Seltzer,rtd,Hard seltzer,,,,,
 kombucha,Kombucha,lowno,Kombucha,,,,,,File:Kombucha rosehip.jpg
 alkoholfrei-weissbier,Alkoholfreies Weissbier,lowno,,,,,,
-koelsch,Kölsch,beer,Kölsch (beer),4.8,pilsner,#f2c14e,,,
+koelsch,Kölsch,beer,Kölsch (beer),4.8,highball,#f2c14e,,,
 saison-dupont,Saison,beer,Saison,6.5,tulip,#e0a526,,,File:Saisonduponttweebio.jpg
 chianti-classico,Chianti Classico,wine,Chianti,13.5,redwine,#7a1f2b,,,File:Chianti Classico example bottle - Annata type.jpg
 tokaji-aszu,Tokaji Aszú,wine,Tokaji,11,whitewine,#d9a032,,,
@@ -100,7 +100,7 @@ calvados,Calvados Pays d'Auge,spirits,Calvados,40,snifter,#b8691e,49.15,0.12,Fil
 pastis,Marseille Pastis,liqueurs,Pastis,45,highball,#e3c449,43.30,5.37,
 campbeltown-single-malt,Campbeltown Single Malt Scotch,spirits,Campbeltown single malts,46,glencairn,#c98c2e,55.43,-5.61,
 basque-txakoli,Basque Txakoli,wine,Txakoli,11,whitewine,#eef2c4,43.30,-2.20,
-london-porter,English Porter,beer,Porter (beer),5.2,pint,#24120c,51.51,-0.13,File:Red Brick porter (6175146624).jpg
+london-porter,English Porter,beer,Porter (beer),5.2,pint,#24120c,51.51,-0.13,
 japanese-rice-lager,Japanese Rice Lager (Sapporo-style),beer,Sapporo Breweries,4.9,pint,#e8c85a,43.06,141.35,
 taiwan-beer,Taiwan Beer,beer,Taiwan Beer,4.5,tumbler,#d99a2b,25.03,121.57,
 singha-beer,Singha Beer,beer,Singha,5,tumbler,#e3b93c,13.99,100.54,
@@ -112,7 +112,7 @@ willamette-pinot-noir,Willamette Valley Pinot Noir,wine,Willamette Valley AVA,13
 hunter-valley-semillon,Hunter Valley Sémillon,wine,Hunter Valley wine,11,whitewine,#eef2b8,-32.78,151.35,
 chilean-carmenere,Chilean Carménère,wine,Carménère,13.5,redwine,#5e1324,-34.0,-70.7,
 commandaria,Commandaria,fortified,Commandaria,15,copita,#a8571d,34.85,32.92,
-santorini-vinsanto,Santorini Vinsanto,fortified,Vinsanto,13,copita,#b5651d,36.39,25.46,
+santorini-vinsanto,Santorini Vinsanto,wine,Vinsanto,13,copita,#b5651d,36.39,25.46,
 rutherglen-muscat,Rutherglen Muscat,fortified,Rutherglen wine region,17.5,copita,#8c4a1c,-36.05,146.45,
 normandy-cidre,Normandy Cidre Bouché,cider,Cider,4.5,bowl,#d8a03a,49.15,0.23,
 new-england-cider,New England Hard Cider,cider,Hard cider,7,tumbler,#d99a2b,44.26,-72.58,
@@ -120,7 +120,6 @@ tasmanian-cider,Tasmanian Apple Cider,cider,Cider,5,tumbler,#e6c85c,-42.99,147.0
 elgin-cider,Elgin Apple Cider,cider,Cider,5,tumbler,#e3b93c,-34.15,19.05,
 welsh-metheglin,Welsh Metheglin,mead,Metheglin,12,goblet,#c98a1e,51.48,-3.18,
 finnish-sima,Finnish Sima,mead,Sima (mead),1,tumbler,#f0e2a0,60.17,24.94,
-dandaghare-mead,Dandaghare Mead,mead,Mead,10,goblet,#d99a2b,28.21,83.99,
 iqhilika-mead,iQhilika (Xhosa Mead),mead,Mead,8,goblet,#c98a1e,-32.95,27.87,
 mongolian-airag,Mongolian Airag,traditional,Airag,2,bowl,#f2f0e8,47.92,106.92,
 nigerian-pito,Nigerian Pito,traditional,Pito (drink),4,bowl,#d8b892,9.93,8.89,

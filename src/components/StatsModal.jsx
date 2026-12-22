@@ -1,10 +1,15 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { averageScore, decodeBackup, encodeBackup, rankTitle, streakToday } from '../lib/stats.js'
 import { localDateStr } from '../lib/flight.js'
 
 const fmt = (n) => n.toLocaleString('en-US')
 
 export default function StatsModal({ stats, palate, onRestore, onClose }) {
+  useEffect(() => {
+    const onKey = (e) => e.key === 'Escape' && onClose()
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [onClose])
   const [code, setCode] = useState('')
   const [msg, setMsg] = useState(null) // { ok, text }
   const rank = rankTitle(stats)

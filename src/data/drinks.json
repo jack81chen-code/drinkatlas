@@ -337,18 +337,10 @@
       "precision": "area"
     },
     "story": "Palomino grapes grown on chalky albariza soil become fino when flor yeast forms on the wine. Fractional blending in a solera keeps a consistent style year after year.",
-    "image": "/drinks/fino-sherry.webp",
+    "image": null,
     "wikipedia": {
       "title": "Sherry",
       "url": "https://en.wikipedia.org/wiki/Sherry"
-    },
-    "imageCredit": {
-      "author": "Trabajo propio",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:CataJerez.jpg",
-      "file": "File:CataJerez.jpg",
-      "attribution": "\"CataJerez\", by Trabajo propio, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
     }
   },
   {
@@ -381,18 +373,10 @@
       "precision": "area"
     },
     "story": "Turin became the centre of vermouth production in the late 1700s. Aromatised with wormwood (Wermut in German) and other botanicals, it is a key ingredient in classics like the Negroni and Manhattan.",
-    "image": "/drinks/vermouth-di-torino.webp",
+    "image": null,
     "wikipedia": {
       "title": "Vermouth",
       "url": "https://en.wikipedia.org/wiki/Vermouth"
-    },
-    "imageCredit": {
-      "author": "Kenneth C. Zirkel",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Four_bottles_of_vermouth.jpg",
-      "file": "File:Four bottles of vermouth.jpg",
-      "attribution": "\"Four bottles of vermouth\", by Kenneth C. Zirkel, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons"
     }
   },
   {
@@ -873,18 +857,10 @@
       "precision": "disputed"
     },
     "story": "Several towns around the Bay of Naples, including Sorrento, Amalfi and Capri, claim limoncello. Sfusato lemons from the coast are prized for their fragrant peel.",
-    "image": "/drinks/limoncello.webp",
+    "image": null,
     "wikipedia": {
       "title": "Limoncello",
       "url": "https://en.wikipedia.org/wiki/Limoncello"
-    },
-    "imageCredit": {
-      "author": "Ziko",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Flessen_drank.jpg",
-      "file": "File:Flessen drank.jpg",
-      "attribution": "\"Flessen drank\", by Ziko, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons"
     }
   },
   {
@@ -1049,7 +1025,7 @@
     "family": "beer",
     "style": "Top-Fermented Pale Beer",
     "abv": 4.8,
-    "glass": "pilsner",
+    "glass": "highball",
     "color": "#f2c14e",
     "foam": true,
     "sensory": {
@@ -1493,15 +1469,7 @@
       "lng": 106.38,
       "precision": "area"
     },
-    "image": "/drinks/baijiu-maotai.webp",
-    "imageCredit": {
-      "author": "Badagnani",
-      "license": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Jiugui.jpg",
-      "file": "File:Jiugui.jpg",
-      "attribution": "\"Jiugui\", by Badagnani, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons"
-    }
+    "image": null
   },
   {
     "id": "russian-kvass",
@@ -2730,7 +2698,7 @@
     "clues": [
       "Deep purple-red, full-bodied and rich, with blackcurrant, cedar, dark chocolate and firm tannins.",
       "Grown in a narrow, warm valley that reached world attention when its wines placed well in a famous 1976 blind tasting in Paris.",
-      "A Californian valley north of San Francisco Bay, with a town named after its wine trade."
+      "A Californian valley north of San Francisco Bay, long and narrow, with vineyards on the valley floor and the hills on both sides."
     ],
     "country": "United States",
     "continent": "North America",
@@ -2777,18 +2745,10 @@
       "precision": "area"
     },
     "story": "Icewine is made from grapes that freeze on the vine, which are pressed while frozen to give a small amount of very sweet juice. The Niagara Peninsula in Ontario, Canada, is a major producer, and Vidal is a common grape.",
-    "image": "/drinks/niagara-icewine.webp",
+    "image": null,
     "wikipedia": {
       "title": "Ice wine",
       "url": "https://en.wikipedia.org/wiki/Ice_wine"
-    },
-    "imageCredit": {
-      "author": "Mya",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Frozen_grapes_in_Luxembourg.jpg",
-      "file": "File:Frozen grapes in Luxembourg.jpg",
-      "attribution": "\"Frozen grapes in Luxembourg\", by Mya, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons"
     }
   },
   {
@@ -4117,18 +4077,10 @@
       "precision": "area"
     },
     "story": "Porter is a dark beer style that became popular in 18th century London. It is a forerunner of stout.",
-    "image": "/drinks/london-porter.webp",
+    "image": null,
     "wikipedia": {
       "title": "Porter (beer)",
       "url": "https://en.wikipedia.org/wiki/Porter_(beer)"
-    },
-    "imageCredit": {
-      "author": "Erik Cleves Kristensen",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Red_Brick_porter_(6175146624).jpg",
-      "file": "File:Red Brick porter (6175146624).jpg",
-      "attribution": "\"Red Brick porter (6175146624)\", by Erik Cleves Kristensen, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons"
     }
   },
   {
@@ -4530,7 +4482,7 @@
   {
     "id": "santorini-vinsanto",
     "name": "Santorini Vinsanto",
-    "family": "fortified",
+    "family": "wine",
     "style": "Sweet Dessert Wine",
     "abv": 13,
     "glass": "copita",
@@ -4816,42 +4768,6 @@
     }
   },
   {
-    "id": "dandaghare-mead",
-    "name": "Dandaghare Mead",
-    "family": "mead",
-    "style": "Honey Mead",
-    "abv": 10,
-    "glass": "goblet",
-    "color": "#d99a2b",
-    "foam": false,
-    "sensory": {
-      "sweetness": 6,
-      "bitterness": 1,
-      "body": 4,
-      "oak": 0,
-      "acidity": 3
-    },
-    "clues": [
-      "Amber and honey-sweet, with floral notes and a gentle warmth.",
-      "Based on honey gathered in a mountain country, where wild honey is a prized product.",
-      "Linked to the hills around a lake city in the foothills of the Himalaya."
-    ],
-    "country": "Nepal",
-    "continent": "Asia",
-    "region": "Pokhara area (Gandaki)",
-    "origin": {
-      "lat": 28.21,
-      "lng": 83.99,
-      "precision": "area"
-    },
-    "story": "This is a honey-based drink linked to the hills around Pokhara in central Nepal. I could not verify much about this specific drink, so treat the details as approximate.",
-    "image": null,
-    "wikipedia": {
-      "title": "Mead",
-      "url": "https://en.wikipedia.org/wiki/Mead"
-    }
-  },
-  {
     "id": "iqhilika-mead",
     "name": "iQhilika (Xhosa Mead)",
     "family": "mead",
@@ -4880,7 +4796,7 @@
       "lng": 27.87,
       "precision": "area"
     },
-    "story": "iQhilika is a South African mead made in the Eastern Cape. The name comes from the isiXhosa word for honey, and it is made from local honey.",
+    "story": "iQhilika is a South African mead made in the Eastern Cape. It is made from local honey.",
     "image": null,
     "wikipedia": {
       "title": "Mead",
