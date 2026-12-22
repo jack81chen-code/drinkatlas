@@ -9,3 +9,5 @@ dist-artifact/
 .env.*
 .wrangler/
 *.bak
+photo-review/
+photo-picks.json

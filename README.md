@@ -88,6 +88,12 @@ The default map is the bundled Natural Earth country outlines (public domain, no
 - **Deploy:** Cloudflare dashboard, Workers & Pages, Create, Pages, connect the GitHub repo (build command `npm run build`, output `dist`; the `functions/` folder is picked up automatically). Then create a KV namespace (Storage & Databases, KV) and bind it in the Pages project under Settings, Bindings, KV namespace, with the variable name `STATS_KV` (for Production and Preview). Redeploy after adding the binding. Local test: `npx wrangler pages dev dist --kv=STATS_KV`.
 - The Disclaimer text says plays are counted with an anonymous ID. If you add a cookie banner or privacy policy for your region, check whether a random ID stored on the device needs consent there (this varies by country; I have not verified the rules).
 
+## Finding missing photos
+Run on your own computer, from the repo root (Node 18+, after `npm install`):
+1. `node scripts/find-photos.mjs` searches Wikimedia Commons, then open `photo-review/index.html`, choose photos and press **Save picks**.
+2. Move the downloaded `photo-picks.json` into the repo root and run `node scripts/find-photos.mjs apply photo-picks.json`.
+3. Run `npm run validate:data && npm run build`, then commit.
+
 ## Feedback box
 After each game the results screen has an optional feedback box (1 to 5 stars and up to 500 characters). It posts to `functions/api/feedback.js`, which stores one entry per anonymous player ID per flight date in `STATS_KV` under `f:<date>:<playerId>` (kept 180 days). Read the entries in the Cloudflare dashboard: Workers & Pages, KV, the `STATS_KV` namespace, filter by prefix `f:`. Nothing else (name, email, IP) is stored.
 
