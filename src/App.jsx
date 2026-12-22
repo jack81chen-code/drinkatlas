@@ -97,16 +97,28 @@ export default function App() {
     const correct = km < 1 // Casual pins are exact copies of an origin; decoys are at least 700 km away
     const base = casual ? casualScore(correct) : scoreFromKm(km)
     const pts = Math.max(0, base - penalty)
-    setSession((s) => ({
-      ...s,
-      guesses: [...s.guesses, { lat: pin.lat, lng: pin.lng, km, pts, penalty, clues: cluesOpened, difficulty: session.difficulty, ...(casual ? { correct } : {}) }],
-      phase: 'reveal',
-    }))
+    // A double tap must not lock the same round twice: only a session still in 'guess' accepts a guess.
+    setSession((s) =>
+      s.phase !== 'guess'
+        ? s
+        : {
+            ...s,
+            guesses: [...s.guesses, { lat: pin.lat, lng: pin.lng, km, pts, penalty, clues: cluesOpened, difficulty: session.difficulty, ...(casual ? { correct } : {}) }],
+            phase: 'reveal',
+            clues: undefined,
+          },
+    )
+  }
+
+  /** Remember how many clues are open this round, so leaving through Menu or reloading cannot undo a paid clue. */
+  function setClues(n) {
+    setSession((s) => (s && s.phase === 'guess' ? { ...s, clues: n } : s))
   }
 
   function next() {
     if (session.guesses.length < ROUNDS) {
-      setSession({ ...session, phase: 'guess' })
+      if (session.phase !== 'reveal') return
+      setSession({ ...session, phase: 'guess', clues: undefined })
       return
     }
     // Round 5 finished: record the palate once for the daily flight.
@@ -195,6 +207,7 @@ export default function App() {
       onStats={() => setShowStats(true)}
       session={session}
       onLock={lock}
+      onClues={setClues}
       onNext={next}
       onHome={() => setSession(null)}
     />

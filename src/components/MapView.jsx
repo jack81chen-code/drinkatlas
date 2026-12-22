@@ -106,7 +106,9 @@ function drawCountryNames(map, layer, theme, pins, loose = false) {
   const { clientWidth: w, clientHeight: h } = map.getContainer()
   const pxPerDeg = (512 * 2 ** map.getZoom()) / 360
   const { color, halo } = LABEL_COLORS[theme]
-  const taken = pins.flatMap((ll) => {
+  const hit = (b, t) => b.x1 < t.x2 && b.x2 > t.x1 && b.y1 < t.y2 && b.y2 > t.y1
+  const placedLabels = []
+  const pinZones = pins.flatMap((ll) => {
     const p = map.project(ll)
     // Reveal pins carry callout labels, so they keep a wide clear zone. Casual answer pins are small circles.
     return [loose ? { x1: p.x - 24, x2: p.x + 24, y1: p.y - 24, y2: p.y + 24 } : { x1: p.x - 80, x2: p.x + 80, y1: p.y - 34, y2: p.y + 34 }]
@@ -123,19 +125,23 @@ function drawCountryNames(map, layer, theme, pins, loose = false) {
         y: Math.min(h - 18, Math.max(44, raw.y)),
       }
       if (Math.hypot(p.x - raw.x, p.y - raw.y) > c.span * pxPerDeg * 0.35) continue
-      // Casual guessing: when an answer pin sits on the label, nudge the name just below or above the pin instead of dropping it.
+      // Casual guessing: when an answer pin (and only a pin) sits on the label, nudge the name just below or above the pin instead of
+      // dropping it. A name that collides with another name is dropped, never moved, and a nudge must stay well inside the country,
+      // so a name is never shown over a neighbouring country.
       let placed = null
       for (const dy of loose ? [0, 30, -30] : [0]) {
+        if (dy !== 0 && 30 > c.span * pxPerDeg * 0.35) continue
         const y = p.y + dy
         if (y < 14 || y > h - 14) continue
         const box = { x1: p.x - tw / 2, x2: p.x + tw / 2, y1: y - 7, y2: y + 7 }
-        if (!taken.some((t) => box.x1 < t.x2 && box.x2 > t.x1 && box.y1 < t.y2 && box.y2 > t.y1)) {
+        if (placedLabels.some((t) => hit(box, t))) break
+        if (!pinZones.some((t) => hit(box, t))) {
           placed = { box, y }
           break
         }
       }
       if (!placed) break
-      taken.push(placed.box)
+      placedLabels.push(placed.box)
       const el = document.createElement('span')
       el.className = 'gt-country-label'
       el.textContent = c.name

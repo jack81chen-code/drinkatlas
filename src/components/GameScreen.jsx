@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { FAMILY_BY_ID } from '../data/families.js'
 import { DRINK_BY_ID, ROUNDS } from '../lib/flight.js'
 import { buildChoices } from '../lib/choices.js'
@@ -120,7 +120,7 @@ function ResultBlock({ drink, family, result }) {
   )
 }
 
-export default function GameScreen({ session, onLock, onNext, onHome, onStats }) {
+export default function GameScreen({ session, onLock, onNext, onClues, onHome, onStats }) {
   const casual = session.difficulty === 'casual'
   const phase = session.phase
   const roundIdx = phase === 'reveal' ? session.guesses.length - 1 : session.guesses.length
@@ -130,15 +130,25 @@ export default function GameScreen({ session, onLock, onNext, onHome, onStats })
   const total = session.guesses.reduce((s, g) => s + g.pts, 0)
 
   const [pin, setPin] = useState(null)
-  const [clues, setClues] = useState(1)
+  // Open clues are kept in the session (not only here), so Menu or a reload cannot hand back a paid clue.
+  const [clues, setCluesLocal] = useState(() => session.clues ?? 1)
+  const setClues = (n) => {
+    setCluesLocal(n)
+    onClues?.(n)
+  }
+  const revealedAt = useRef(0)
   const [collapsed, setCollapsed] = useState(false)
 
   // Fresh state for every drink.
   useEffect(() => {
     setPin(null)
-    setClues(1)
+    setCluesLocal(session.clues ?? 1)
     setCollapsed(false)
-  }, [drink.id])
+  }, [drink.id]) // eslint-disable-line react-hooks/exhaustive-deps
+  // The Next button sits where Lock In was, so ignore taps in the first moments of a reveal (a double tap would skip it).
+  useEffect(() => {
+    if (phase === 'reveal') revealedAt.current = Date.now()
+  }, [phase, drink.id])
   // A pin chosen in one mode is not valid in the other (4 fixed pins vs. any tap), so switching clears it.
 
   // Casual mode: the true origin plus 3 decoys from other drinks, stable for the whole round.
@@ -299,7 +309,10 @@ export default function GameScreen({ session, onLock, onNext, onHome, onStats })
               </button>
             ) : (
               <button
-                onClick={onNext}
+                onClick={() => {
+                  if (Date.now() - revealedAt.current < 700) return
+                  onNext()
+                }}
                 className="w-full rounded-xl bg-amber-500 px-4 py-3 text-base font-bold text-slate-950 active:bg-amber-400"
               >
                 {isLast ? 'See Results 🏆' : `Next Round (${roundIdx + 2}/${ROUNDS}) →`}
