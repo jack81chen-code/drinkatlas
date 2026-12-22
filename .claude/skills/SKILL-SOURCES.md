@@ -80,3 +80,17 @@ Copied as-is from public GitHub repos on 2026-12-22. Each folder keeps its own l
 | video | github.com/coreyhaines31/marketingskills@52e78c7 | LICENSE |
 | ffmpeg-skill | github.com/kajisho5/ffmpeg-skill@6e452fe |  |
 | lemo-opuscar | github.com/lemomo-ai/lemo-opuscar@439b98a (code MIT, text CC BY-NC 4.0) |  |
+| ig-audit | github.com/Jakeschincariol/instagram-agent-skill@d03c56b | LICENSE |
+| ig-caption | github.com/Jakeschincariol/instagram-agent-skill@d03c56b | LICENSE |
+| ig-carousel | github.com/Jakeschincariol/instagram-agent-skill@d03c56b | LICENSE |
+| ig-comment | github.com/Jakeschincariol/instagram-agent-skill@d03c56b | LICENSE |
+| ig-dm | github.com/Jakeschincariol/instagram-agent-skill@d03c56b | LICENSE |
+| ig-human | github.com/Jakeschincariol/instagram-agent-skill@d03c56b | LICENSE |
+| ig-plan | github.com/Jakeschincariol/instagram-agent-skill@d03c56b | LICENSE |
+| ig-profile | github.com/Jakeschincariol/instagram-agent-skill@d03c56b | LICENSE |
+| ig-reel | github.com/Jakeschincariol/instagram-agent-skill@d03c56b | LICENSE |
+| ig-reply | github.com/Jakeschincariol/instagram-agent-skill@d03c56b | LICENSE |
+| ig-repurpose | github.com/Jakeschincariol/instagram-agent-skill@d03c56b | LICENSE |
+| ig-story | github.com/Jakeschincariol/instagram-agent-skill@d03c56b | LICENSE |
+| ig-viral | github.com/Jakeschincariol/instagram-agent-skill@d03c56b | LICENSE |
+| humanizer | github.com/blader/humanizer@772ddef | LICENSE |
