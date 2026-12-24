@@ -24,6 +24,8 @@ Jack's own rules come first. Where a tip and Jack's rules disagree, Jack's rules
 3. **Principles live in this repo.** Read `docs/product-principles.md`, `docs/design-principles.md` and
    `docs/security-principles.md` before changing those areas. When Jack decides something new, add it there
    (as a branch commit, under the rules above).
+   These files are drafts until Jack confirms them: treat each line as guidance, and check it against the code
+   before relying on it. The targets below are proposals, not measured facts.
 4. **Work against measurable targets where they help.** Proposed targets (not yet measured; Jack to confirm):
    - `npm run test:bank`, `npm run validate:data` and `npm run build` stay green on every commit.
    - First round playable within about 3 seconds on a phone-sized, throttled Playwright run.
