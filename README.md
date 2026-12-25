@@ -95,7 +95,9 @@ Run on your own computer, from the repo root (Node 18+, after `npm install`):
 3. Run `npm run validate:data && npm run build`, then commit.
 
 ## Feedback box
-After each game the results screen has an optional feedback box (1 to 5 stars and up to 500 characters). It posts to `functions/api/feedback.js`, which stores one entry per anonymous player ID per flight date in `STATS_KV` under `f:<date>:<playerId>` (kept 180 days). Read the entries in the Cloudflare dashboard: Workers & Pages, KV, the `STATS_KV` namespace, filter by prefix `f:`. Nothing else (name, email, IP) is stored.
+After each game the results screen has an optional feedback box (1 to 5 stars, required, and up to 500 characters, optional). It posts only the rating and the comment (no player ID, date, mode or difficulty, no cookies) to `https://indie-atlas-sg.pages.dev/api/game-feedback`. Indie Atlas SG, the studio behind the game, keeps it for 180 days and replies with a code the player can quote to have it deleted. Privacy notice: <https://indie-atlas-sg.pages.dev/privacy>. A link under the box opens <https://indie-atlas-sg.pages.dev/feedback?product=drinkatlas> for longer feedback.
+
+Older entries stay in `STATS_KV` under `f:<date>:<playerId>` until they expire after 180 days. Read them in the Cloudflare dashboard: Workers & Pages, KV, the `STATS_KV` namespace, filter by prefix `f:`. `functions/api/feedback.js` stays for now, but the game no longer calls it.
 
 ## Testing aid: reset today's Daily
 

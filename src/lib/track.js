@@ -60,21 +60,25 @@ export async function track(event, { date, score, difficulty } = {}) {
 
 export const MAX_FEEDBACK_TEXT = 500 // keep in step with MAX_TEXT in functions/api/feedback.js (a test checks both)
 
-/** Send optional feedback. Resolves true when it was stored, false otherwise (never throws). */
-export async function sendFeedback({ date, rating, text, mode, difficulty }) {
+/**
+ * Send optional feedback to Indie Atlas SG. Only the rating and comment go: no headers (so no preflight), no cookies, no player ID.
+ * Resolves { ok: true, code } or { ok: false, status } (status 0 when there was no answer). Never throws.
+ */
+export async function sendFeedback({ rating, text }) {
+  const ctl = new AbortController()
+  const timer = setTimeout(() => ctl.abort(), 8000)
   try {
-    const playerId = getPlayerId()
-    if (!playerId) return false
-    const ctl = new AbortController()
-    const timer = setTimeout(() => ctl.abort(), 8000)
-    const res = await fetch('/api/feedback', {
+    const res = await fetch('https://indie-atlas-sg.pages.dev/api/game-feedback', {
       method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ playerId, date, rating: rating || undefined, text: (text || '').trim().slice(0, MAX_FEEDBACK_TEXT), mode, difficulty }),
+      body: new URLSearchParams({ usefulness: String(rating), comment: (text || '').trim().slice(0, MAX_FEEDBACK_TEXT) }),
+      credentials: 'omit',
       signal: ctl.signal,
-    }).finally(() => clearTimeout(timer))
-    return res.ok
+    })
+    const j = await res.json().catch(() => null)
+    return res.status === 201 && j?.ok ? { ok: true, code: j.code } : { ok: false, status: res.status }
   } catch {
-    return false
+    return { ok: false, status: 0 }
+  } finally {
+    clearTimeout(timer)
   }
 }

@@ -142,7 +142,7 @@ export default function Results({ session, palate, onPractice, onHome, onStats, 
         </section>
         )}
 
-        <FeedbackBox session={session} />
+        <FeedbackBox />
 
         <div className="grid gap-2">
           <button onClick={onPractice} className="rounded-xl border border-slate-700 px-3 py-3 text-sm font-semibold text-slate-200 active:bg-slate-900" data-testid="practice-again">

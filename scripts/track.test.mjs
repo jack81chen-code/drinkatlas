@@ -123,7 +123,7 @@ test('track: clients without a difficulty (older pages) and markers from before 
 })
 
 import { handleFeedback, MAX_TEXT } from '../functions/api/feedback.js'
-import { MAX_FEEDBACK_TEXT } from '../src/lib/track.js'
+import { MAX_FEEDBACK_TEXT, sendFeedback } from '../src/lib/track.js'
 const fb = (env, body) => handleFeedback(new Request('https://x.test/api/feedback', { method: 'POST', body: JSON.stringify(body) }), env, NOW)
 
 test('feedback: stores one entry per player per date, validates input', async () => {
@@ -145,4 +145,20 @@ test('feedback: stores one entry per player per date, validates input', async ()
   ]) assert.equal((await fb(env, bad)).status, 400, JSON.stringify(bad).slice(0, 60))
   assert.equal((await handleFeedback(new Request('https://x.test/', { method: 'GET' }), env, NOW)).status, 405)
   assert.equal((await fb({}, { playerId: ID1, date: '2026-03-02', text: 'a' })).status, 503)
+})
+
+test('feedback: the game sends only the rating and comment to the studio, with no headers, cookies or ID', async (t) => {
+  const real = globalThis.fetch; t.after(() => { globalThis.fetch = real })
+  let sent, reply = () => new Response(JSON.stringify({ ok: true, code: 'ABCD-2345' }), { status: 201 })
+  globalThis.fetch = async (url, init) => { sent = { url, init }; return reply() }
+  assert.deepEqual(await sendFeedback({ rating: 4, text: ' nice ' }), { ok: true, code: 'ABCD-2345' })
+  assert.equal(sent.url, 'https://indie-atlas-sg.pages.dev/api/game-feedback')
+  assert.equal(sent.init.method, 'POST')
+  assert.equal(sent.init.headers, undefined)
+  assert.equal(sent.init.credentials, 'omit')
+  assert.deepEqual([...sent.init.body], [['usefulness', '4'], ['comment', 'nice']])
+  reply = () => new Response(JSON.stringify({ ok: false, error: 'check_fields' }), { status: 400 })
+  assert.deepEqual(await sendFeedback({ rating: 4, text: '' }), { ok: false, status: 400 })
+  reply = () => { throw new TypeError('offline') }
+  assert.deepEqual(await sendFeedback({ rating: 4, text: '' }), { ok: false, status: 0 })
 })
