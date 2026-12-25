@@ -62,8 +62,9 @@ export default function FeedbackBox() {
             />
             <div className="flex items-center justify-between gap-2">
               <span className="text-xs text-slate-400">
-                Indie Atlas SG, the studio behind this game, keeps this for 180 days. Please leave out personal details.{' '}
-                <a href={`${STUDIO_URL}/privacy`} target="_blank" rel="noopener" className="underline">Privacy notice</a>
+                Indie Atlas SG, the studio behind this game, keeps this for 180 days. Please leave out personal details. It may use your ideas in products it sells, without paying you.{' '}
+                <a href={`${STUDIO_URL}/privacy`} target="_blank" rel="noopener" className="underline">Privacy notice</a>{' '}
+                <a href={`${STUDIO_URL}/terms`} target="_blank" rel="noopener" className="underline">Terms</a>
               </span>
               <button
                 type="button"
